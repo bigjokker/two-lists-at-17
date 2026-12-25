@@ -1,0 +1,89 @@
+
+\section{T12, T14 and the hexagon}\label{ex:sec:m5}
+
+\paragraph{T12 and T14} (S3.md). Order the vertices as two triples $A,B$ indexed mod $3$; joint rotation and
+the exchange of the triples with reversal generate $H$ of order $6$, with five label orbits $S$ (singletons), $W$
+(pairs inside a triple) and $C_j=\{A_iB_{i+j}\}$. With $a=(1,-1,0)$, $b=(1,1,-2)$ the graph chart has rows
+$(a+y_1,a-y_1)$, $(b+y_2,b-y_2)$ over the anti-diagonal complement, and the $H$-fixed line is $y=Tw$,
+$w=(-1,-1,2,3,-3,0)$. The rows B67353, B67355 are the planes at $T\equiv12,14$ in the stored order
+$(A_0,B_0,B_2,B_1,A_1,A_2)$ (T1). The argument covers the whole disc:
+\begin{enumerate}
+\item the unscaled sum over $C_0$ has a unit derivative along the fixed line and selects the base point; the slice
+is solved through degree $5$;
+\item a reflection $R$ commuting with $H$ bounds the orbit algebra: at most $8$ nonconstant transverse jets through
+degree $3$ on any observed slice, so after four quadrics at most four cubics; with the observed increments $4,4,14,17$
+in degrees $2$--$5$ and invariant dimensions $4$ (quadrics) and $14$ (quartics), every leading form through degree $5$
+is certified;
+\item in degrees $1$--$7$ the invariant dimensions are $0,4,5,14,18,41,49$. Here $\dim(L_2L_4+L_3L_3)=41$,
+$\dim(L_3L_4+L_2L_5)=49$: every invariant of degree $6$ and $7$ is a combination of products of certified forms;
+\item for two transverse points, divide by the common $17^{f}$; one of the four quadrics is a unit at a primitive
+point because the transversal splits over $\mathbb Z_{17}$ as the sign line and two standard summands, whose norms are
+a square and multiples of $x^{2}+xy+y^{2}$, anisotropic mod $17$ since $17\equiv2\pmod3$; the ideal $D_0$ of
+differences of invariant values then satisfies $D_0\subseteq17D_0$, so $D_0=0$, and invariants separate the finite
+orbits.
+\end{enumerate}
+Conditions: $|H|=6$ and $6!$ are units (the invariant ring is generated in degree $\le6$ and polarisation is integral);
+$17\equiv2\pmod 3$.
+
+\paragraph{The hexagon B67352} (HEXAGON.md; a second implementation of an earlier complete test of this disc). Rows of $W$:
+$(2,1,-1,-2,-1,1)$, $(0,1,1,0,-1,-1)$; $G$ the twelve symmetries of the numbered hexagon; the stored row is $\sigma\cdot
+P_0$ with chart vertex $i\mapsto(0,1,4,3,5,2)_i$ (T1). The chart $P(x)=P_0+Y+JD$, $D=Y^{2}+D^{2}$, $J=1-2P_0$, has no
+cubic term, and covers the disc. A matching $\pi$ of the three active blocks (adjacent pairs, singletons,
+distance-two pairs; the three opposite pairs are dropped, a relaxation) gives equations $f_i(x)=f_{\pi i}(y)$. Up to
+the $288$ relabelling and exchange actions there are $1{,}316{,}300$ classes of matchings: $1{,}075{,}568$ are excluded by
+a unit rank-$12$ linear part, $218{,}107$ by cycle sums of rank $6$ (which already give the permutation), and $22{,}625$
+are retained. Of these, $18{,}320$ force the origin by equal dimensions of quotients over $\mathbb F_{17}$ and
+$\mathbb Q_{17}$, $126$ by exact integral left relations, $2{,}309$ and $1{,}519$ are filled by actual solution families
+(each point with a vertex permutation), and the last $351$ by augmented equations ($186$ origin, $118$ family, $46$ a
+unit quadratic in one variable, $1$ a line with nine transverse quadrics). The criterion of \S2 is an all-depth
+Nakayama argument, not a finite-precision one. Control: an isolated noncentral solution (X02049) is kept, as it must
+be.
+
+\section{The square B37041}\label{ex:sec:square}
+
+Chart: $B_W$ with rows $(0,0,1,0,0,-1)$, $(0,0,0,1,-1,0)$, $B_N=N/2$ with
+$N=\begin{pmatrix}2&0&0&-1&-1&0\\0&2&0&-1&-1&0\\0&0&2&-2&-2&2\end{pmatrix}$; $G$ of order $16$, $T^{G}=0$, and $-1\in G$.
+
+\begin{enumerate}
+\item[S1] \emph{Chart and group} (T1; README \S1).
+\item[S2] \emph{First comparison (C1), every depth} (README \S\S2--3). The first-order data determine the direction up
+to $G$ except on $86{,}660$ unordered pairs of distinct orbits ($10{,}854$ classes up to common scaling). For each fixed
+matching $\pi$ the series equation is $Mz+\epsilon q(z)+\epsilon^{2}c(z)+O(\epsilon^{3})=0$. An exact integer row $n$
+with $nM=0$ gives $nq(w)\equiv0$: this excludes $10{,}839$ classes at once for all matchings. The remaining $15$ classes
+carry $7{,}552$ matchings: $7{,}160$ fall to the same quadratic test, and for the last $392$ integers $n,T$ with $nM=0$
+and $nq(z)=(Tz)^{T}Mz$ identically give the cubic obstruction $nc(w)-(Tw)^{T}q(w)\not\equiv0$. No depth cutoff and no
+smoothness are used. Checked in both orders (both\_orders.py).
+\item[S3] \emph{Relabelling} (Lemma~\ref{ex:lem:R}).
+\item[S4] \emph{Free directions.} All $1{,}501{,}056$ projective points with trivial stabiliser: the Jacobian of the
+$81$ certified forms of degrees $2,4,6$ has rank $6$ except at $96$ points ($12$ classes), where the rows of Lemma V2
+restore rank $6$.
+\item[S5] \emph{Directions with a stabiliser}: $1{,}914$ classes. Lemma S passes at $1{,}903$; the eleven others are
+three classes of type $H_2a_3$ passed by Lemma S with the certified finer forms of degrees $2$--$4$ (W(a), all words,
+ranks over $\mathbb Q$ and mod $17$ equal: $1,6,13,39$); five second levels ((16,1,0,0,0,0) with stabiliser of order
+$4$ and fixed dimension $1$; $(15,2,0,16,1,0)$, $(14,3,0,16,1,0)$, $(13,4,0,16,1,0)$, $(12,5,0,16,1,0)$ of type
+$H_2a_2$), where at $(16,1,0,0,0,0)$ eight of the $296$ second-level stabiliser vector orbits need a third level; the
+short exchange $(15,15,1,0,0,1)$ (SHORT\_SWAP, a hand valuation argument at every depth); the three-fixed involution
+$(0,0,1,16,1,0)$ (THREE\_FIXED: eight analytic functions with a unit determinant, then the exact rank-one identities
+$R^{2}=UW$, $P^{2}=UV$ and the short singleton lengths give a contradiction in absolute value); and the rectangle.
+\item[S6] \emph{The rectangle direction} $(16,1,0,16,1,0)$, $H=\{\mathrm{id},(23)(45),(01)(24)(35),(01)(25)(34)\}$,
+fixed line through $\omega$, transversal of dimension $5$. The second-level ring has quadrics $6$ of $7$, orthogonal to
+the minor form $q=E_aE_d-E_gE_b$ of the antipodal $s=(01)(25)(34)$, and $q$ has a nonzero invariant part: by Lemma
+M$^{*}$ the lattice of slice quadrics is saturated (H2), so the cubics ($4$ of $4$) are certified, and then the
+quartics (H3; $24$ of $26$, of which $21$ are products of quadrics and $3$ new). With these $13$ generators the
+second-level (C1) leaves exactly eight colliding orbit pairs $j(-2,-2,1,0,1)$ against $j(2,2,-1,0,1)$,
+$1\le j\le 8$; all $1{,}419{,}264$ free second-level points have rank $5$; of the $296$ second-level stabiliser vector
+orbits, $288$ pass Lemma S and $8$ pass a third level. The eight comparisons are excluded by hand (RECTANGLE \S\S1--4:
+alignment of the frame, two separations of the mixed labels, and the contradiction $0=(a\cdot d)(2a\cdot b+b^{2})$
+with $2As\neq0$). The third quartic generator is load-bearing: without the finer forms the second level leaves
+$64$ colliding pairs and $64$ deficient free points (control rect2\_df1).
+\end{enumerate}
+
+\paragraph{Third descents at the square.} At $(16,1,0,0,0,0)$ and at the rectangle direction, $8$ of the $296$
+second-level stabiliser vector orbits have stabiliser $K$ of order $2$ for which Lemma S fails ($10$ of $11$). At each,
+the third level has fixed dimension $1$ and a transversal of dimension $4$ on which $K$ acts by $-1$; the certified
+quadrics are $9$ of the $10$ invariant quadrics, there are no invariant cubics, (C1) holds on all of
+$\mathbb F_{17}^{4}$ ($0$ colliding orbit pairs) and every nonzero point is free with full rank. The enumeration
+establishes (C1) and (C2) at the third level directly. An earlier order-two antipodal argument explains the outcome
+when the nine quadrics are the ones orthogonal to a minor form $q$ of rank four: then $\omega\omega^{T}-
+\omega'\omega'^{T}\in\mathbb F q$ forces $\omega'=\pm\omega$, and $-1\in K$. Only quadrics are used, so no certificate
+beyond degree two is needed (Lemma~\ref{ex:lem:D}).

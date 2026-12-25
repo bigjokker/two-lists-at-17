@@ -1,0 +1,1 @@
+PASS M7 decide: square B37041 decided (C1 both orders, free, 1,914 stabiliser classes, the eight)

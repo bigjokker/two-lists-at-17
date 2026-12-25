@@ -1,0 +1,193 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[cmex10]{amsmath}
+\usepackage{amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdfauthor={bigjokker},pdftitle={Two lists of values determine a plane at the prime 17},
+  bookmarksnumbered=true}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\Qp}{\mathbb{Q}_{17}}
+\newcommand{\Zp}{\mathbb{Z}_{17}}
+\newcommand{\one}{\mathbf{1}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\Stab}{\operatorname{Stab}}
+\newcommand{\val}{v_{17}}
+\newcommand{\code}[1]{\texttt{#1}}
+
+\title{Two lists of values determine a plane at the prime 17}
+\author{bigjokker}
+\date{Computer-assisted research preprint, version 1.0.0, 25 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+In the sum-zero hyperplane of six coordinates with the standard dot product, a nondegenerate plane is recorded by its
+orthogonal projector $P$. Keep the six diagonal entries $P_{ii}$ as one multiset and the fifteen numbers
+$P_{ii}+P_{jj}+2P_{ij}$ $(i<j)$ as a second multiset, forgetting which label carries which value. We prove that over
+the $17$-adic field two plane projectors with the same two multisets are conjugate by a permutation of the six
+coordinates. Over $\Q$ the same follows, and a rational projector forces any rival over a field of characteristic zero
+with the same two multisets to have rational entries, hence to be a permutation of it. The proof reduces both
+projectors modulo $17$ to one of $70{,}330$ residue rows, and then decides each row: $70{,}096$ rows by a common linear or
+invariant-theoretic argument, $216$ boundary rows of rank one by hand lemmas, and $18$ exceptional rows by local descent
+arguments with finite certificates. Real planes behave differently: there are real pairs with equal multisets that are
+not permutations of each other. The finite inputs are checked by programs shipped with this edition. AI systems
+assisted with the research, the proofs, the programs and the writing; the review is internal and there has been no
+independent human referee.
+\end{abstract}
+
+\tableofcontents
+
+\section{Results}\label{main:results}
+
+Let $K$ be a field of characteristic different from $2$ and $3$, and let $V\subset K^6$ be the hyperplane
+$x_0+\dots+x_5=0$ with the restriction of the standard dot product. (Coordinates are numbered $0,\dots,5$ throughout.)
+A \emph{plane projector} over $K$ is a symmetric matrix $P\in M_6(K)$ with
+\[
+  P^2=P,\qquad \operatorname{rank}P=2,\qquad P\one=0 ,
+\]
+equivalently the orthogonal projector onto a $2$-dimensional subspace $W\subset V$ on which the dot product is
+nondegenerate. Its \emph{labelled values} are
+\[
+  v_i(P)=P_{ii}\quad(0\le i\le 5),\qquad v_{ij}(P)=P_{ii}+P_{jj}+2P_{ij}\quad(0\le i<j\le 5),
+\]
+the squared lengths of the projections of $e_i$ and of $e_i+e_j$. Its two \emph{lists} are the multiset
+$L_1(P)=\{v_i(P)\}$ of six values and, separately, the multiset $L_2(P)=\{v_{ij}(P)\}$ of fifteen values; multiplicities
+are kept and the two lists are never merged. A permutation $\sigma$ of the coordinates acts by $\sigma\cdot P=SPS^{T}$,
+where $S$ is the permutation matrix with $Se_i=e_{\sigma(i)}$; it permutes the singleton labels among themselves and the
+pair labels among themselves, so $L_1$ and $L_2$ are invariant.
+
+\begin{theorem}[local statement]\label{main:thm-L}
+Let $P$ and $P'$ be plane projectors over $\Qp$ with $L_1(P)=L_1(P')$ and $L_2(P)=L_2(P')$. Then $P'=SPS^{T}$ for a
+permutation matrix $S$.
+\end{theorem}
+
+\begin{corollary}[rational statement]\label{main:cor-Q}
+The same holds for plane projectors over $\Q$, and more generally over any field that embeds into $\Qp$.
+\end{corollary}
+
+\begin{corollary}[rational transfer]\label{main:cor-transfer}
+Let $P$ be a plane projector with rational entries, and let $P'$ be a plane projector over a field $K$ of characteristic
+zero with $L_1(P')=L_1(P)$ and $L_2(P')=L_2(P)$ (as multisets of elements of $K\supseteq\Q$). Then $P'$ has rational
+entries and $P'=SPS^{T}$ for a permutation matrix $S$.
+\end{corollary}
+
+What is not claimed, and what is false, is stated with the same precision (Section~\ref{main:boundary}):
+\begin{itemize}
+\item Over $\mathbb{R}$ the statement is \emph{false}: there are real plane projectors with equal lists that are not
+permutations of each other. Their entry fields do not embed into $\Qp$, consistent with Corollary~\ref{main:cor-Q}.
+\item In Corollary~\ref{main:cor-transfer} the hypothesis is that the \emph{entries} of $P$ are rational. It is not
+enough that each list, as a multiset, be stable under the Galois group (equivalently, that the monic polynomial whose
+roots are the list values have rational coefficients).
+\item Nothing is claimed for one merged list of $21$ values, for other primes, for other dimensions or ranks, or for
+lattices.
+\end{itemize}
+
+The proof of Theorem~\ref{main:thm-L} is a reduction to finitely many residue classes followed by a decision for each
+class. It is computer-assisted in the sense that the classification of residues and a number of finite tables are
+checked by programs. Every program, the data it reads and the output it must produce are part of this edition; the
+argument that turns each output into the theorem is written out here and in the appendices. Section~\ref{main:map} gives
+a one-page map of the argument and an index from every residue row to its proof and to the command that checks it.
+
+\section{Setting and notation}\label{main:setting}
+
+\paragraph{Valuations and clearing.} $\val$ is the $17$-adic valuation, $\val(0)=+\infty$. For a matrix or a list,
+$\val$ means the least valuation of its entries.
+
+\paragraph{Residue rows.} For a plane projector $P$ over $\Qp$ let $t=17^{j}$ with $j=-\val(P)\ge0$ (Lemma~\ref{main:clear})
+and $X=tP$. The \emph{residue} of $P$ is $x=X\bmod 17\in M_6(\F_{17})$, and $s=t\bmod 17\in\{0,1\}$. A \emph{residue row}
+is a $22$-byte record: $s$, the six diagonal entries of $x$, and the fifteen entries $x_{ij}$ $(i<j)$ in the order
+$01,02,03,04,05,12,\dots,45$, all in $\{0,\dots,16\}$. The file \code{data/REPS.bin} holds $70{,}330$ such rows; the row
+with zero-based index $n$ is called $B$ followed by $n$ with five digits (B00000 to B70329). Names such as ``the
+square'' or ``the cross'' are aliases of rows and are always given with the row number.
+
+\paragraph{Keys and classes.} The \emph{key} of a residue is $(s,\ \text{sorted }L_1(x),\ \text{sorted }L_2(x))$ computed in
+$\F_{17}$. For a residue $x$ and a label $\lambda$ (a singleton or a pair), the \emph{class} of $\lambda$ is the pair (type of
+$\lambda$, $v_\lambda(x)$). If $X$ reduces to $x$, the sub-multiset of a list of $X$ formed by the values with a given
+residue is the multiset of values of $X$ on one class. This is the only way in which the lists enter the arguments below:
+through sums, power sums and other symmetric functions of the values on a class, which are functions of the unlabelled
+lists once the residue is fixed.
+
+\paragraph{Stabilizers.} $\Stab(x)$ is the group of permutations $\sigma$ with $\sigma\cdot x=x$; its order is recorded
+for every row.
+
+\section{The argument on one page}\label{main:map}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{@{}p{0.06\textwidth}p{0.53\textwidth}p{0.33\textwidth}@{}}
+\toprule
+Step & Statement & Where it is proved and checked \\
+\midrule
+G1 & One clearing power $t=17^{j}$, read off the lists, serves both $P$ and $P'$; $X=tP$ is primitive. &
+Lemma~\ref{main:clear}; Appendix~\ref{red:sec:global}. No computation. \\
+G2 & The residue $x$ is a plane projector mod 17 ($s=1$), or a nonzero symmetric square-zero matrix of rank one or two ($s=0$). &
+Lemma~\ref{main:residues}; checked on every row by the census. \\
+G3 & Every residue is $S_6$-conjugate to exactly one of the $70{,}330$ rows. & Proposition~\ref{main:census}; orbit masses
+against closed counts; job \code{M1.run\_m1.all\_rows}. \\
+G4 & Equal lists give equal keys, hence the same row: keys separate all rows but three interior pairs, and those are
+separated modulo $289$. & Proposition~\ref{main:keys}; three first-order witnesses (Section~\ref{main:collisions}). \\
+G5 & After relabelling both projectors reduce to the same row $x$; it remains to prove the row claim $R(x)$ for equal
+\emph{unlabelled} lists. & Lemma~\ref{main:relabel}. \\
+R & $R(x)$ for every row, by exactly one primary route per row (table below). & Sections~\ref{main:common}--\ref{main:exceptional}
+and Appendices~\ref{red:sec:global}--\ref{des:sec:descent}. \\
+L & Theorem~\ref{main:thm-L}. & Lemma~\ref{main:assembly}. \\
+Q & Corollaries~\ref{main:cor-Q} and~\ref{main:cor-transfer}. & Section~\ref{main:rational}. \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{center}
+\small
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{@{}lrlll@{}}
+\toprule
+Rows & Number & Route (module) & Proof & Finite check (plan jobs) \\
+\midrule
+trivial stabilizer & 64{,}525 & linear (common) & \S\ref{main:linear} & \code{M1.run\_m1}, \code{M2.replay} \\
+symmetric & 5{,}547 & algebra (common) & \S\ref{main:algebra} & \code{M2.replay} \\
+short tests & 24 & C2, C3 (common) & \S\ref{main:short} & \code{M2.replay} \\
+rank one, nontrivial stabilizer & 216 & local, blocks, last (rank\_one) & \S\ref{main:rankone} & \code{M3.*} \\
+rectangles & 6 & rectangles & \S\ref{main:rectangles} & \code{M6.*} \\
+small rows, order four & 3 & small\_rows & \S\ref{main:order4} & \code{M6b}, check \code{M6c} \\
+B70301, order six & 1 & small\_rows & \S\ref{main:b70301} & \code{M6b}, check \code{M6c} \\
+T12, T14, hexagon & 3 & s3\_hexagon & \S\ref{main:s3} & \code{M5.check\_all} \\
+square B37041 & 1 & square & \S\ref{main:square} & \code{M7.*}, \code{M7b}, \code{M9.*} \\
+four centres & 4 & centres & \S\ref{main:centres} & \code{M8.*}, \code{M4}, \code{M5}, \code{M9.*} \\
+\midrule
+total & 70{,}330 & & & \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\paragraph{From a row number to its proof and its test.} The file \code{data/rows.tsv.gz} has one line per row: its
+number, its $22$ bytes in hexadecimal (equal to \code{data/REPS.bin}), $s$, the stratum (interior, boundary of rank one or
+two), the order of $\Stab(x)$, the route, the module, the verdict, the label of the section of this paper that proves the
+route, the plan jobs that check its finite input, and the record in which the decision for the row is stored. The
+command
+\begin{center}\code{python -I -B reader/reader.py row B34387}\end{center}
+prints the record and its full command without running the modules. The general form is
+\begin{center}\code{python -I -B run/full.py OUT --only KEY ...}\end{center}
+Section~\ref{main:verify} lists the
+commands, the expected outputs and the negative controls; Appendix~\ref{main:claims-app} gives, claim by claim, the
+hand argument, the finite input, why that input is complete, and the command that checks it.
+
+\input{plane17_body}
+
+\end{document}

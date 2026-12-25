@@ -1,0 +1,145 @@
+
+\begin{table}[ht]\centering\footnotesize
+\begin{tabular}{p{2.2cm}p{3.5cm}p{4.0cm}p{3.6cm}}
+\hline
+rows & primary decision (job: output) & hand argument & independent check / controls \\ \hline
+six rectangles & M6 check.py; check.py --bind REPS.bin & rectangle README \S\S1--5 (Section~\ref{ex:sec:rect}) &
+the exact reader (plan step \texttt{M6.exact\_reader}; exact over $\mathbb Q(T)$); challenge.py (stress test) \\
+B45136, B58580, B70006 & M6b lf\_verify.py: out/ORDER4.json, out/DECISIONS.json & PROOF.md \S\S1--4: U1, U2, Lemma
+C on slices, L0--L2 (Section~\ref{ex:sec:small}) & M6c op\_verify.py (independent implementation); six negative controls of lf\_verify \\
+B70301 & M6b lf\_verify.py: out/B70301.json & PROOF.md \S\S1--3, 5: U1--U3; C1 on $\mathbb F_{17}^{5}$; C2 &
+M6c; variants DEG\_LE3 (not decided) and T3 suppressions \\
+B67353, B67355, B67352 & M5 check\_all.py & S3.md \S\S1--4; HEXAGON.md \S\S1--5 (Section~\ref{ex:sec:m5}) & T1 binding;
+point.py control (hexagon) \\
+B37041 & M7 run\_m7.py decide: out\_m7\_decision.json & square README \S\S1--3, Lemma R, SHORT\_SWAP, THREE\_FIXED,
+RECTANGLE \S\S1--4, Lemmas S, C, V, V2, W(a), D (Section~\ref{ex:sec:square}) & M7b (independent checker); archive damage.py;
+run\_m7 controls; finer4\_noV2 and rect2\_df1 \\
+B70167, B34741, B67354, B70015 & M8 run\_m8.py decide (with out\_m4.json): out\_m8\_decision.json & LEMMAS
+\S\S0--4; S3.md at the S3 class; M4 certificates at the cross (Section~\ref{ex:sec:centres}) & T6; run\_m8 controls;
+ring\_square\_zeros, rect2\_cross\_df4, finer5n \\ \hline
+\end{tabular}
+\caption{One primary decision per row. Module names as in the archive; the edition names are rectangles, small\_rows,
+s3\_hexagon, square, centres, cross\_certificates.}\label{ex:tab:ledger}
+\end{table}
+
+\section{The six rectangles}\label{ex:sec:rect}
+
+\paragraph{Rows and chart.} The rows B58924, B58141, B65438, B52042, B70246, B34385 have $T\equiv1$, $3$, $4$, $5$, $6$ and $8$. In
+chart coordinates put $A=(1,1,-1,-1,0,0)$, $D=(1,-1,-1,1,0,0)$, $E=(0,0,0,0,1,-1)$, $C=(1,-1,1,-1,0,0)$,
+$L=(1,1,1,1,-2,-2)$, $W=D+TE$, $X=2E-TD$, $g=4+2T^{2}$, $m=g/4$. The vectors $A,W,C,L,X$ are pairwise orthogonal with
+squared lengths $4,g,4,12,2g$, all units for the six values of $T$ (T1 checked the unit Gram determinants). The
+centre plane is $\langle A,W\rangle$; the graph rows are $A+xC+yL+zX$ and $W+m(uC+vL)+rX$, $(x,y,z,u,v,r)\in(17\mathbb
+Z_{17})^{6}$. The stabiliser is the group of the four permutations that change the signs of $A$ and $D$; under it
+$(x,v)$ and $(y,u)$ carry the two nontrivial characters, $z$ their product, and $r$ is invariant.
+
+\paragraph{Argument} (rectangle README; finite inputs in \texttt{check.py}).
+\begin{enumerate}
+\item \emph{Common slice.} The diagonal entries $d_4,d_5$ form their own bin. Their sum at the fixed plane is
+$2T^{2}/g$ with derivative $16T/g^{2}$ in $T$, a unit; so the observed sum selects one lift of $T$ common to both
+planes. Its derivative in $r$ is $8T/g$, a unit, so $r=r(x,y,z,u,v)$ by the implicit function theorem.
+\item \emph{Low-order data.} In each bin (each list separately) take power sums $1$ to $\min(3,\text{size})$, centred.
+The exact quadratic parts of all these functions lie in the span of $x^{2},y^{2},z^{2},u^{2},v^{2},xv+yu$ \emph{before
+reduction and for every lift of $T$} (the coefficients of $xv$ and $yu$ agree exactly; the exact reader checks this over
+$\mathbb Q(T)$). The invariant cubics are $zXY$, $X\in\{x,v\}$, $Y\in\{y,u\}$. Per row two minors mod $17$ show that
+the six quadratic columns have rank $6$ and the ten columns rank $10$; the quadratic pivots then eliminate the quadrics
+exactly over $\mathbb Z_{17}$, leaving four unit cubic pivots. Nothing in degree $\ge4$ is asserted.
+\item \emph{Directions.} With $\delta=17^{e}$ the smaller valuation, the rescaled functions reduce to the six quadrics
+and four cubics. They fix the direction up to the group except for $\omega(a,b)=(a,-a,0,b,b)$ against $\omega(a,-b)$,
+$ab\neq0$. That case is excluded by a mixed coefficient: two clean four-label orbits $D_0$, $M_\tau$ with distinct
+$\lambda^{2}$ and the exact linear combination of their selected sums give a difference $4ab(\lambda_1s_2J_2-
+\lambda_2s_1J_1)$, a unit, modulo $17\delta^{2}$. Merged bins (T $\equiv4,6$: $M_+$ with $02,13,45$; $T\equiv5$: $M_-$
+with $03,12$) are handled at precision $17\delta^{2}$ (README \S4.2).
+\item \emph{From a common direction to a permutation.} On free balls the Jacobian of the used functions has full
+rank; for one occupied block the coordinates $(h,nn^{T})$ and the rank-two bound on a leading difference of $nn^{T}$
+give $n'=\pm n$, which is the stabiliser.
+\end{enumerate}
+All depths are covered by the single rescaling $\delta=17^{e}$. Conditions used: $T$ a unit; $g=4+2T^{2}$ a unit; the
+three $\lambda^{2}$ distinct mod $17$; $2,3$ units.
+
+\section{The four small rows}\label{ex:sec:small}
+
+\paragraph{Common frame} (M6b PROOF.md \S\S1--3). Each row has a rational $G$-fixed centre $W_0$ with
+$G=\operatorname{Stab}(x)$ (order $4$ at B45136, B58580, B70006; the diagonal $S_3$, order $6$, at B70301). The tangent
+space splits as $T^{G}\oplus T'$ with $\dim T^{G}=1$ (a fixed curve) and $\dim T'=5$. A class that is one $G$-orbit and
+whose sum has a unit derivative along the curve gives a slice coordinate $\tilde u$, and $(\tilde u,w)$ are
+$\mathbb Z_{17}$-analytic coordinates on the whole disc; equal lists give equal $\tilde u$, hence one slice
+$\{\tilde u=\sigma\}$, which meets the fixed curve in one point $y_0(\sigma)$. The leading forms are used only under the
+uniformity rules: U1 (degree $2$, always), U2 (degree $3$ when the quadrics are complete), U3 (degree $4$ when quadrics
+and cubics are complete); power sums over merged bins never enter a $\pi$ form or Lemma V.
+
+\paragraph{Order four} (PROOF.md \S4). The three rows are one family
+\[W(b)=\langle(1,-1,b,-b,0,0),\,(0,0,0,0,1,-1)\rangle,\qquad b=5,\ \tfrac13,\ 2\]
+(the last after a relabelling). The lemma rests on: (L0) $G$ is a Klein four group acting on
+$T'=X\oplus Y\oplus Z$ ($\dim 2,2,1$) by three distinct nontrivial characters, so its image is the set of sign patterns
+of product $+1$; (L1) the certified quadrics are all invariant quadrics $x_ix_j$, $y_iy_j$, $z^{2}$; (L2) the
+certified cubics are $zB(x,y)$, $B$ in a three-dimensional space $U$ whose annihilator in $X\otimes Y$ is a tensor $M$
+of rank $2$. Then (C1) holds by a sign argument (if all three blocks are nonzero and the product of the signs were $-1$,
+every $B(x,y)$ would vanish, contradicting rank $M=2$); (C2) holds at free points (rank $5$), at the two non-antipodal
+involutions (cotangent rank $8$ of $8$), and at the antipodal line by a second level with nine quadrics $a_ia_j$,
+$b_ib_j$, $zB(a,b)$ (second-level (C1) by the same sign argument, rank $4$ everywhere). The finite inputs (L0--L2 and
+the enumerations, $355{,}113$ value vectors $=355{,}113$ orbits) are machine-checked per row; M6c reproduces them with its
+own chart. Suppressing the cubics shows that L2 is needed: with the seven quadrics alone there are $189{,}225=355{,}113-165{,}888$
+value vectors at each of the three rows, because the $288\cdot288\cdot16$ points with all three blocks nonzero (free,
+$331{,}776$ orbits) lose the sign constraint and merge in pairs (a suppression run made for this edition).
+
+\paragraph{The order-six row B70301} (PROOF.md \S5). $T'=\mathrm{std}\oplus\mathrm{std}\oplus\mathrm{sgn}$
+(coordinates $w_0,\dots,w_3$ for the two copies of the standard representation, $w_4$ for the sign). The certified forms
+are $4$ of $4$ quadrics, $5$ of $5$ cubics and $13$ of $14$ quartics (U3), $22$ in all. (C1) holds by complete
+enumeration of $\mathbb F_{17}^{5}$: $236{,}793$ value vectors for $236{,}793$ orbits (Burnside:
+$(17^{5}+3\cdot17^{2}+2\cdot17)/6$). (C2): rank $5$ at all $1{,}418{,}976$ free points; Lemma S ($8$ of $8$) on the three
+involution planes; on the order-three line a second level (invariant dimensions $4,8,9$; quadrics $4$ of $4$, cubics $7$
+of $8$; $27{,}841$ value vectors $=27{,}841$ orbits; rank $4$ at every nonzero point).
+
+\begin{proposition}[what degree three loses at B70301]\label{ex:prop:b70301}
+Let $\rho$ be $w_4\mapsto-w_4$. Then:
+\begin{enumerate}
+\item $\rho$ commutes with $G$; every certified form is even or odd under $\rho$; the odd ones are one cubic $w_4Q$,
+with $Q$ a quadric on the std block, and three quartics (the other ten certified quartics are products of quadrics).
+\item With the $9$ certified forms of degree $\le3$ the value vectors number $231{,}033$. Every fibre with two orbits is a
+pair $\{Gv,G\rho v\}$, and the points in such fibres are exactly those with $Q(v_{\mathrm{std}})=0$, $w_4\neq0$ and
+$\rho v\notin Gv$: $69{,}120=16\cdot(5{,}185-865)$ points, where $5{,}185=17^{3}+17^{2}-17$ is the number of zeros of $Q$
+in the std block and $865=3\cdot288+1$ the union of the three reflection-fixed planes. They are free, so they form
+$69{,}120/6=11{,}520$ orbits and $5{,}760$ pairs, and $236{,}793-5{,}760=231{,}033$.
+\item The zero set of $Q$ in the std block is the union of $18$ $G$-stable planes, each a copy of std with $288$ nonzero
+points. On $16$ of them no certified odd quartic vanishes identically; on one plane exactly the quartic $g_{4,6}$
+vanishes, on another exactly $g_{4,3}$, and $g_{4,8}$ vanishes on none.
+\end{enumerate}
+\end{proposition}
+\begin{proof}[Explanation and check]
+The sign coordinate spans an isotypic line, so $\rho$ commutes with $G$, and a $G$-invariant form is a sum of terms
+$w_4^{k}\,p(w_{\mathrm{std}})$ with $p$ invariant for $k$ even and sign-isotypic for $k$ odd. The sign-isotypic quadrics
+on $\mathrm{std}\otimes\mathbb F^{2}$ form a line (after identifying the two copies by a $G$-isomorphism, the
+determinant of the two components), which gives $w_4Q$; the sign cubics give the odd quartics. Since the certified
+quadrics and cubics are complete and each is even or odd, the even ones span the $\rho$-even invariants of degrees $2$
+and $3$. Even forms are constant on $G\times\langle\rho\rangle$-orbits, and the even certified forms have exactly as
+many value vectors as there are such orbits ($126{,}585=236{,}793-110{,}208$, where $110{,}208$ is the number of pairs
+$\{Gv,G\rho v\}$ with $w_4\neq0$ and $\rho v\notin Gv$), so they separate them: two directions with equal values of the
+even forms satisfy $v'\in Gv\cup G\rho v$. In the second case the odd cubic forces $w_4Q(v)=0$. If $Q$ is the
+determinant pairing, $Q=0$ means that the two std components are proportional, so its zero set is the union of the
+$18$ copies of std indexed by $\mathbb P^{1}(\mathbb F_{17})$, $18\cdot288+1=5{,}185$ points, and an odd quartic restricted
+to such a copy is $w_4$ times a multiple of the unique sign cubic of std, nonzero off the three reflection lines. The
+enumeration confirms each of these statements directly: the zero set of $Q$ is the union of $18$ $G$-stable planes of
+$288$ nonzero points each, and the vanishing pattern of the odd quartics is as stated
+(a complete enumeration of $\mathbb F_{17}^{5}$).
+\end{proof}
+
+\paragraph{One explicit pair.} In the M6b coordinates $v=(16,1,0,0,1)$ and $\rho v=(16,1,0,0,16)$: $Q(v)=0$, $v$ is
+free, $\rho v\notin Gv$. All nine certified forms of degree $\le3$ take equal values at $v$ and $\rho v$. The quartics
+$g_{4,3}$ and $g_{4,8}$ take the values $2$ and $15$, respectively $15$ and $2$, so either one is a witness; $g_{4,6}$
+vanishes at both because $v$ lies on its plane.
+
+\paragraph{What the decision needs} (variant runs of the shipped decision function with forms
+removed). Basis-free statement: two odd quartics are not necessary; a suitable single odd quartic suffices; without
+any odd quartic the row fails at exactly $5{,}760$ pairs; without the odd cubic it fails on the order-three line. In the
+certified basis of M6b: with the odd cubic, each of the three pairs of odd quartics passes every criterion of the cone
+lemma, and so does $g_{4,8}$ alone. The program's verdict flag is true for the pair $\{g_{4,6},g_{4,8}\}$ and false for
+$\{g_{4,3},g_{4,6}\}$, $\{g_{4,3},g_{4,8}\}$ and $\{g_{4,8}\}$ only through its consistency check \texttt{pair/10/4} (the
+degree-$4$ power sum of one single-orbit class must lie in the span of the forms in use; PROOF.md \S5 calls it a
+consistency check of the series code; it is not a criterion of Lemma~\ref{ex:lem:C}). $g_{4,3}$ alone or $g_{4,6}$
+alone fail: $320$ pairs in (C1) (one plane of $\{Q=0\}$: $(288-3\cdot16)\cdot16/12=320$) and $1{,}008$ rank-deficient
+free points. In the basis of the independent check M6c a different single form decides, and the other two fail at
+$320$ and $960$ pairs; M6c decides all three pairs outright. Without the odd cubic,
+(C1) and the free directions still hold, but the second level on the order-three line fails (quadrics $3$ of $4$).
+Without any degree-four form: $231{,}033$ value vectors, $18{,}144$ rank-deficient free points and the involution
+strata at $7$ of $8$. Products of quadrics alone add nothing (their differentials lie in the span of the quadric
+differentials).

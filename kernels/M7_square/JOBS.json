@@ -1,0 +1,269 @@
+{
+ "module": "M7_square",
+ "note": "Accepted R228 square runs (claude/r228/square, SQUARE_AUDIT.md sec. 9); args as launched, with the output folder written OUT/.",
+ "jobs": [
+  {
+   "id": "ring",
+   "centre": "square",
+   "role": "chain",
+   "program": "sq_ring.py",
+   "args": [
+    "OUT/RING.json"
+   ],
+   "output": "RING.json",
+   "inputs": [],
+   "expected_sha256": "97f2cfb67012fb61ed352d98901e8d118d609c12c4a33e3deec0e4a281fdbc15",
+   "r228_tag": "cr228_ring02",
+   "r228_launch_record": "claude/r228/logs/cr228_ring02_launch.json",
+   "r228_code_sha256": "328d27e2e809fe81ed1aef1229125ff44c6df9da66928918d3aed78aae81c3c7",
+   "r228_seconds": 11.6,
+   "r228_peak_job_commit_bytes": 109084672,
+   "r228_mem_limit_mib": 1400
+  },
+  {
+   "id": "census",
+   "centre": "square",
+   "role": "chain",
+   "program": "sq_census.py",
+   "args": [
+    "OUT/CENSUS.json"
+   ],
+   "output": "CENSUS.json",
+   "inputs": [],
+   "expected_sha256": "d0b550a53595a68de3dca33a3044b650d016664b73967a8768ebd28596013ae4",
+   "r228_tag": "cr228_census01",
+   "r228_launch_record": "claude/r228/logs/cr228_census01_launch.json",
+   "r228_code_sha256": "56e8d9fd5fa65a4af6407d0921ea6e04d2ed5085f0e94a21845d28d1f7b8f77b",
+   "r228_seconds": 205.7,
+   "r228_peak_job_commit_bytes": 496488448,
+   "r228_mem_limit_mib": 1500
+  },
+  {
+   "id": "free",
+   "centre": "square",
+   "role": "chain",
+   "program": "sq_free.py",
+   "args": [
+    "OUT/RING.json",
+    "OUT/FREE.json"
+   ],
+   "output": "FREE.json",
+   "inputs": [
+    "OUT/RING.json"
+   ],
+   "expected_sha256": "72c3d5900f6164e2dcf9d84f22ef5f82a02e9b84c80805012fbf6693576cbcd4",
+   "r228_tag": "cr228_free02",
+   "r228_launch_record": "claude/r228/logs/cr228_free02_launch.json",
+   "r228_code_sha256": "10008c41db4f63c2e7b099621f8f14a6f0f6c6a8d9a63ab3e3f3edd02c9cefde",
+   "r228_seconds": 339.4,
+   "r228_peak_job_commit_bytes": 864587776,
+   "r228_mem_limit_mib": 1500
+  },
+  {
+   "id": "free_v2",
+   "centre": "square",
+   "role": "chain",
+   "program": "sq_free_v2.py",
+   "args": [
+    "OUT/RING.json",
+    "OUT/FREE.json",
+    "OUT/FREE_V2.json"
+   ],
+   "output": "FREE_V2.json",
+   "inputs": [
+    "OUT/RING.json",
+    "OUT/FREE.json"
+   ],
+   "expected_sha256": "c1faa96fa2d4ccb84a49b441d1d6d98c73f1593009ca0d23f23e2e34d785a7d3",
+   "r228_tag": "cr228_freev2_02",
+   "r228_launch_record": "claude/r228/logs/cr228_freev2_02_launch.json",
+   "r228_code_sha256": "098d0712a43cbbfec309605afcdb1b2cec3da53fe5342d6bd1ee037674d28575",
+   "r228_seconds": 1.1,
+   "r228_peak_job_commit_bytes": 19214336,
+   "r228_mem_limit_mib": 900
+  },
+  {
+   "id": "stab",
+   "centre": "square",
+   "role": "chain",
+   "program": "sq_stab.py",
+   "args": [
+    "OUT/CENSUS.json",
+    "OUT/RING.json",
+    "OUT/STAB.json"
+   ],
+   "output": "STAB.json",
+   "inputs": [
+    "OUT/CENSUS.json",
+    "OUT/RING.json"
+   ],
+   "expected_sha256": "56162f9cdac71efdc50d96128af125e698474921cd177a893312cef3e5636b76",
+   "r228_tag": "cr228_stab01",
+   "r228_launch_record": "claude/r228/logs/cr228_stab01_launch.json",
+   "r228_code_sha256": "4613c3bc68c28776e34297322adc1ea64bf7739717f56e15332ea96ae0bbdb0d",
+   "r228_seconds": 39.6,
+   "r228_peak_job_commit_bytes": 25677824,
+   "r228_mem_limit_mib": 900
+  },
+  {
+   "id": "finer4",
+   "centre": "square",
+   "role": "chain",
+   "program": "sq_finer.py",
+   "args": [
+    "OUT/RING.json",
+    "OUT/CENSUS.json",
+    "OUT/FINER4.json",
+    "4",
+    "11-2-1-0-0-0",
+    "13-4-1-0-0-0",
+    "15-15-1-16-1-0",
+    "16-1-0-0-0-0",
+    "15-2-0-16-1-0",
+    "14-3-0-16-1-0",
+    "13-4-0-16-1-0",
+    "12-5-0-16-1-0",
+    "16-1-0-16-1-0",
+    "0-0-1-16-1-0",
+    "15-15-1-0-0-1"
+   ],
+   "output": "FINER4.json",
+   "inputs": [
+    "OUT/RING.json",
+    "OUT/CENSUS.json"
+   ],
+   "expected_sha256": "c2569b3c7914a564d48d2327b8618d52be9450328f42bde9f75b7ae675a82e0a",
+   "r228_tag": "cr228_finer02",
+   "r228_launch_record": "claude/r228/logs/cr228_finer02_launch.json",
+   "r228_code_sha256": "12dac29ccdb838d6b776dd759462229916826618002b438da1649e55ddcfb7be",
+   "r228_seconds": 34.1,
+   "r228_peak_job_commit_bytes": 182329344,
+   "r228_mem_limit_mib": 1400,
+   "original_output_sha256": "8c901c40d12c6f2d1207125c2a86522037e845614cf01c62e92accddc156d309",
+   "expected_source": "claude/r228/square/replay/FINER4.json (R228 replay with the final program; the accepted run cr228_finer02 predates the last edit of sq_finer.py; claude/r228/square/REPLAY_COMPARE.json: 0 mismatches, extra keys only: /no_V2_refinement)",
+   "original_output_kept_at": "expected_R228_original/FINER4.json"
+  },
+  {
+   "id": "finer4_noV2",
+   "centre": "square",
+   "role": "control",
+   "program": "sq_finer.py",
+   "args": [
+    "OUT/RING.json",
+    "OUT/CENSUS.json",
+    "OUT/FINER4_noV2.json",
+    "4n",
+    "11-2-1-0-0-0",
+    "13-4-1-0-0-0",
+    "15-15-1-16-1-0"
+   ],
+   "output": "FINER4_noV2.json",
+   "inputs": [
+    "OUT/RING.json",
+    "OUT/CENSUS.json"
+   ],
+   "expected_sha256": "0cf53eb8beb4afb1113c344c73016b65695246e96761e086f4d337d12f965b8e",
+   "r228_tag": "cr228_finer03",
+   "r228_launch_record": "claude/r228/logs/cr228_finer03_launch.json",
+   "r228_code_sha256": "00f7f1e099059fe6ca2f8a33923a533905dc9f3db8c147749833d7f449623743",
+   "r228_seconds": 10.0,
+   "r228_peak_job_commit_bytes": 179752960,
+   "r228_mem_limit_mib": 1400
+  },
+  {
+   "id": "cone2",
+   "centre": "square",
+   "role": "chain",
+   "program": "sq_cone2.py",
+   "args": [
+    "OUT/RING.json",
+    "OUT/CENSUS.json",
+    "OUT/CONE2_r2.json",
+    "15-2-0-16-1-0",
+    "14-3-0-16-1-0",
+    "13-4-0-16-1-0",
+    "12-5-0-16-1-0",
+    "16-1-0-0-0-0"
+   ],
+   "output": "CONE2_r2.json",
+   "inputs": [
+    "OUT/RING.json",
+    "OUT/CENSUS.json"
+   ],
+   "expected_sha256": "753b661e5a2480037b1d602af9b8be7c576a8cf053389a4fb26e17c6f5b2d570",
+   "r228_tag": "cr228_cone2_03",
+   "r228_launch_record": "claude/r228/logs/cr228_cone2_03_launch.json",
+   "r228_code_sha256": "8195bfd874310a32f355796ecc5d1c36514778ac54798b9f1b1b1e90f329d9d3",
+   "r228_seconds": 17.5,
+   "r228_peak_job_commit_bytes": 1059336192,
+   "r228_mem_limit_mib": 1500,
+   "original_output_sha256": "09e62858c5ef1bae2e5d6eb529fa69cc537c509401654eef6432ef93e023d55e",
+   "expected_source": "claude/r228/square/replay/CONE2_r2.json (R228 replay with the final program; the accepted run cr228_cone2_03 predates the last edit of sq_cone2.py; claude/r228/square/REPLAY_COMPARE.json: 0 mismatches, extra keys only: /results)",
+   "original_output_kept_at": "expected_R228_original/CONE2_r2.json"
+  },
+  {
+   "id": "rect2_df4",
+   "centre": "square",
+   "role": "chain",
+   "program": "sq_rect2.py",
+   "args": [
+    "OUT/RING.json",
+    "OUT/CENSUS.json",
+    "OUT/RECT2_DF4.json",
+    "4"
+   ],
+   "output": "RECT2_DF4.json",
+   "inputs": [
+    "OUT/RING.json",
+    "OUT/CENSUS.json"
+   ],
+   "expected_sha256": "7e1faee393510a7be919d845f312112095eca0945b4a564b65ab0a79e9a083a0",
+   "r228_tag": "cr228_rect2_02",
+   "r228_launch_record": "claude/r228/logs/cr228_rect2_02_launch.json",
+   "r228_code_sha256": "5dec6be1456d2aa5ecd6834681804630d4744a57d1edd15993382b000462fa65",
+   "r228_seconds": 25.5,
+   "r228_peak_job_commit_bytes": 1501282304,
+   "r228_mem_limit_mib": 2500
+  },
+  {
+   "id": "rect2_df1",
+   "centre": "square",
+   "role": "control",
+   "program": "sq_rect2.py",
+   "args": [
+    "OUT/RING.json",
+    "OUT/CENSUS.json",
+    "OUT/RECT2_DF1.json",
+    "1"
+   ],
+   "output": "RECT2_DF1.json",
+   "inputs": [
+    "OUT/RING.json",
+    "OUT/CENSUS.json"
+   ],
+   "expected_sha256": "3a2796d001f593474965518df8ed1bdc357e1bfa97e62d8a1724c61b0d3167f4",
+   "r228_tag": "cr228_rect2_03",
+   "r228_launch_record": "claude/r228/logs/cr228_rect2_03_launch.json",
+   "r228_code_sha256": "5dec6be1456d2aa5ecd6834681804630d4744a57d1edd15993382b000462fa65",
+   "r228_seconds": 22.6,
+   "r228_peak_job_commit_bytes": 1498275840,
+   "r228_mem_limit_mib": 2500
+  }
+ ],
+ "code_changed_after_run": [
+  {
+   "job": "finer4",
+   "program": "sq_finer.py",
+   "launch_code_sha256": "12dac29ccdb838d6b776dd759462229916826618002b438da1649e55ddcfb7be",
+   "current": "00f7f1e099059fe6ca2f8a33923a533905dc9f3db8c147749833d7f449623743"
+  },
+  {
+   "job": "cone2",
+   "program": "sq_cone2.py",
+   "launch_code_sha256": "8195bfd874310a32f355796ecc5d1c36514778ac54798b9f1b1b1e90f329d9d3",
+   "current": "ee14e7ccb73d58c567732643a0660d19560dc4ea747e3bd725986575fbab2ab4"
+  }
+ ],
+ "output_mtime_not_at_finish": [],
+ "note_expected": "expected/ holds the outputs of the accepted R228 runs, except FINER4.json and CONE2_r2.json, which hold the R228 final-program replay (same values, extra keys only); the original two files are in expected_R228_original/."
+}

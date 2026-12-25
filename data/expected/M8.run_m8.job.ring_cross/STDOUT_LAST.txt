@@ -1,0 +1,1 @@
+{"centre": "cross", "class_sizes": [2, 2, 4, 5, 8], "generators": 19, "words": 1539, "gr": {"2": 4, "3": 2, "4": 15, "5": 9, "6": 42}, "cumulative_ranks_mod_p": [4, 6, 21, 30, 72], "ranks_Q_vs_p_by_cutoff": {"2": [4, 4], "3": [6, 6], "4": [21, 21], "5": [30, 30], "6": [72, 72]}, "certified_degree": 6, "seconds": <T>}

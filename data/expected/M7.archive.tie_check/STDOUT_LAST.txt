@@ -1,0 +1,1 @@
+PASS all eight reported second-direction comparisons have the stated transverse lifts

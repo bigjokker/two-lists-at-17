@@ -1,0 +1,1 @@
+{"COVERAGE.tsv.gz_byte_equal": true, "COVERAGE_BUILD_equal_except_seconds": true, "COLLIDE289_equal_except_seconds": true, "mass": {"B2": 24137280, "B1": 83520, "I": 24221090}, "collision_pairs_inconsistent": [true, true, true, true, true, true], "build_seconds": <T>, "collide_seconds": <T>, "PASS": true}

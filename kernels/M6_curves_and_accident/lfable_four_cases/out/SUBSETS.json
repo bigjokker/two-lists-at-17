@@ -1,0 +1,280 @@
+{
+ "program": "lf_subsets.py",
+ "jets_file": "fable/r230/four_cases/out/JETS_D4.json",
+ "console_window_zero": true,
+ "rows": {
+  "45136": {
+   "order": 4,
+   "generators": 21,
+   "merged_generators": 7,
+   "subsets": {
+    "all": {
+     "gr2": 7,
+     "gr3": 3,
+     "gr4_new_rank": 4,
+     "size": 21,
+     "L1": true,
+     "L2": true,
+     "lemma_applies": true
+    },
+    "without_merged": {
+     "gr2": 7,
+     "gr3": 3,
+     "gr4_new_rank": 2,
+     "size": 14,
+     "L1": true,
+     "L2": true,
+     "lemma_applies": true
+    },
+    "without_zero_pair_class": {
+     "gr2": 7,
+     "gr3": 3,
+     "gr4_new_rank": 2,
+     "size": 14,
+     "L1": true,
+     "L2": true,
+     "lemma_applies": true
+    },
+    "class_sums_only_k1": {
+     "gr2": 4,
+     "gr3": 0,
+     "gr4_new_rank": 0,
+     "size": 7,
+     "L1": false,
+     "L2": false,
+     "lemma_applies": false
+    },
+    "k_le_2": {
+     "gr2": 7,
+     "gr3": 3,
+     "gr4_new_rank": 0,
+     "size": 14,
+     "L1": true,
+     "L2": true,
+     "lemma_applies": true
+    },
+    "pairs_only": {
+     "gr2": 5,
+     "gr3": 3,
+     "gr4_new_rank": 2,
+     "size": 15,
+     "L1": false,
+     "L2": true,
+     "lemma_applies": false
+    },
+    "singletons_only": {
+     "gr2": 5,
+     "gr3": 0,
+     "gr4_new_rank": 0,
+     "size": 6,
+     "L1": false,
+     "L2": false,
+     "lemma_applies": false
+    }
+   }
+  },
+  "58580": {
+   "order": 4,
+   "generators": 21,
+   "merged_generators": 0,
+   "subsets": {
+    "all": {
+     "gr2": 7,
+     "gr3": 3,
+     "gr4_new_rank": 6,
+     "size": 21,
+     "L1": true,
+     "L2": true,
+     "lemma_applies": true
+    },
+    "without_merged": {
+     "gr2": 7,
+     "gr3": 3,
+     "gr4_new_rank": 6,
+     "size": 21,
+     "L1": true,
+     "L2": true,
+     "lemma_applies": true
+    },
+    "without_zero_pair_class": {
+     "gr2": 7,
+     "gr3": 3,
+     "gr4_new_rank": 6,
+     "size": 18,
+     "L1": true,
+     "L2": true,
+     "lemma_applies": true
+    },
+    "class_sums_only_k1": {
+     "gr2": 5,
+     "gr3": 0,
+     "gr4_new_rank": 0,
+     "size": 8,
+     "L1": false,
+     "L2": false,
+     "lemma_applies": false
+    },
+    "k_le_2": {
+     "gr2": 7,
+     "gr3": 3,
+     "gr4_new_rank": 2,
+     "size": 16,
+     "L1": true,
+     "L2": true,
+     "lemma_applies": true
+    },
+    "pairs_only": {
+     "gr2": 6,
+     "gr3": 3,
+     "gr4_new_rank": 3,
+     "size": 15,
+     "L1": false,
+     "L2": true,
+     "lemma_applies": false
+    },
+    "singletons_only": {
+     "gr2": 5,
+     "gr3": 0,
+     "gr4_new_rank": 0,
+     "size": 6,
+     "L1": false,
+     "L2": false,
+     "lemma_applies": false
+    }
+   }
+  },
+  "70006": {
+   "order": 4,
+   "generators": 21,
+   "merged_generators": 6,
+   "subsets": {
+    "all": {
+     "gr2": 7,
+     "gr3": 3,
+     "gr4_new_rank": 4,
+     "size": 21,
+     "L1": true,
+     "L2": true,
+     "lemma_applies": true
+    },
+    "without_merged": {
+     "gr2": 7,
+     "gr3": 3,
+     "gr4_new_rank": 2,
+     "size": 15,
+     "L1": true,
+     "L2": true,
+     "lemma_applies": true
+    },
+    "without_zero_pair_class": {
+     "gr2": 7,
+     "gr3": 3,
+     "gr4_new_rank": 4,
+     "size": 18,
+     "L1": true,
+     "L2": true,
+     "lemma_applies": true
+    },
+    "class_sums_only_k1": {
+     "gr2": 4,
+     "gr3": 0,
+     "gr4_new_rank": 0,
+     "size": 7,
+     "L1": false,
+     "L2": false,
+     "lemma_applies": false
+    },
+    "k_le_2": {
+     "gr2": 7,
+     "gr3": 2,
+     "gr4_new_rank": 1,
+     "size": 14,
+     "L1": true,
+     "L2": false,
+     "lemma_applies": false
+    },
+    "pairs_only": {
+     "gr2": 5,
+     "gr3": 2,
+     "gr4_new_rank": 3,
+     "size": 15,
+     "L1": false,
+     "L2": false,
+     "lemma_applies": false
+    },
+    "singletons_only": {
+     "gr2": 5,
+     "gr3": 0,
+     "gr4_new_rank": 0,
+     "size": 6,
+     "L1": false,
+     "L2": false,
+     "lemma_applies": false
+    }
+   }
+  },
+  "70301": {
+   "order": 6,
+   "generators": 21,
+   "merged_generators": 6,
+   "subsets": {
+    "all": {
+     "gr2": 4,
+     "gr3": 5,
+     "gr4_new_rank": 4,
+     "size": 21,
+     "gr2_complete": true,
+     "gr3_complete": true
+    },
+    "without_merged": {
+     "gr2": 4,
+     "gr3": 5,
+     "gr4_new_rank": 2,
+     "size": 15,
+     "gr2_complete": true,
+     "gr3_complete": true
+    },
+    "without_zero_pair_class": {
+     "gr2": 4,
+     "gr3": 5,
+     "gr4_new_rank": 4,
+     "size": 21,
+     "gr2_complete": true,
+     "gr3_complete": true
+    },
+    "class_sums_only_k1": {
+     "gr2": 2,
+     "gr3": 0,
+     "gr4_new_rank": 0,
+     "size": 5,
+     "gr2_complete": false,
+     "gr3_complete": false
+    },
+    "k_le_2": {
+     "gr2": 4,
+     "gr3": 2,
+     "gr4_new_rank": 0,
+     "size": 10,
+     "gr2_complete": true,
+     "gr3_complete": false
+    },
+    "pairs_only": {
+     "gr2": 4,
+     "gr3": 3,
+     "gr4_new_rank": 2,
+     "size": 15,
+     "gr2_complete": true,
+     "gr3_complete": false
+    },
+    "singletons_only": {
+     "gr2": 3,
+     "gr3": 2,
+     "gr4_new_rank": 0,
+     "size": 6,
+     "gr2_complete": false,
+     "gr3_complete": false
+    }
+   }
+  }
+ }
+}

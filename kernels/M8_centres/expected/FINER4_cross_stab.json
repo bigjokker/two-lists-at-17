@@ -1,0 +1,440 @@
+{
+ "p": 17,
+ "centre": "cross",
+ "D": 4,
+ "no_V2_refinement": false,
+ "results": [
+  {
+   "omega": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "H": [
+    0,
+    2
+   ],
+   "order": 2,
+   "aH": 3,
+   "free": false,
+   "sub_class_sizes": [
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4,
+    4
+   ],
+   "generators": 21,
+   "words": 12649,
+   "ranks_Q_vs_p_by_cutoff": {
+    "1": [
+     3,
+     3
+    ],
+    "2": [
+     14,
+     14
+    ],
+    "3": [
+     41,
+     41
+    ],
+    "4": [
+     104,
+     104
+    ]
+   },
+   "certified_degree": 4,
+   "gr_finer": {
+    "2": 11,
+    "3": 27,
+    "4": 63
+   },
+   "lemmaS_without_finer": {
+    "S_rank": 8,
+    "S_Qdim": 9
+   },
+   "lemmaS_with_finer": {
+    "S_rank": 9,
+    "S_Qdim": 9,
+    "cot": {
+     "1": 0,
+     "2": 6
+    }
+   },
+   "pass_with_finer": true,
+   "seconds": 2.8
+  },
+  {
+   "omega": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    0
+   ],
+   "H": [
+    0,
+    8
+   ],
+   "order": 2,
+   "aH": 3,
+   "free": false,
+   "sub_class_sizes": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "generators": 21,
+   "words": 12649,
+   "ranks_Q_vs_p_by_cutoff": {
+    "1": [
+     3,
+     3
+    ],
+    "2": [
+     14,
+     14
+    ],
+    "3": [
+     41,
+     41
+    ],
+    "4": [
+     104,
+     104
+    ]
+   },
+   "certified_degree": 4,
+   "gr_finer": {
+    "2": 11,
+    "3": 27,
+    "4": 63
+   },
+   "lemmaS_without_finer": {
+    "S_rank": 8,
+    "S_Qdim": 9
+   },
+   "lemmaS_with_finer": {
+    "S_rank": 9,
+    "S_Qdim": 9,
+    "cot": {
+     "1": 0,
+     "2": 6
+    }
+   },
+   "pass_with_finer": true,
+   "seconds": 4.4
+  },
+  {
+   "omega": [
+    0,
+    9,
+    8,
+    0,
+    1,
+    1
+   ],
+   "H": [
+    0,
+    9
+   ],
+   "order": 2,
+   "aH": 3,
+   "free": false,
+   "sub_class_sizes": [
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    4,
+    4,
+    4
+   ],
+   "generators": 21,
+   "words": 12649,
+   "ranks_Q_vs_p_by_cutoff": {
+    "1": [
+     3,
+     3
+    ],
+    "2": [
+     13,
+     13
+    ],
+    "3": [
+     37,
+     37
+    ],
+    "4": [
+     93,
+     93
+    ]
+   },
+   "certified_degree": 4,
+   "gr_finer": {
+    "2": 10,
+    "3": 24,
+    "4": 56
+   },
+   "lemmaS_without_finer": {
+    "S_rank": 8,
+    "S_Qdim": 9
+   },
+   "lemmaS_with_finer": {
+    "S_rank": 8,
+    "S_Qdim": 9,
+    "cot": {
+     "1": 0,
+     "2": 6
+    }
+   },
+   "pass_with_finer": false,
+   "seconds": 5.1
+  },
+  {
+   "omega": [
+    1,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "H": [
+    0,
+    1
+   ],
+   "order": 2,
+   "aH": 4,
+   "free": false,
+   "sub_class_sizes": [
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    3,
+    3,
+    3,
+    4
+   ],
+   "generators": 21,
+   "words": 12649,
+   "ranks_Q_vs_p_by_cutoff": {
+    "1": [
+     3,
+     3
+    ],
+    "2": [
+     15,
+     15
+    ],
+    "3": [
+     45,
+     45
+    ],
+    "4": [
+     113,
+     113
+    ]
+   },
+   "certified_degree": 4,
+   "gr_finer": {
+    "2": 12,
+    "3": 30,
+    "4": 68
+   },
+   "lemmaS_without_finer": {
+    "S_rank": 6,
+    "S_Qdim": 7
+   },
+   "lemmaS_with_finer": {
+    "S_rank": 7,
+    "S_Qdim": 7,
+    "cot": {
+     "1": 0,
+     "2": 3
+    }
+   },
+   "pass_with_finer": true,
+   "seconds": 6.3
+  },
+  {
+   "omega": [
+    8,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "H": [
+    0,
+    1,
+    6,
+    7
+   ],
+   "order": 4,
+   "aH": 2,
+   "free": false,
+   "sub_class_sizes": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    4,
+    4
+   ],
+   "generators": 21,
+   "words": 12649,
+   "ranks_Q_vs_p_by_cutoff": {
+    "1": [
+     2,
+     2
+    ],
+    "2": [
+     11,
+     11
+    ],
+    "3": [
+     27,
+     27
+    ],
+    "4": [
+     69,
+     69
+    ]
+   },
+   "certified_degree": 4,
+   "gr_finer": {
+    "2": 9,
+    "3": 16,
+    "4": 42
+   },
+   "lemmaS_without_finer": {
+    "S_rank": 7,
+    "S_Qdim": 8
+   },
+   "lemmaS_with_finer": {
+    "S_rank": 8,
+    "S_Qdim": 8,
+    "cot": {
+     "1": 0,
+     "2": 6,
+     "3": 0,
+     "4": 0
+    }
+   },
+   "pass_with_finer": true,
+   "seconds": 3.6
+  },
+  {
+   "omega": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "H": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "order": 8,
+   "aH": 1,
+   "free": false,
+   "sub_class_sizes": [
+    1,
+    1,
+    1,
+    2,
+    4,
+    4,
+    4,
+    4
+   ],
+   "generators": 21,
+   "words": 12649,
+   "ranks_Q_vs_p_by_cutoff": {
+    "1": [
+     1,
+     1
+    ],
+    "2": [
+     6,
+     6
+    ],
+    "3": [
+     14,
+     14
+    ],
+    "4": [
+     36,
+     36
+    ]
+   },
+   "certified_degree": 4,
+   "gr_finer": {
+    "2": 5,
+    "3": 8,
+    "4": 22
+   },
+   "lemmaS_without_finer": {
+    "S_rank": 12,
+    "S_Qdim": 13
+   },
+   "lemmaS_with_finer": {
+    "S_rank": 12,
+    "S_Qdim": 13,
+    "cot": {
+     "1": 0,
+     "2": 4,
+     "3": 3,
+     "4": 5,
+     "5": 0,
+     "6": 0,
+     "7": 0,
+     "8": 0
+    }
+   },
+   "pass_with_finer": false,
+   "seconds": 5.9
+  }
+ ],
+ "console_window": 0,
+ "seconds": 28.2
+}

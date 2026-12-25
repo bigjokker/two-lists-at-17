@@ -1,0 +1,1093 @@
+{
+ "p": 17,
+ "centre": "triangle_zeros",
+ "points": 36,
+ "set_closed_under_G": true,
+ "GxFstar_classes": 2,
+ "class_reps": [
+  [
+   0,
+   1,
+   0,
+   0,
+   2,
+   0
+  ],
+  [
+   0,
+   1,
+   0,
+   0,
+   4,
+   0
+  ]
+ ],
+ "all_pass_with_V2": false,
+ "rank_with_V_histogram": {
+  "0": 0,
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 36,
+  "6": 0
+ },
+ "rank_with_V2_histogram": {
+  "0": 0,
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 36,
+  "6": 0
+ },
+ "all_saturated": true,
+ "results": [
+  {
+   "omega": [
+    0,
+    1,
+    0,
+    0,
+    2,
+    0
+   ],
+   "rank_forms": 5,
+   "rank_with_V": 5,
+   "Lam_rank_Q": 4,
+   "Lam_rank_p": 4,
+   "saturated": true,
+   "relations": 6,
+   "rank_with_V2": 5,
+   "sub_class_sizes": [
+    3,
+    3,
+    3,
+    6,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "omega": [
+    0,
+    1,
+    0,
+    0,
+    4,
+    0
+   ],
+   "rank_forms": 5,
+   "rank_with_V": 5,
+   "Lam_rank_Q": 4,
+   "Lam_rank_p": 4,
+   "saturated": true,
+   "relations": 6,
+   "rank_with_V2": 5,
+   "sub_class_sizes": [
+    3,
+    3,
+    3,
+    6,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "omega": [
+    0,
+    1,
+    0,
+    0,
+    5,
+    0
+   ],
+   "rank_forms": 5,
+   "rank_with_V": 5,
+   "Lam_rank_Q": 4,
+   "Lam_rank_p": 4,
+   "saturated": true,
+   "relations": 6,
+   "rank_with_V2": 5,
+   "sub_class_sizes": [
+    3,
+    3,
+    3,
+    6,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "omega": [
+    0,
+    1,
+    0,
+    0,
+    6,
+    0
+   ],
+   "rank_forms": 5,
+   "rank_with_V": 5,
+   "Lam_rank_Q": 4,
+   "Lam_rank_p": 4,
+   "saturated": true,
+   "relations": 6,
+   "rank_with_V2": 5,
+   "sub_class_sizes": [
+    3,
+    3,
+    3,
+    6,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "omega": [
+    0,
+    1,
+    0,
+    0,
+    7,
+    0
+   ],
+   "rank_forms": 5,
+   "rank_with_V": 5,
+   "Lam_rank_Q": 4,
+   "Lam_rank_p": 4,
+   "saturated": true,
+   "relations": 6,
+   "rank_with_V2": 5,
+   "sub_class_sizes": [
+    3,
+    3,
+    3,
+    6,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "omega": [
+    0,
+    1,
+    0,
+    0,
+    8,
+    0
+   ],
+   "rank_forms": 5,
+   "rank_with_V": 5,
+   "Lam_rank_Q": 4,
+   "Lam_rank_p": 4,
+   "saturated": true,
+   "relations": 6,
+   "rank_with_V2": 5,
+   "sub_class_sizes": [
+    3,
+    3,
+    3,
+    6,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "omega": [
+    0,
+    1,
+    0,
+    0,
+    9,
+    0
+   ],
+   "rank_forms": 5,
+   "rank_with_V": 5,
+   "Lam_rank_Q": 4,
+   "Lam_rank_p": 4,
+   "saturated": true,
+   "relations": 6,
+   "rank_with_V2": 5,
+   "sub_class_sizes": [
+    3,
+    3,
+    3,
+    6,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "omega": [
+    0,
+    1,
+    0,
+    0,
+    10,
+    0
+   ],
+   "rank_forms": 5,
+   "rank_with_V": 5,
+   "Lam_rank_Q": 4,
+   "Lam_rank_p": 4,
+   "saturated": true,
+   "relations": 6,
+   "rank_with_V2": 5,
+   "sub_class_sizes": [
+    3,
+    3,
+    3,
+    6,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "omega": [
+    0,
+    1,
+    0,
+    0,
+    11,
+    0
+   ],
+   "rank_forms": 5,
+   "rank_with_V": 5,
+   "Lam_rank_Q": 4,
+   "Lam_rank_p": 4,
+   "saturated": true,
+   "relations": 6,
+   "rank_with_V2": 5,
+   "sub_class_sizes": [
+    3,
+    3,
+    3,
+    6,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "omega": [
+    0,
+    1,
+    0,
+    0,
+    12,
+    0
+   ],
+   "rank_forms": 5,
+   "rank_with_V": 5,
+   "Lam_rank_Q": 4,
+   "Lam_rank_p": 4,
+   "saturated": true,
+   "relations": 6,
+   "rank_with_V2": 5,
+   "sub_class_sizes": [
+    3,
+    3,
+    3,
+    6,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "omega": [
+    0,
+    1,
+    0,
+    0,
+    13,
+    0
+   ],
+   "rank_forms": 5,
+   "rank_with_V": 5,
+   "Lam_rank_Q": 4,
+   "Lam_rank_p": 4,
+   "saturated": true,
+   "relations": 6,
+   "rank_with_V2": 5,
+   "sub_class_sizes": [
+    3,
+    3,
+    3,
+    6,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "omega": [
+    0,
+    1,
+    0,
+    0,
+    15,
+    0
+   ],
+   "rank_forms": 5,
+   "rank_with_V": 5,
+   "Lam_rank_Q": 4,
+   "Lam_rank_p": 4,
+   "saturated": true,
+   "relations": 6,
+   "rank_with_V2": 5,
+   "sub_class_sizes": [
+    3,
+    3,
+    3,
+    6,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "omega": [
+    0,
+    1,
+    1,
+    0,
+    2,
+    2
+   ],
+   "rank_forms": 5,
+   "rank_with_V": 5,
+   "Lam_rank_Q": 4,
+   "Lam_rank_p": 4,
+   "saturated": true,
+   "relations": 6,
+   "rank_with_V2": 5,
+   "sub_class_sizes": [
+    3,
+    3,
+    3,
+    6,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "omega": [
+    0,
+    1,
+    16,
+    0,
+    15,
+    2
+   ],
+   "rank_forms": 5,
+   "rank_with_V": 5,
+   "Lam_rank_Q": 4,
+   "Lam_rank_p": 4,
+   "saturated": true,
+   "relations": 6,
+   "rank_with_V2": 5,
+   "sub_class_sizes": [
+    3,
+    3,
+    3,
+    6,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "omega": [
+    0,
+    1,
+    1,
+    0,
+    4,
+    4
+   ],
+   "rank_forms": 5,
+   "rank_with_V": 5,
+   "Lam_rank_Q": 4,
+   "Lam_rank_p": 4,
+   "saturated": true,
+   "relations": 6,
+   "rank_with_V2": 5,
+   "sub_class_sizes": [
+    3,
+    3,
+    3,
+    6,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "omega": [
+    0,
+    1,
+    16,
+    0,
+    13,
+    4
+   ],
+   "rank_forms": 5,
+   "rank_with_V": 5,
+   "Lam_rank_Q": 4,
+   "Lam_rank_p": 4,
+   "saturated": true,
+   "relations": 6,
+   "rank_with_V2": 5,
+   "sub_class_sizes": [
+    3,
+    3,
+    3,
+    6,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "omega": [
+    0,
+    1,
+    1,
+    0,
+    5,
+    5
+   ],
+   "rank_forms": 5,
+   "rank_with_V": 5,
+   "Lam_rank_Q": 4,
+   "Lam_rank_p": 4,
+   "saturated": true,
+   "relations": 6,
+   "rank_with_V2": 5,
+   "sub_class_sizes": [
+    3,
+    3,
+    3,
+    6,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "omega": [
+    0,
+    1,
+    16,
+    0,
+    12,
+    5
+   ],
+   "rank_forms": 5,
+   "rank_with_V": 5,
+   "Lam_rank_Q": 4,
+   "Lam_rank_p": 4,
+   "saturated": true,
+   "relations": 6,
+   "rank_with_V2": 5,
+   "sub_class_sizes": [
+    3,
+    3,
+    3,
+    6,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "omega": [
+    0,
+    1,
+    1,
+    0,
+    6,
+    6
+   ],
+   "rank_forms": 5,
+   "rank_with_V": 5,
+   "Lam_rank_Q": 4,
+   "Lam_rank_p": 4,
+   "saturated": true,
+   "relations": 6,
+   "rank_with_V2": 5,
+   "sub_class_sizes": [
+    3,
+    3,
+    3,
+    6,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "omega": [
+    0,
+    1,
+    16,
+    0,
+    11,
+    6
+   ],
+   "rank_forms": 5,
+   "rank_with_V": 5,
+   "Lam_rank_Q": 4,
+   "Lam_rank_p": 4,
+   "saturated": true,
+   "relations": 6,
+   "rank_with_V2": 5,
+   "sub_class_sizes": [
+    3,
+    3,
+    3,
+    6,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "omega": [
+    0,
+    1,
+    1,
+    0,
+    7,
+    7
+   ],
+   "rank_forms": 5,
+   "rank_with_V": 5,
+   "Lam_rank_Q": 4,
+   "Lam_rank_p": 4,
+   "saturated": true,
+   "relations": 6,
+   "rank_with_V2": 5,
+   "sub_class_sizes": [
+    3,
+    3,
+    3,
+    6,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "omega": [
+    0,
+    1,
+    16,
+    0,
+    10,
+    7
+   ],
+   "rank_forms": 5,
+   "rank_with_V": 5,
+   "Lam_rank_Q": 4,
+   "Lam_rank_p": 4,
+   "saturated": true,
+   "relations": 6,
+   "rank_with_V2": 5,
+   "sub_class_sizes": [
+    3,
+    3,
+    3,
+    6,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "omega": [
+    0,
+    1,
+    1,
+    0,
+    8,
+    8
+   ],
+   "rank_forms": 5,
+   "rank_with_V": 5,
+   "Lam_rank_Q": 4,
+   "Lam_rank_p": 4,
+   "saturated": true,
+   "relations": 6,
+   "rank_with_V2": 5,
+   "sub_class_sizes": [
+    3,
+    3,
+    3,
+    6,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "omega": [
+    0,
+    1,
+    16,
+    0,
+    9,
+    8
+   ],
+   "rank_forms": 5,
+   "rank_with_V": 5,
+   "Lam_rank_Q": 4,
+   "Lam_rank_p": 4,
+   "saturated": true,
+   "relations": 6,
+   "rank_with_V2": 5,
+   "sub_class_sizes": [
+    3,
+    3,
+    3,
+    6,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "omega": [
+    0,
+    1,
+    16,
+    0,
+    8,
+    9
+   ],
+   "rank_forms": 5,
+   "rank_with_V": 5,
+   "Lam_rank_Q": 4,
+   "Lam_rank_p": 4,
+   "saturated": true,
+   "relations": 6,
+   "rank_with_V2": 5,
+   "sub_class_sizes": [
+    3,
+    3,
+    3,
+    6,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "omega": [
+    0,
+    1,
+    1,
+    0,
+    9,
+    9
+   ],
+   "rank_forms": 5,
+   "rank_with_V": 5,
+   "Lam_rank_Q": 4,
+   "Lam_rank_p": 4,
+   "saturated": true,
+   "relations": 6,
+   "rank_with_V2": 5,
+   "sub_class_sizes": [
+    3,
+    3,
+    3,
+    6,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "omega": [
+    0,
+    1,
+    16,
+    0,
+    7,
+    10
+   ],
+   "rank_forms": 5,
+   "rank_with_V": 5,
+   "Lam_rank_Q": 4,
+   "Lam_rank_p": 4,
+   "saturated": true,
+   "relations": 6,
+   "rank_with_V2": 5,
+   "sub_class_sizes": [
+    3,
+    3,
+    3,
+    6,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "omega": [
+    0,
+    1,
+    1,
+    0,
+    10,
+    10
+   ],
+   "rank_forms": 5,
+   "rank_with_V": 5,
+   "Lam_rank_Q": 4,
+   "Lam_rank_p": 4,
+   "saturated": true,
+   "relations": 6,
+   "rank_with_V2": 5,
+   "sub_class_sizes": [
+    3,
+    3,
+    3,
+    6,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "omega": [
+    0,
+    1,
+    16,
+    0,
+    6,
+    11
+   ],
+   "rank_forms": 5,
+   "rank_with_V": 5,
+   "Lam_rank_Q": 4,
+   "Lam_rank_p": 4,
+   "saturated": true,
+   "relations": 6,
+   "rank_with_V2": 5,
+   "sub_class_sizes": [
+    3,
+    3,
+    3,
+    6,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "omega": [
+    0,
+    1,
+    1,
+    0,
+    11,
+    11
+   ],
+   "rank_forms": 5,
+   "rank_with_V": 5,
+   "Lam_rank_Q": 4,
+   "Lam_rank_p": 4,
+   "saturated": true,
+   "relations": 6,
+   "rank_with_V2": 5,
+   "sub_class_sizes": [
+    3,
+    3,
+    3,
+    6,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "omega": [
+    0,
+    1,
+    16,
+    0,
+    5,
+    12
+   ],
+   "rank_forms": 5,
+   "rank_with_V": 5,
+   "Lam_rank_Q": 4,
+   "Lam_rank_p": 4,
+   "saturated": true,
+   "relations": 6,
+   "rank_with_V2": 5,
+   "sub_class_sizes": [
+    3,
+    3,
+    3,
+    6,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "omega": [
+    0,
+    1,
+    1,
+    0,
+    12,
+    12
+   ],
+   "rank_forms": 5,
+   "rank_with_V": 5,
+   "Lam_rank_Q": 4,
+   "Lam_rank_p": 4,
+   "saturated": true,
+   "relations": 6,
+   "rank_with_V2": 5,
+   "sub_class_sizes": [
+    3,
+    3,
+    3,
+    6,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "omega": [
+    0,
+    1,
+    16,
+    0,
+    4,
+    13
+   ],
+   "rank_forms": 5,
+   "rank_with_V": 5,
+   "Lam_rank_Q": 4,
+   "Lam_rank_p": 4,
+   "saturated": true,
+   "relations": 6,
+   "rank_with_V2": 5,
+   "sub_class_sizes": [
+    3,
+    3,
+    3,
+    6,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "omega": [
+    0,
+    1,
+    1,
+    0,
+    13,
+    13
+   ],
+   "rank_forms": 5,
+   "rank_with_V": 5,
+   "Lam_rank_Q": 4,
+   "Lam_rank_p": 4,
+   "saturated": true,
+   "relations": 6,
+   "rank_with_V2": 5,
+   "sub_class_sizes": [
+    3,
+    3,
+    3,
+    6,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "omega": [
+    0,
+    1,
+    16,
+    0,
+    2,
+    15
+   ],
+   "rank_forms": 5,
+   "rank_with_V": 5,
+   "Lam_rank_Q": 4,
+   "Lam_rank_p": 4,
+   "saturated": true,
+   "relations": 6,
+   "rank_with_V2": 5,
+   "sub_class_sizes": [
+    3,
+    3,
+    3,
+    6,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "omega": [
+    0,
+    1,
+    1,
+    0,
+    15,
+    15
+   ],
+   "rank_forms": 5,
+   "rank_with_V": 5,
+   "Lam_rank_Q": 4,
+   "Lam_rank_p": 4,
+   "saturated": true,
+   "relations": 6,
+   "rank_with_V2": 5,
+   "sub_class_sizes": [
+    3,
+    3,
+    3,
+    6,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  }
+ ],
+ "console_window": 0,
+ "seconds": 0.3
+}

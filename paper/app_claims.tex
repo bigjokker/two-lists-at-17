@@ -1,0 +1,44 @@
+For each claim the table names the hand argument, the finite input it needs, the reason the finite input is complete (why
+nothing is left out), the command that checks it and what that command must print. The commands are run from the extracted
+folder; \code{OUT} is a fresh folder outside it.
+
+\begin{center}
+\small
+\renewcommand{\arraystretch}{1.25}
+\setlength{\tabcolsep}{5.6pt}
+\begin{tabular}{@{}p{0.10\textwidth}p{0.18\textwidth}p{0.17\textwidth}p{0.21\textwidth}p{0.24\textwidth}@{}}
+\toprule
+Claim & Hand argument & Finite input & Why it is complete & Check and expected outcome \\
+\midrule
+G1 clearing & Lemma~\ref{main:clear} & none & --- & --- \\
+G2 residues & Lemma~\ref{main:residues} & the equations on each row & every row is tested & \code{M1.run\_m1.all\_rows}: PASS \\
+G3 census & Proposition~\ref{main:census} & $70{,}330$ rows, stabilizers & orbit sizes add to the closed counts of \emph{all}
+residues in each stratum & \code{M1.run\_m1.all\_rows}: masses $24{,}221{,}090$, $83{,}520$, $24{,}137{,}280$ \\
+G4 keys & Proposition~\ref{main:keys}, Lemma~\ref{main:witness} & keys of all rows; three witnesses & keys computed on every
+row; the witnesses are admissible on the whole tangent space of each row & \code{M1.run\_m1.all\_rows}: 3 shared keys, all
+interior; witness values $261/159$, $167/116$, $169/118$ \\
+G5, assembly & Lemmas~\ref{main:relabel}, \ref{main:assembly} & none & --- & --- \\
+linear & Proposition~\ref{main:prop-linear} & stacked rank on each trivial-stabilizer row & the route is exactly the rows with
+trivial stabilizer & \code{M2.replay}: \code{PASS 70330 rows, 70096 here} \\
+algebra & \S\ref{main:algebra}, Appendix~\ref{red:sec:algebra} & generators and ranks per row & the test stops only when the next
+homogeneous space lies in the ideal & \code{M2.replay} \\
+short tests & \S\ref{main:short} & quadric and cubic ranks on 24 rows & all $5{,}220$ projective points (order three) &
+\code{M2.replay} \\
+rank one & \S\ref{main:rankone}, Appendix~\ref{red:sec:rankone} & shapes, bins, ranks, identities & all $17$ shapes and
+$264$ orbits & \code{M3.local}, \code{M3.fixed}, \code{M3.identities}: PASS \\
+rectangles & \S\ref{main:rectangles}, Appendix~\ref{ex:sec:rect} & ranks $6$ and $10$, unit pivots, binding & each of the six rows &
+\code{M6.check}, \code{M6.check.bind\_REPS}, \code{M6.challenge}, \code{M6.exact\_reader}: PASS \\
+order four & \S\ref{main:order4} & jets, slices, Lemma C & complete enumeration of each slice & \code{M6b.lf\_verify}; check
+\code{M6c.op\_verify} \\
+B70301 & \S\ref{main:b70301} & $22$ forms, enumeration of $\F_{17}^{5}$ & all $236{,}793$ orbits; degree-three variant fails &
+\code{M6b.lf\_verify}; check \code{M6c.op\_verify} \\
+T12, T14, hexagon & \S\ref{main:s3} & ranks; matching cover & all $1{,}316{,}300$ matching classes & \code{M5.check\_all} \\
+square & \S\ref{main:square}, \S\ref{main:descent} & C1 certificate, cone records, third levels & every direction class;
+$296$ second-level vector orbits & \code{M7.*} (19 jobs), \code{M7b}, \code{M9.*} \\
+centres & \S\ref{main:centres}, \S\ref{main:descent} & chains, $352$ certificates & every step of each chain; $1{,}184$ colliding
+pairs at the cross & \code{M8.*} (40 jobs), \code{M4.run\_m4}, \code{M9.*} \\
+Lemma M$^{*}$ & \S\ref{main:descent}, Appendix~\ref{des:sec:descent} & exact functionals at two directions & the two codimension-one
+uses found by a scan of every cone & \code{M9.mstar\_reader}, \code{M9.compare}: PASS \\
+\bottomrule
+\end{tabular}
+\end{center}

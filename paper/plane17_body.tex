@@ -1,0 +1,222 @@
+
+\section{From two lists to one residue row}\label{main:reduction}
+
+This section proves steps G1--G5. Complete proofs with all quantifiers are in Appendix~\ref{red:sec:global}; the statements here
+are the ones used later.
+
+\begin{lemma}[one clearing power, G1]\label{main:clear}
+Let $P$ be a plane projector over $\Qp$. Then $\val(P)$, the least valuation of an entry, equals the least valuation of an
+element of $L_1(P)\cup L_2(P)$. It is at most $0$. With $j=-\val(P)$ and $t=17^{j}$ the matrix $X=tP$ has entries in
+$\Zp$, at least one of them a unit, and satisfies $X^{T}=X$, $X\one=0$, $\tr X=2t$ and $X^{2}=tX$. If $P'$ has the same two
+lists, the same $t$ serves $P'$.
+\end{lemma}
+
+\begin{proof}
+Since $2$ is a unit, $P_{ij}=(v_{ij}-v_i-v_j)/2$ and $v_{ij}=P_{ii}+P_{jj}+2P_{ij}$ express the entries as
+$\Zp$-combinations of the labelled values and conversely, so the two minima agree. The least valuation of an element of
+the union of two multisets is a function of the multisets; no label is recovered. As $\tr P=2$ is a unit, some diagonal
+entry has valuation at most $0$. The identities for $X$ follow from those of $P$.
+\end{proof}
+
+\begin{lemma}[residues, G2]\label{main:residues}
+Let $x=X\bmod 17$ and $s=t\bmod 17$. If $j=0$, then $x$ is the orthogonal projector of a plane of $V(\F_{17})$ on which
+the form is nondegenerate. If $j\ge1$, then $x$ is a nonzero symmetric matrix with $x\one=0$ and $x^2=0$; its image is a
+totally isotropic subspace of $V(\F_{17})$ of dimension one or two, and $x=c\,rr^{T}$ with $r$ isotropic and $c\ne0$, or
+$x=USU^{T}$ with $U$ a basis of a totally isotropic plane and $S$ an invertible symmetric $2\times2$ matrix.
+\end{lemma}
+
+\begin{proof}
+For $j=0$, $x$ is a symmetric idempotent with $x\one=0$ and trace $2$. Its rank is the number of eigenvalues $1$; it is at
+most $5$ and congruent to the trace $2$ modulo $17$, hence equal to $2$. As $x$ is symmetric, $\ker x=(\operatorname{im}
+x)^{\perp}$, so the form is nondegenerate on the image and $x$ is its orthogonal projector. For $j\ge1$, $X^2=tX$ gives
+$x^2=0$, and $x\ne0$ because $X$ is primitive. Then $x^{T}x=0$, so the image is totally isotropic; it lies in $V$ because
+$\one^{T}x=0$; a totally isotropic subspace of the nondegenerate five-dimensional $V(\F_{17})$ has dimension at most two.
+Factoring the columns and rows of $x$ through a basis of its image gives the two normal forms.
+\end{proof}
+
+No claim is made that every such $x$ with $j\ge1$ is the residue of a plane projector: the census below covers all of
+them, a superset of the residues that occur, and that is all the argument needs.
+
+\begin{proposition}[census, G3]\label{main:census}
+The $70{,}330$ rows of \code{data/REPS.bin} satisfy the conditions of Lemma~\ref{main:residues}, lie in pairwise different
+$S_6$-orbits, and their orbit sizes $720/|\Stab(x)|$ add up, stratum by stratum, to
+\[
+ \begin{gathered}24{,}221{,}090\ \text{(interior, $35{,}950$ rows)},\qquad 83{,}520\ \text{(rank one, $264$ rows)},\\
+ 24{,}137{,}280\ \text{(rank two, $34{,}116$ rows)} .\end{gathered}
+\]
+These are the numbers of all matrices described in Lemma~\ref{main:residues}. Hence every residue is $S_6$-conjugate to
+exactly one row.
+\end{proposition}
+
+\begin{proof}
+Put $q=17$. The form on $V(\F_q)$ is nondegenerate of dimension five, so it has $q^4$ isotropic vectors including $0$,
+hence $(q^4-1)/(q-1)=5{,}220$ isotropic lines. For an isotropic line $r$ the quotient $r^{\perp}/r$ is a nondegenerate plane
+of dimension three with $q+1$ isotropic lines; counting incidences there are $5{,}220$ totally isotropic planes and
+$5{,}220\,q^2$ planes whose radical is a line. Subtracting both from the $(q^5-1)(q^4-1)/((q^2-1)(q-1))=25{,}734{,}890$
+planes of $V$ leaves $24{,}221{,}090$ nondegenerate planes, each with exactly one orthogonal projector. A rank-one
+square-zero matrix is $c\,rr^{T}$; on a fixed isotropic line there are $q-1=16$ of them. A rank-two one is $USU^{T}$ with
+$U$ fixed and $S$ one of the $q^3-q^2=4{,}624$ invertible symmetric $2\times2$ matrices. The finite part (the equations on
+each row, the stabilizers, distinct orbits, the three sums) is checked by job \code{M1.run\_m1.all\_rows}; it was
+re-derived independently by stabilizers over all $720$ permutations on every row and by a direct enumeration of all
+$25{,}734{,}890$ planes of $V(\F_{17})$ (Remark~\ref{red:rem:masses-enumerated}).
+\end{proof}
+
+\begin{proposition}[keys, G4]\label{main:keys}
+If $P$ and $P'$ have the same two lists, their residues have the same key. The key determines the row except for the
+three interior pairs (B39771, B39775), (B43653, B43654), (B57837, B57840), and for each of these pairs two plane
+projectors with equal lists cannot reduce one to each row. Hence $x(P)$ and $x(P')$ are $S_6$-conjugate.
+\end{proposition}
+
+The first sentence holds because reduction modulo $17$ commutes with forming the lists and $t$ is common. Key injectivity
+is a finite check over all rows (job \code{M1.run\_m1.all\_rows}; also re-derived independently). The keys are formed with
+the two lists kept apart: with one merged list $132$ rows would share keys. The three pairs are treated next.
+
+\subsection{The three collisions modulo 289}\label{main:collisions}
+
+Fix one of the three pairs $(x,y)$ and an integer function $c(\text{type},\text{residue})$. For a matrix $X$ reducing to a
+residue $z$ put
+\[
+ F(X)=\sum_{\lambda} c\bigl(\text{type of }\lambda,\ v_\lambda(z)\bigr)\,v_\lambda(X)\bmod 289 ,
+\]
+the sum over the six singleton and the fifteen pair labels. Because $v_\lambda(X)\equiv v_\lambda(z)\pmod{17}$, the term of a
+value depends only on the value and on its list, so $F$ is a function of the two lists of $X$ modulo $289$.
+
+\begin{lemma}\label{main:witness}
+Let $z$ be an interior row and $T_z=\{Y=Y^{T}: Y\one=0,\ zY+Yz=Y\}$ over $\F_{17}$. If $\sum_\lambda
+c(\text{type},v_\lambda(z))\,v_\lambda(Y)=0$ for every $Y\in T_z$, then $F$ takes one value on all symmetric idempotents modulo
+$289$ that kill $\one$ and reduce to $z$.
+\end{lemma}
+
+\begin{proof}
+Two such idempotents differ by $17Y$, and expanding $(H+17Y)^2\equiv H+17Y$ shows $Y\one=0$ and $zY+Yz=Y$ modulo $17$, so
+$Y\in T_z$; then $F(H+17Y)-F(H)=17\sum_\lambda c(\cdot)\,v_\lambda(Y)\equiv0\pmod{289}$.
+\end{proof}
+
+For each pair the coefficient functions of \code{SHORT.json} (nine or ten nonzero coefficients, different on singletons
+and on pairs of the same residue) satisfy the hypothesis at both rows ($\dim T_z=6$ at all six rows), and on one idempotent
+lift of each row the values are
+\[
+ \begin{gathered}F=261,\ 159\quad\text{(B39771, B39775)},\qquad F=167,\ 116\quad\text{(B43653, B43654)},\\ F=169,\ 118\quad\text{(B57837, B57840)}.\end{gathered}
+\]
+An actual interior plane projector is an idempotent, so its value modulo $289$ is the value of its row; equal lists give
+equal values; the values differ, so no pair of plane projectors with equal lists reduces one to each row, in either order.
+Three implementations agree: the original reader, an independent frozen test (with a merged-list control: when the
+coefficients may depend on the residue only, no witness exists and the necessary linear system is consistent, so the
+exclusion really uses two separate lists), and a third check with its own lift $H=U+17[(1-z)M(1-z)-zMz]$, $M=(U^2-U)/17$,
+where $U$ is the integer lift of $z$ with $U\one=0$. The original proof, an inconsistent linear system (coefficient rank $42$,
+augmented rank $43$ in both orders), is kept as a control.
+
+\begin{lemma}[relabelling, G5]\label{main:relabel}
+There are permutations $a,b$ with $a\cdot x(P)=b\cdot x(P')=x$ for one row $x$. Replacing $P$ by $a\cdot P$ and $P'$ by
+$b\cdot P'$ keeps both lists. After this, $X$ and $X'$ have the same $t$, the same residue $x$, the same trace $2t$ and the
+same two lists. The admissible $a$ form a coset $\Stab(x)a_0$, and any choice works.
+\end{lemma}
+
+After relabelling, $X$ and $X'$ agree modulo $17$ label by label, but their values need not agree label by label on a class
+with two or more labels (with fifteen pair values in seventeen residues this is the generic case). The row claim is
+therefore stated for equal \emph{unlabelled} lists.
+
+\begin{definition}[row claim]\label{main:rowclaim}
+For a row $x$ with first byte $s$, $R(x)$ is the statement: for every $j\ge0$ with $17^{j}\equiv s\pmod{17}$ and every two
+primitive symmetric $X,X'$ over $\Zp$ with $X\one=X'\one=0$, $\tr X=\tr X'=2\cdot17^{j}$, $X^2=17^{j}X$, $X'^2=17^{j}X'$,
+both reducing to $x$ and with equal lists, there is $g\in\Stab(x)$ with $X'=g\cdot X$.
+\end{definition}
+
+\begin{lemma}[assembly]\label{main:assembly}
+If $R(x)$ holds for every row, Theorem~\ref{main:thm-L} holds.
+\end{lemma}
+
+\begin{proof}
+With $a,b$ from Lemma~\ref{main:relabel} and $g$ from $R(x)$, $b\cdot P'=g\cdot(a\cdot P)$, so $P'=(b^{-1}ga)\cdot P$; the
+factor $t$ cancels.
+\end{proof}
+
+Every route below proves $R(x)$ from functions of the lists that are common to $X$ and $X'$: the sub-multiset of values on
+each class and, at a common depth and direction, on finer sub-classes; their sums and power sums. There are three
+patterns. (A) A contradiction at the depth of $X'-X$ (linear rows). (B) Separation of $\Stab(x)$-orbits by the full
+invariant algebra in an equivariant chart through every solution (symmetric rows). (C) Scaling both chart parameters by
+$17^{e}$ at the smaller valuation, aligning the leading directions by an element of $\Stab(x)$ and concluding at the next
+level (short tests, rank one, the exceptional rows). Directions are compared up to $\Stab(x)\times\F_{17}^{*}$; the scalar
+is absorbed by homogeneity and never used as a symmetry of the planes.
+
+\section{The common rows}\label{main:common}
+
+\subsection{Trivial stabilizer: the linear route}\label{main:linear}
+
+\begin{proposition}\label{main:prop-linear}
+Let $x$ be a row with $\Stab(x)=1$. On the $21$-dimensional space of symmetric $H\in M_6(\F_{17})$ consider the $28$
+linear forms of
+\[
+ M(H)=\bigl(H\one,\ \tr H,\ xH+Hx-sH\bigr)
+\]
+($6+1+21$ coordinates) together with one form $\sum_{\lambda\in C}v_\lambda(H)$ for each class $C$ of $x$. If these forms
+have rank $21$, then $R(x)$ holds.
+\end{proposition}
+
+\begin{proof}
+Let $X\ne X'$ be as in Definition~\ref{main:rowclaim} and write $X'-X=17^{e}H$ with $e\ge1$ and $H$ primitive. Then
+$H\one=0$ and $\tr H=0$. From $X'^2-X^2=t(X'-X)$ we get $XH+HX-tH+17^{e}H^2=0$, so $xH+Hx-sH\equiv0$. For a class $C$ the
+values of $X$ on $C$ and those of $X'$ on $C$ form the same multiset (the sub-multiset of a list with a fixed residue), so
+their sums agree and $\sum_{\lambda\in C}v_\lambda(H)=0$. Rank $21$ forces $H\equiv0$, a contradiction. Hence $X'=X$, and
+$g=1$.
+\end{proof}
+
+The rank is checked on all $64{,}525$ rows with trivial stabilizer ($31{,}529$ interior, $32{,}948$ of rank two and $48$ of
+rank one) by jobs \code{M2.replay} and \code{M1.run\_m1.all\_rows} and by two further implementations. No smoothness or
+normal form is needed at the boundary.
+
+\begin{example}[an ordinary row]\label{main:example-linear}
+Row B34387 has the bytes
+\begin{center}\code{0100000000031000030606020e0b0b0f00050c0a0710},\end{center}
+that is, $s=1$ and
+\[
+ x=\begin{pmatrix}
+ 0&0&3&6&6&2\\ 0&0&14&11&11&15\\ 3&14&0&0&5&12\\ 6&11&0&0&10&7\\ 6&11&5&10&3&16\\ 2&15&12&7&16&16
+ \end{pmatrix}\bmod 17,
+\]
+a plane projector modulo $17$ with trivial stabilizer. Its singleton values are $(0,0,0,0,3,16)$ and its pair values are
+$v_{01}=0$, $v_{02}=6$, $v_{03}=12$, $v_{04}=15$, $v_{05}=3$, $v_{12}=11$, $v_{13}=5$, $v_{14}=8$, $v_{15}=12$, $v_{23}=0$,
+$v_{24}=13$, $v_{25}=6$, $v_{34}=6$, $v_{35}=13$, $v_{45}=0$. So there are twelve classes: singletons with residue $0$
+(labels $0,1,2,3$), $3$ (label $4$), $16$ (label $5$); pairs with residue $0$ $(01,23,45)$, $6$ $(02,25,34)$, $12$ $(03,15)$,
+$13$ $(24,35)$, and single labels with residues $3$ $(05)$, $5$ $(13)$, $8$ $(14)$, $11$ $(12)$, $15$ $(04)$. The map $M$ has
+rank $15$, so its kernel, the tangent space of the planes at $x$, has dimension $6$; the twelve class sums have rank $12$;
+together the rank is $21$. So two plane projectors over $\Qp$ reducing to B34387 with equal lists are equal, although
+eight of the twelve classes have more than one label, so the lists do not say which label carries which value.
+(Computed by the paper's example script; the row's line in \code{data/rows.tsv.gz} names the plan jobs that check the
+same rank as part of all $64{,}525$ rows.)
+\end{example}
+
+\subsection{Symmetric rows: the invariant algebra}\label{main:algebra}
+
+For the $5{,}547$ rows with nontrivial stabilizer $G=\Stab(x)$ that are not treated elsewhere ($4{,}395$ interior and
+$1{,}152$ of rank two) the argument is pattern (B). Lift $x$ entry by entry to a $G$-fixed integral matrix $B$ and write
+$X=B+U$. The equations at the exact $t$ become $c+AU+Q(U)=0$ with $c\equiv0$, $A\equiv M$ and $Q(U)=(0,0,U^2)$. An averaged
+generalized inverse of $M$ gives a $G$-equivariant projector $\Pi$ and an integral operator $L$ such that every actual
+solution satisfies $U=w-LF(c+Q(U))$ with $w=(1-\Pi)U$; for each $w$ in $17\ker\Pi$ there is exactly one small solution,
+an integral $G$-equivariant power series in $w$. The kernel splits into fixed variables $a$ and moving variables $z$. For a
+class $C$ with one representative $c_C$, the power sums of orders $1,\dots,|C|$ of $v_\lambda(B+U)-c_C$ over $\lambda\in C$ are
+integral invariant series known from the lists. The finite check computes, degree by degree, the number of indecomposable
+invariants of $G$ on the moving variables (Reynolds sums modulo the ideal of lower invariants) and verifies that the
+observed series generate them, stopping only when the ideal generated in lower degrees contains the whole next
+homogeneous space. Then equal observations give equal values of every invariant series, and two different $G$-orbits of
+solutions would be separated by an invariant; so the solutions are in one $G$-orbit. The details, with the lifting of the
+cotangent statement from the residue field to $\Zp$, are in Appendix~\ref{red:sec:algebra}; the check is job \code{M2.replay}
+(\code{symmetric.py} inside the module archive). Two further implementations agree with it: an earlier one (own
+complement, Molien series and Reynolds operator) and one written for this edition, which reproduces, for every one of the
+$5{,}571$ rows of this route and the short tests, the stabilizer order, the outcome and the whole degree-by-degree profile
+of the stored table.
+
+\subsection{Short tests}\label{main:short}
+
+Seven rows with an involution and seventeen with an element of order three are not finished by the invariant test; for
+all of them the fixed dimension is two and the moving dimension four. Two observed linear combinations with a unit fixed
+minor select a common slice, on which the fixed parameter is an invariant function of the moving one without a linear
+term. For order two the invariant quadrics have codimension one and their annihilator is a symmetric $4\times4$ matrix of
+rank four, so equal quadratic data force $uu^{T}-vv^{T}$ to be a multiple of a rank-four matrix, hence $v=\pm u$, and the
+derivative has rank four at every nonzero $u$. For order three the moving space is $K^2$ over the quadratic extension $K$
+of $\F_{17}$ (which has no nontrivial cube roots of unity), the four invariant quadrics are the entries of the Hermitian
+tensor $uu^{*}$, and on each of the $290$ $K$-lines the reduced invariant cubics separate the points up to the group. Scaling
+both moving parameters by $17^{e}$ at the smaller valuation and using the unit derivative minor gives $R(x)$ at every depth.
+Job \code{M2.replay} (\code{tiny.py}) checks the finite data of all $24$ rows.
+
+\input{plane17_body2}

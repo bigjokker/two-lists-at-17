@@ -1,0 +1,13 @@
+{
+ "reps_path": "bot_work/after228/base/REPS.bin",
+ "reps_sha256": "d67ca9843892cab2c43ec70ed5bc40f13c42dfa6f2d5959addea8cea3166af01",
+ "reps_bytes": 1547260,
+ "record_size": 22,
+ "records": {
+  "45136": "0101010808090910050c00000c050000090000000008",
+  "58580": "010303060609090e01100000100100000b0000000008",
+  "70006": "0109090c0c0e0e08000000000000000005070a0a0703",
+  "70301": "010d0d0d101010020202101002100210101002090909"
+ },
+ "note": "B = zero-based record index; bytes: scale, six diagonal entries, fifteen off-diagonal entries (01,02,03,04,05,12,13,14,15,23,24,25,34,35,45), all mod 17."
+}

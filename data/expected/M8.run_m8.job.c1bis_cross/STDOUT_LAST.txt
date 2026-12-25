@@ -1,0 +1,1 @@
+{"p": 17, "centre": "cross", "orbit_pairs": 1184, "excluded": 832, "open": 352, "orbit_pairs_with_unsaturated_points": 0, "console_window": 0, "seconds": <T>}

@@ -1,0 +1,43 @@
+
+\section{Finite checks cited in this appendix}\label{red:sec:checks}
+
+Every check reads only the residue file of the census (\texttt{REPS.bin}, $70{,}330$ records of $22$ bytes: $s$, the six diagonal
+residues, the fifteen residues above the diagonal in lexicographic order) and, where stated, a small data file. All run with
+Python~3.11 and assertions enabled (\texttt{python -I -B}); the first five need only the standard library, \texttt{masses} needs
+NumPy and \texttt{rank\_one/identities} needs SymPy. Times and peaks are for one core of the machine used.
+
+\small
+\begin{longtable}{@{}p{0.18\textwidth}p{0.49\textwidth}p{0.27\textwidth}@{}}
+\toprule
+Check & What it verifies & Expected result\\
+\midrule
+\endhead
+\texttt{census} & every row satisfies \eqref{red:eq:residue} for its stratum, with the factorizations of Lemma~\ref{red:lem:factor}
+on the boundary; stabilizers by all $720$ permutations and by the sorted-diagonal rule (equal on every row); each record least in
+its orbit, records increasing; orbit sums; join with the row index (identifier, bytes, stratum, stabilizer); the two partitions &
+PASS; $35{,}950/264/34{,}116$; orbit sums $24{,}221{,}090$, $83{,}520$, $24{,}137{,}280$; $70{,}096+216+18$ (11~s, 160~MiB)\\
+\texttt{masses} & every plane of $\bar V$ by the rank of its Gram matrix at $q=5,7,11,13,17$; isotropic vectors; invertible
+symmetric $2\times2$ matrices; a pure-Python repeat at $q=5,7$ & PASS; at $17$: $24{,}221{,}090$, $1{,}508{,}580$, $5{,}220$;
+$83{,}521$; $4{,}624$ (1~s, 120~MiB)\\
+\texttt{witness} & keys and the three collisions; the witness conditions of Lemma~\ref{red:lem:witness} in both forms; the
+admissible spaces and separating functionals; the coefficients of Table~\ref{red:tab:witness} with three kinds of lift; the old
+system ($42$ vs $43$, both orders) and Farkas agreement; spoiled coefficients, merged lists, self-pairs, individual matchings &
+PASS; $70{,}327$ keys; values $261/159$, $167/116$, $169/118$ (2~s, 140~MiB)\\
+\texttt{tiny} & the three exclusions in fifty lines (any platform); prints the worked calculation with \texttt{--worked} & PASS\\
+\texttt{linear} & rank of $\mathcal M_r$ on every row; the controls of Remark~\ref{red:rem:linear-controls} & PASS; $64{,}525$
+rows of rank $21$; $5{,}805$ below (2~min, 50~MiB)\\
+\texttt{common/}\allowbreak\texttt{invariant} & the invariant test of \S\ref{red:sec:algebra} by new code at every row of the
+algebra and small-group routes, degree by degree, and its profile against the original table & PASS; $5{,}547$ pass,
+$7+17$ fall short; profiles equal (2~min, 70~MiB)\\
+\texttt{common/}\allowbreak\texttt{replay} & the original programs of the common routes (tables of the linear, algebra and small-group routes,
+regenerated and compared byte for byte with the shipped tables) & ``PASS 70330 rows, 70096 here, 234 for other proofs''\\
+\texttt{rank\_one/}\allowbreak\texttt{shapes} & the finite inputs of \S\S\ref{red:sec:shapes}--\ref{red:sec:averages} & PASS; $17$ shapes, $264$ orbits;
+ranks $4$ and $8,7,7,5,7,5,8,5$\\
+\texttt{rank\_one/}\allowbreak\texttt{identities} & the identities of \S\S\ref{red:sec:blocks}--\ref{red:sec:last} over $\mathbb Q$ and the residue
+conditions at $17$ & PASS; $24$ checks\\
+\texttt{rank\_one/}\allowbreak\texttt{original} & the original programs \texttt{check17}, \texttt{local}, \texttt{fixed}, \texttt{identities} & byte-equal
+outputs; ``PASS 38 symbolic identities and residue conditions''\\
+\bottomrule
+\end{longtable}
+
+A failure of any check is reported as FAIL with the first failing item; a check that stops early reports nothing as passed.

@@ -1,0 +1,1 @@
+PASS M8 decide: four centres decided, every successor list complete, cross joined to M4

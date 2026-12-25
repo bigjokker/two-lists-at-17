@@ -1,0 +1,1 @@
+{'support': {'checked': 74613, 'support_counts': [(4, False, 16), (4, True, 4), (5, False, 32), (5, True, 16), (6, False, 80), (6, True, 104)], 'orbits': 132, 'flip_cases': 208, 'steps': 16}, 'examples': [[(1, 16, 4, 13), 68, 18], [(1, 33, 38, 64), 68, 18], [(1, 33, 38, 30), 68, 18]]}

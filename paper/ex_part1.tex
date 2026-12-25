@@ -1,0 +1,183 @@
+
+\section{Scope and what each exceptional row receives}\label{ex:sec:scope}
+
+Of the $70{,}330$ residue rows of the census, $70{,}312$ are decided by the common routes (linear, algebra, short
+tests, rank-one boundary). This appendix decides the remaining eighteen. All eighteen are interior rows: the scale
+byte is $1$, so the clearing power is $t=1$, the two planes $P,P'$ are integral, and their common reduction $x$ is
+the orthogonal projector of a nondegenerate plane over $\mathbb F_{17}$. For each of them we prove the row claim
+\begin{quote}
+$R(x)$: if $P,P'$ are plane projectors over $\mathbb Z_{17}$ with $P\equiv P'\equiv x \pmod{17}$ and equal
+unlabelled lists, then $P'=gPg^{T}$ for some $g\in\operatorname{Stab}(x)$.
+\end{quote}
+The global reduction hands over exactly this and nothing more: a row $x$ (its $22$ bytes), the exact $t$, the group
+$\operatorname{Stab}(x)$ and two primitive lifts with equal lists. No label of one plane is identified with a label
+of the other. Every argument below uses only functions of the two lists: for each list and each residue $c$, the
+sub-multiset of entries congruent to $c$ (a \emph{class}), and, once a common depth $e$ and a common direction are
+established by a vertex permutation, the finer sub-multisets of Lemma~\ref{ex:lem:V}. No step compares labelled
+values label by label.
+
+\paragraph{The eighteen rows.} Table~\ref{ex:tab:rows} lists them with the module that decides each. The rows were
+bound from the bytes of \texttt{data/REPS.bin}: the stabiliser was computed over all $720$ permutations, and each row
+was checked to be a symmetric idempotent mod $17$ with $x\mathbf 1=0$ and trace $2$ (test T2). The routes of the
+other $70{,}312$ rows contain none of them.
+
+\begin{table}[ht]\centering\footnotesize
+\begin{tabular}{llrll}
+\hline
+row & name & $|\mathrm{Stab}|$ & diagonal mod 17 & module \\ \hline
+B34385, B52042 & rectangles & 4 & $0^4 1^2$, $2^4 14^2$ & rectangles \\
+B58141, B58924 & rectangles & 4 & $3^4 12^2$, $3^2 16^4$ & rectangles \\
+B65438, B70246 & rectangles & 4 & $5^4 8^2$, $11^4 13^2$ & rectangles \\
+B45136, B58580 & order four & 4 & $1^2 8^2 9^2$, $3^2 6^2 9^2$ & small rows \\
+B70006 & order four & 4 & $9^2 12^2 14^2$ & small rows \\
+B70301 & order six & 6 & $13^3 16^3$ & small rows \\
+B67353, B67355 & T12, T14 & 6 & $6^6$ & S3 \\
+B67352 & hexagon & 12 & $6^6$ & hexagon \\
+B37041 & square & 16 & $0^2 9^4$ & square \\
+B70167 & quadruple pair & 48 & $10^4 15^2$ & centres \\
+B34741 & triangle with zeros & 36 & $0^3 12^3$ & centres \\
+B67354 & doubled triangle & 48 & $6^6$ & centres (S3 class via S3) \\
+B70015 & cross & 16 & $9^2 13^4$ & centres (via cross certificates) \\ \hline
+\end{tabular}
+\caption{The eighteen exceptional rows (module names of the archive: rectangles M6, small rows M6b, S3 and hexagon
+M5, square M7, centres M8, cross certificates M4). Bytes in \texttt{out/ROWS18.json}.}\label{ex:tab:rows}
+\end{table}
+
+\paragraph{Charts (test T1).} Each module works in a chart $t\mapsto \operatorname{rowspace}(B_W+tB_N)$, where the two
+rows of $B_W$ span a rational centre plane $W_0$ and the three rows of $B_N$ a complement in the sum-zero space $V$.
+For every chart used for the eighteen rows we checked, from the module's own constants: the projector $P_0$ of $W_0$
+is $17$-integral and, under the module's map from chart vertices to stored vertices, $P_0\bmod 17$ is the stored row;
+the five rows are independent mod $17$ and both Gram determinants are units, so $t\in 17\,M_{2\times 3}(\mathbb
+Z_{17})$ parametrises the whole residue disc (a plane reducing to $W_0$ has a basis $A B_W+BB_N$ with $A$ invertible and
+$B\equiv 0$, and $t=A^{-1}B$); and $\operatorname{Stab}(x)$ fixes $W_0$ exactly, so it acts linearly on $t$ by
+$t\mapsto a^{-1}tb$ where $B_WS^{T}=aB_W$, $B_NS^{T}=bB_N$. Two charts need a relabelling: the triangle with zeros
+(chart vertex $i\mapsto$ stored vertex $(3,4,5,0,1,2)_i$) and the hexagon of the S3/hexagon module ($i\mapsto
+(0,1,4,3,5,2)_i$; the module's own programs do not read the stored row, so this binding is supplied by T1). A vertex
+relabelling preserves both lists and conjugates the stabiliser, so $R(x)$ for the chart's row is $R$ of the stored
+row.
+
+\section{Common tools}\label{ex:sec:tools}
+
+Fix an exceptional row with a $G$-fixed centre plane $W_0$, $G=\operatorname{Stab}(x)$, and a chart as above. Write
+$v_\lambda(t)$ for the labelled values ($\lambda$ a singleton or a pair). They are power series in $t$ with
+coefficients in $\mathbb Z_{(17)}$, convergent on $17\mathbb Z_{17}^{6}$, since the Gram determinant is a unit.
+
+\begin{lemma}[relabelling]\label{ex:lem:R}
+Let $P,P'$ be in the disc with parameters $t=17^{e}x$, $t'=17^{e}x'$ ($e$ the smaller valuation), and suppose
+$x'\equiv gx \pmod{17}$ for some $g\in G$. Then $P''=g^{-1}\cdot P'$ has the same two lists as $P'$, lies in the disc,
+and has parameter $17^{e}x''$ with $x''\equiv x$. Every function of the lists, of $e$ and of the direction
+$\omega=x\bmod 17$ takes the same value at $P'$ and $P''$. If $P''=h\cdot P$ with $h\in\operatorname{Stab}_G(\omega)$
+then $P'=gh\cdot P$.
+\end{lemma}
+\begin{proof}
+A vertex permutation permutes the singleton labels among themselves and the pair labels among themselves, so both
+multisets are unchanged; $g^{-1}$ fixes $x$, so the disc is preserved; $G$ acts linearly on $t$. The last statement is
+the definition of the action.
+\end{proof}
+Directions are tested up to $G\times\mathbb F_{17}^{*}$: for $\omega=ck\omega_0$ ($k\in G$, $c$ a unit) one applies
+$k^{-1}$ to both planes and substitutes $\xi\mapsto\xi/c$ in homogeneous forms. The scalar $c$ is never applied to a
+plane.
+
+\begin{lemma}[Lemma S]\label{ex:lem:S}
+Let $H$ be a finite group of order prime to $17$ acting linearly on $\mathbb Z_{17}^{m}$, and let $f_1,\dots,f_r$ be
+$H$-invariant series whose reductions span the cotangent space $\mathfrak m_H/\mathfrak m_H^{2}$ of
+$\mathbb F_{17}[[\xi]]^{H}$. If two points $\xi,\xi'\in(17\mathbb Z_{17})^{m}$ have $f_i(\xi)=f_i(\xi')$ for all $i$,
+then $\xi'=h\xi$ for some $h\in H$.
+\end{lemma}
+\begin{proof}
+By graded Nakayama mod $17$ and $17$-adic approximation the $f_i$ generate the complete ring $\mathbb
+Z_{17}[[\xi]]^{H}$ topologically ($|H|$ is a unit, so invariants commute with reduction). The two evaluation maps
+agree on this ring; their kernels are primes of $\mathbb Z_{17}[[\xi]]$ over the same prime of the invariant ring,
+hence $H$-conjugate, and a $\mathbb Z_{17}$-algebra map to $\mathbb Z_{17}$ is determined by its kernel.
+\end{proof}
+For $H=1$ this is the inverse function theorem: the Jacobian has rank $m$ mod $17$. Noether's bound limits the
+cotangent space to degrees $\le|H|$.
+
+\begin{lemma}[cone lemma]\label{ex:lem:C}
+Suppose the class sums have independent differentials on the $G$-fixed tangent space $T^{G}$ (dimension $a$), so
+that $a$ of them are coordinates on the fixed locus and every level set (slice) is a $G$-stable smooth subvariety
+through a unique exactly $G$-fixed plane, with transversal coordinates $w\in T'(\mathbb Z_{17})$, $T'$ the $G$-stable
+complement. Let $\Lambda$ be a set of forms on $T'(\mathbb F_{17})$, each certified on every slice
+(Lemma~\ref{ex:lem:D}). Assume
+\begin{itemize}
+\item[(C1)] if $h(\omega)=h(\omega')$ for all $h\in\Lambda$, with $\omega,\omega'$ not both zero, then $\omega'\in
+G\omega$;
+\item[(C2)] for every nonzero $\omega$ with stabiliser $H$, the translates $h(\omega+\xi)-h(\omega)$, $h\in\Lambda$,
+together with the functions of Lemmas~\ref{ex:lem:V} and \ref{ex:lem:W} at $\omega$, satisfy Lemma~\ref{ex:lem:S} for
+$H$, or recursively this lemma.
+\end{itemize}
+Then two planes of the disc with equal lists are $G$-related.
+\end{lemma}
+\begin{proof}
+Equal lists give equal class sums, hence one slice. If both transversal coordinates vanish the planes coincide.
+Otherwise let $e\ge1$ be the smaller valuation, $w=17^{e}x$, $w'=17^{e}x'$. A function with leading form $h$ of degree
+$d$ satisfies $17^{-de}f(w)\equiv h(x)$, so (C1) gives $x'\equiv gx$; apply Lemma~\ref{ex:lem:R}. Write
+$x=\hat\omega+\xi$, $x''=\hat\omega+\xi''$ with $\hat\omega$ an exactly $H$-fixed lift (average any lift over $H$) and
+$\xi,\xi''\equiv0$. The rescaled functions $17^{-de}(f(17^{e}(\hat\omega+\xi))-f(17^{e}\hat\omega))$ are integral
+$H$-invariant series in $\xi$ with reductions the translates, and agree at $\xi,\xi''$. Lemma~\ref{ex:lem:S} (or the
+same argument one level down) gives $\xi''=k\xi$, $k\in H$.
+\end{proof}
+At an isolated rational centre ($T^{G}=0$, the square and the four centres) there is no slice: $a=0$ and the cone is
+the full chart.
+
+\begin{lemma}[sub-classes, Lemma V]\label{ex:lem:V}
+Let $C$ be a class whose labels have one exact base value $c_C$ at the slice centre. At $t=17^{e}(\hat\omega+\xi)$,
+$(v_\lambda(t)-c_C)/17^{e}\equiv L_\lambda(\omega)$, $L_\lambda$ the linear part. Hence for every residue $r$ the
+sub-multiset of entries of $C$ with $(v-c_C)/17^{e}\equiv r$ is $\{v_\lambda(t):\lambda\in C_r(\omega)\}$,
+$C_r(\omega)=\{\lambda\in C: L_\lambda(\omega)=r\}$, a function of the lists, $e$ and $\omega$; its power sums reduce
+to $\sum_{\lambda\in C_r(\omega)}L_\lambda(\xi)^{k}$ at the next level.
+\end{lemma}
+Its refinements are: Lemma V2 (an exact linear relation $\sum_s c_s\Lambda_s=0$ among sub-class linear parts gives a
+function whose rescaling by $17^{-2e}$ reduces to $q(\omega+\xi)$, $q=\sum_s c_s\sum_{\lambda\in s}Q_\lambda$),
+Lemma V$''$ (a sub-class with one exact linear part splits further by the residue of $(Q_\lambda-\mathrm{mean}\,Q)(\omega)$;
+in a pair test only when the matched sub-classes are pure on both sides), and the two forms of the finer algebra:
+
+\begin{lemma}[finer algebra, Lemma W]\label{ex:lem:W}
+Let $A_\omega$ be the algebra generated by $f_{s,k}=\sum_{\lambda\in s}(v_\lambda-c_C)^{k}$ over the sub-classes $s$ at
+$\omega$. (a) If $F\in A_\omega$ has exactly vanishing jets below degree $d$ at the centre, then
+$17^{-de}F(17^{e}(\hat\omega+\xi))$ reduces to $F_d(\omega+\xi)$, an $H$-invariant function usable in (C2) at $\omega$.
+(b) For a colliding pair $(\omega,\omega')$ with matched sub-classes, if $\Pi(f)$ and $\Pi(f')$ have exactly vanishing
+jets below degree $d$, then $\Pi(f)_d(\omega)\equiv\Pi(f')_d(\omega')$; a pair violating one such congruence carries
+no pair of planes, at every depth.
+\end{lemma}
+Exact vanishing of the lower jets is certified by saturation: the lattice of jets through degree $d-1$ of all words in
+the generators has the same rank over $\mathbb Q$ and mod $17$. At the cross every exclusion of form (b) is shipped as
+an explicit certificate (Section~\ref{ex:sec:centres}).
+
+\begin{lemma}[second-order pair test, C1-bis]\label{ex:lem:C1bis}
+At an isolated rational centre, if two planes with equal lists have leading directions $\omega,\omega'$ at the same
+depth (or $\omega'=0$), then the first-order profiles agree and
+$\mathrm{Lmap}(x,x')\equiv-17^{e}q \pmod{17^{e+1}}$, where $\mathrm{Lmap}$ collects the differences of matched sub-class
+sums of linear parts and $q$ those of the second-order parts at $(\omega,\omega')$. If the lattice
+$\mathrm{Lmap}(\mathbb Z_{(17)}^{12})$ is saturated, $q\bmod 17$ lies in the image of $\mathrm{Lmap}\bmod 17$; a pair
+with $q$ outside the image carries no pair of planes.
+\end{lemma}
+
+\begin{lemma}[certification of leading forms; Lemma D]\label{ex:lem:D}
+On a slice through an exactly $K$-fixed centre, with $K$ of order prime to $17$ acting without invariant vectors on
+the transversal $w$, let $F$ be the functions of the lists in use and $J$ the $\mathbb Z_{17}$-span of their slice
+quadrics. A formal leading form of degree $d$ (computed mod $17$) is the reduction of an exact function of order $d$ on
+every slice when the lattice of jets of degree $<d$ is saturated. Concretely:
+\begin{itemize}
+\item degree $2$: no condition (linear parts of invariant functions vanish exactly at an exactly fixed centre);
+\item degree $3$ (H2): $J$ is saturated if the quadrics are complete, or of codimension one and annihilated by an exact
+functional $\tau:A_2(\mathbb Z_{17})\to\mathbb Z_{17}$ nonzero mod $17$ (Lemma M$^{*}$, the minor pairing of an
+antipodal involution $s\in K$);
+\item degree $4$ (H3): the lattice of (quadric, cubic) jets is saturated if $J$ is and the cubics are complete.
+\end{itemize}
+\end{lemma}
+The proofs are in the descent appendix (statements D1--D7). The essential points: a function with a
+merely-congruent linear part is useless at large depth (the linear term $17^{n+e}$ beats $17^{2e}$ when $e>n$), so the
+slice centre and the lift $\hat\omega$ must be exactly fixed; and the formal cubic $\sum L^{3}$ of a sub-class is
+certified only under H2. Lemma M$^{*}$ (proved in the earlier internal edition and read independently twice since) states that
+for functions in the class generated by sums over $s$-stable label sets of functions of one labelled value, the Hessian
+on $T^{s,-}$ pairs to zero with the antipodal minor tensor $\tau_s$; merely $s$-invariant functions do not have this
+property.
+
+\section{The ledger: one decision per row}\label{ex:sec:ledger}
+
+Each row has exactly one primary decision (Table~\ref{ex:tab:ledger}). Inside a row's chain another module may be
+called as a step: the first comparison at the cross uses the $352$ explicit certificates of M4, and the S3 class of the
+doubled triangle uses S3.md (M5). These calls are steps of B70015 and B67354; they are not decisions of other rows. The
+$44$ class certificates of M4 repeat $44$ of the $352$ pair exclusions up to a common scalar and decide nothing new,
+so the $396$ certificates that M4 verifies amount to $352$ exclusions (test T6).

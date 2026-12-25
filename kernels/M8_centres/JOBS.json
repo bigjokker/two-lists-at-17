@@ -1,0 +1,915 @@
+{
+ "module": "M8_centres",
+ "note": "Accepted R229 centre runs (claude/r229/assembly/centres, CENTRES.md); args as launched, with the output folder written OUT/. CT_CENTRE = centre.",
+ "jobs": [
+  {
+   "id": "ring_quad_pair",
+   "centre": "quad_pair",
+   "role": "chain",
+   "program": "ct_ring.py",
+   "args": [
+    "OUT/RING_quad_pair.json"
+   ],
+   "output": "RING_quad_pair.json",
+   "inputs": [],
+   "expected_sha256": "66124e288c27abfcc4ac6cf5922c6114e22cba418926f290fe4bf8540b7f5a4a",
+   "r229_tag": "cr229_ring_quad_pair",
+   "r229_launch_record": "claude/r229/assembly/centres/logs/cr229_ring_quad_pair_launch.json",
+   "r229_code_sha256": "c58ed231bb6a2ad30e9a3a76a978c9241764066d1ba1dd12e383790bced05b09",
+   "r229_seconds": 5.4,
+   "r229_peak_job_commit_bytes": 217968640,
+   "r229_mem_limit_mib": 700
+  },
+  {
+   "id": "ring_doubled_triangle",
+   "centre": "doubled_triangle",
+   "role": "chain",
+   "program": "ct_ring.py",
+   "args": [
+    "OUT/RING_doubled_triangle.json"
+   ],
+   "output": "RING_doubled_triangle.json",
+   "inputs": [],
+   "expected_sha256": "5a8f2d7167f5bb42dac31f407b0ad96eb0e5882a1d179cef3191ade05cbebec3",
+   "r229_tag": "cr229_ring_doubled_triangle",
+   "r229_launch_record": "claude/r229/assembly/centres/logs/cr229_ring_doubled_triangle_launch.json",
+   "r229_code_sha256": "c58ed231bb6a2ad30e9a3a76a978c9241764066d1ba1dd12e383790bced05b09",
+   "r229_seconds": 3.5,
+   "r229_peak_job_commit_bytes": 127873024,
+   "r229_mem_limit_mib": 700
+  },
+  {
+   "id": "ring_triangle_zeros",
+   "centre": "triangle_zeros",
+   "role": "chain",
+   "program": "ct_ring.py",
+   "args": [
+    "OUT/RING_triangle_zeros.json"
+   ],
+   "output": "RING_triangle_zeros.json",
+   "inputs": [],
+   "expected_sha256": "3033edd4da49dfd9fbe50178fd9977373278691af9be14c31f990dfce65ef6c9",
+   "r229_tag": "cr229_ring_triangle_zeros",
+   "r229_launch_record": "claude/r229/assembly/centres/logs/cr229_ring_triangle_zeros_launch.json",
+   "r229_code_sha256": "c58ed231bb6a2ad30e9a3a76a978c9241764066d1ba1dd12e383790bced05b09",
+   "r229_seconds": 3.6,
+   "r229_peak_job_commit_bytes": 127696896,
+   "r229_mem_limit_mib": 700
+  },
+  {
+   "id": "ring_cross",
+   "centre": "cross",
+   "role": "chain",
+   "program": "ct_ring.py",
+   "args": [
+    "OUT/RING_cross.json"
+   ],
+   "output": "RING_cross.json",
+   "inputs": [],
+   "expected_sha256": "3848351a035ffc08afdc65b0ad7e7a1bdacd6d3e2f91ab327ba6f3d7b784beb5",
+   "r229_tag": "cr229_ring_cross",
+   "r229_launch_record": "claude/r229/assembly/centres/logs/cr229_ring_cross_launch.json",
+   "r229_code_sha256": "c58ed231bb6a2ad30e9a3a76a978c9241764066d1ba1dd12e383790bced05b09",
+   "r229_seconds": 7.1,
+   "r229_peak_job_commit_bytes": 218849280,
+   "r229_mem_limit_mib": 700
+  },
+  {
+   "id": "ring_square_zeros",
+   "centre": "square_zeros",
+   "role": "control",
+   "program": "ct_ring.py",
+   "args": [
+    "OUT/RING_square_zeros.json"
+   ],
+   "output": "RING_square_zeros.json",
+   "inputs": [],
+   "expected_sha256": "8370f0bc1d43dda099b68d1f2bd0ce4aed4bffba8a67caaefca0ee497ed7a468",
+   "r229_tag": "cr229_ring_square_zeros",
+   "r229_launch_record": "claude/r229/assembly/centres/logs/cr229_ring_square_zeros_launch.json",
+   "r229_code_sha256": "c58ed231bb6a2ad30e9a3a76a978c9241764066d1ba1dd12e383790bced05b09",
+   "r229_seconds": 6.1,
+   "r229_peak_job_commit_bytes": 218869760,
+   "r229_mem_limit_mib": 700
+  },
+  {
+   "id": "census_quad_pair",
+   "centre": "quad_pair",
+   "role": "chain",
+   "program": "ct_census.py",
+   "args": [
+    "OUT/CENSUS_quad_pair.json"
+   ],
+   "output": "CENSUS_quad_pair.json",
+   "inputs": [],
+   "expected_sha256": "2c329d662a6163660d16e6a506e40aad64cc18726d8521f6315133058563d3de",
+   "r229_tag": "cr229_census_quad_pair",
+   "r229_launch_record": "claude/r229/assembly/centres/logs/cr229_census_quad_pair_launch.json",
+   "r229_code_sha256": "4a573c804b794aedeaf8f24bac93bf904e93029b1c2ebec8e5d986b119109f26",
+   "r229_seconds": 736.3,
+   "r229_peak_job_commit_bytes": 359473152,
+   "r229_mem_limit_mib": 900
+  },
+  {
+   "id": "census_doubled_triangle",
+   "centre": "doubled_triangle",
+   "role": "chain",
+   "program": "ct_census.py",
+   "args": [
+    "OUT/CENSUS_doubled_triangle.json"
+   ],
+   "output": "CENSUS_doubled_triangle.json",
+   "inputs": [],
+   "expected_sha256": "fec87270074cb23006baa7f6e9d353f37c8b86d956c3fa77462f9aeeb29b2ecb",
+   "r229_tag": "cr229_census_doubled_triangle",
+   "r229_launch_record": "claude/r229/assembly/centres/logs/cr229_census_doubled_triangle_launch.json",
+   "r229_code_sha256": "4a573c804b794aedeaf8f24bac93bf904e93029b1c2ebec8e5d986b119109f26",
+   "r229_seconds": 734.4,
+   "r229_peak_job_commit_bytes": 359350272,
+   "r229_mem_limit_mib": 900
+  },
+  {
+   "id": "census_triangle_zeros",
+   "centre": "triangle_zeros",
+   "role": "chain",
+   "program": "ct_census.py",
+   "args": [
+    "OUT/CENSUS_triangle_zeros.json"
+   ],
+   "output": "CENSUS_triangle_zeros.json",
+   "inputs": [],
+   "expected_sha256": "97db9d52508d0f27f8cea60422070d27bbced08ed8395384848ecc2d566f5305",
+   "r229_tag": "cr229_census_triangle_zeros",
+   "r229_launch_record": "claude/r229/assembly/centres/logs/cr229_census_triangle_zeros_launch.json",
+   "r229_code_sha256": "4a573c804b794aedeaf8f24bac93bf904e93029b1c2ebec8e5d986b119109f26",
+   "r229_seconds": 562.1,
+   "r229_peak_job_commit_bytes": 276979712,
+   "r229_mem_limit_mib": 900
+  },
+  {
+   "id": "census_cross",
+   "centre": "cross",
+   "role": "chain",
+   "program": "ct_census.py",
+   "args": [
+    "OUT/CENSUS_cross.json"
+   ],
+   "output": "CENSUS_cross.json",
+   "inputs": [],
+   "expected_sha256": "782b751a7b7fb48a31f24e79dc874936a4fac1409104a180e62f621d3fda9db9",
+   "r229_tag": "cr229_census_cross",
+   "r229_launch_record": "claude/r229/assembly/centres/logs/cr229_census_cross_launch.json",
+   "r229_code_sha256": "4a573c804b794aedeaf8f24bac93bf904e93029b1c2ebec8e5d986b119109f26",
+   "r229_seconds": 241.2,
+   "r229_peak_job_commit_bytes": 138276864,
+   "r229_mem_limit_mib": 900
+  },
+  {
+   "id": "c1_quad_pair",
+   "centre": "quad_pair",
+   "role": "chain",
+   "program": "ct_c1.py",
+   "args": [
+    "OUT/RING_quad_pair.json",
+    "OUT/C1_quad_pair.json"
+   ],
+   "output": "C1_quad_pair.json",
+   "inputs": [
+    "OUT/RING_quad_pair.json"
+   ],
+   "expected_sha256": "a9991d8f2a703a179b4a0a266e77f26d79a795dd5df080ae08b10eccc8faca17",
+   "r229_tag": "cr229_c1_quad_pair_064013",
+   "r229_launch_record": "claude/r229/assembly/centres/logs/cr229_c1_quad_pair_064013_launch.json",
+   "r229_code_sha256": "a489741515d4c852829271abbd6ad4d042ff4942d9bc522e166e0de3a43f6875",
+   "r229_seconds": 697.7,
+   "r229_peak_job_commit_bytes": 608567296,
+   "r229_mem_limit_mib": 900
+  },
+  {
+   "id": "c1_doubled_triangle",
+   "centre": "doubled_triangle",
+   "role": "chain",
+   "program": "ct_c1.py",
+   "args": [
+    "OUT/RING_doubled_triangle.json",
+    "OUT/C1_doubled_triangle.json"
+   ],
+   "output": "C1_doubled_triangle.json",
+   "inputs": [
+    "OUT/RING_doubled_triangle.json"
+   ],
+   "expected_sha256": "b5bc9293c2c6efb78fceed07b6c0570721a699774cc284f4b55a8c3e5d7b2e2a",
+   "r229_tag": "cr229_c1_doubled_triangle_064022",
+   "r229_launch_record": "claude/r229/assembly/centres/logs/cr229_c1_doubled_triangle_064022_launch.json",
+   "r229_code_sha256": "a489741515d4c852829271abbd6ad4d042ff4942d9bc522e166e0de3a43f6875",
+   "r229_seconds": 312.4,
+   "r229_peak_job_commit_bytes": 609923072,
+   "r229_mem_limit_mib": 900
+  },
+  {
+   "id": "c1_triangle_zeros",
+   "centre": "triangle_zeros",
+   "role": "chain",
+   "program": "ct_c1.py",
+   "args": [
+    "OUT/RING_triangle_zeros.json",
+    "OUT/C1_triangle_zeros.json"
+   ],
+   "output": "C1_triangle_zeros.json",
+   "inputs": [
+    "OUT/RING_triangle_zeros.json"
+   ],
+   "expected_sha256": "f13e9231ee79d71bfc0b27c5763d9bb4e5324eba6a6ee9524d48d8872d5c7e28",
+   "r229_tag": "cr229_c1_triangle_zeros_063230",
+   "r229_launch_record": "claude/r229/assembly/centres/logs/cr229_c1_triangle_zeros_063230_launch.json",
+   "r229_code_sha256": "a489741515d4c852829271abbd6ad4d042ff4942d9bc522e166e0de3a43f6875",
+   "r229_seconds": 408.5,
+   "r229_peak_job_commit_bytes": 610201600,
+   "r229_mem_limit_mib": 800
+  },
+  {
+   "id": "c1_cross",
+   "centre": "cross",
+   "role": "chain",
+   "program": "ct_c1.py",
+   "args": [
+    "OUT/RING_cross.json",
+    "OUT/C1_cross.json"
+   ],
+   "output": "C1_cross.json",
+   "inputs": [
+    "OUT/RING_cross.json"
+   ],
+   "expected_sha256": "4a30eacefb3c5a8e88a95146150688de9f47a44040d2d5f06af2dc55d951ce0f",
+   "r229_tag": "cr229_c1_cross",
+   "r229_launch_record": "claude/r229/assembly/centres/logs/cr229_c1_cross_launch.json",
+   "r229_code_sha256": "a489741515d4c852829271abbd6ad4d042ff4942d9bc522e166e0de3a43f6875",
+   "r229_seconds": 537.0,
+   "r229_peak_job_commit_bytes": 622039040,
+   "r229_mem_limit_mib": 1500
+  },
+  {
+   "id": "stab_quad_pair",
+   "centre": "quad_pair",
+   "role": "chain",
+   "program": "ct_stab.py",
+   "args": [
+    "OUT/CENSUS_quad_pair.json",
+    "OUT/RING_quad_pair.json",
+    "OUT/STAB_quad_pair.json"
+   ],
+   "output": "STAB_quad_pair.json",
+   "inputs": [
+    "OUT/CENSUS_quad_pair.json",
+    "OUT/RING_quad_pair.json"
+   ],
+   "expected_sha256": "d871ea11c9738c308fe4199823ad5ee262f3f27188bca887aef1df476755820f",
+   "r229_tag": "cr229_stab_quad_pair",
+   "r229_launch_record": "claude/r229/assembly/centres/logs/cr229_stab_quad_pair_launch.json",
+   "r229_code_sha256": "36d2d8c1878928fb60b8597f564d03023a820603134cc5add11c4f52a1cda65f",
+   "r229_seconds": 89.5,
+   "r229_peak_job_commit_bytes": 1140318208,
+   "r229_mem_limit_mib": 2500
+  },
+  {
+   "id": "stab_doubled_triangle",
+   "centre": "doubled_triangle",
+   "role": "chain",
+   "program": "ct_stab.py",
+   "args": [
+    "OUT/CENSUS_doubled_triangle.json",
+    "OUT/RING_doubled_triangle.json",
+    "OUT/STAB_doubled_triangle.json"
+   ],
+   "output": "STAB_doubled_triangle.json",
+   "inputs": [
+    "OUT/CENSUS_doubled_triangle.json",
+    "OUT/RING_doubled_triangle.json"
+   ],
+   "expected_sha256": "667cfaaf59e5d9f39ed9afe324d190fcdb616916d81f842acd915e843375fa1c",
+   "r229_tag": "cr229_stab_doubled_triangle_063230",
+   "r229_launch_record": "claude/r229/assembly/centres/logs/cr229_stab_doubled_triangle_063230_launch.json",
+   "r229_code_sha256": "3cc02a10b3be8f5c882de97416fb6552eb2fc578792b348a35956420655feb3f",
+   "r229_seconds": 45.0,
+   "r229_peak_job_commit_bytes": 93716480,
+   "r229_mem_limit_mib": 1300
+  },
+  {
+   "id": "stab_triangle_zeros",
+   "centre": "triangle_zeros",
+   "role": "chain",
+   "program": "ct_stab.py",
+   "args": [
+    "OUT/CENSUS_triangle_zeros.json",
+    "OUT/RING_triangle_zeros.json",
+    "OUT/STAB_triangle_zeros.json"
+   ],
+   "output": "STAB_triangle_zeros.json",
+   "inputs": [
+    "OUT/CENSUS_triangle_zeros.json",
+    "OUT/RING_triangle_zeros.json"
+   ],
+   "expected_sha256": "0781d9cc6ce4d6623078dc8220029dc6f9e1d50be733e6222dc90e4ce099eda9",
+   "r229_tag": "cr229_stab_triangle_zeros_b",
+   "r229_launch_record": "claude/r229/assembly/centres/logs/cr229_stab_triangle_zeros_b_launch.json",
+   "r229_code_sha256": "36d2d8c1878928fb60b8597f564d03023a820603134cc5add11c4f52a1cda65f",
+   "r229_seconds": 63.8,
+   "r229_peak_job_commit_bytes": 1139146752,
+   "r229_mem_limit_mib": 2500
+  },
+  {
+   "id": "stab_cross",
+   "centre": "cross",
+   "role": "chain",
+   "program": "ct_stab.py",
+   "args": [
+    "OUT/CENSUS_cross.json",
+    "OUT/RING_cross.json",
+    "OUT/STAB_cross.json"
+   ],
+   "output": "STAB_cross.json",
+   "inputs": [
+    "OUT/CENSUS_cross.json",
+    "OUT/RING_cross.json"
+   ],
+   "expected_sha256": "50ee7f1d7689012abfbbc570f0473292a0ccad414b27a75809511a73aee9e85e",
+   "r229_tag": "cr229_stab_cross_063446",
+   "r229_launch_record": "claude/r229/assembly/centres/logs/cr229_stab_cross_063446_launch.json",
+   "r229_code_sha256": "3cc02a10b3be8f5c882de97416fb6552eb2fc578792b348a35956420655feb3f",
+   "r229_seconds": 60.2,
+   "r229_peak_job_commit_bytes": 100126720,
+   "r229_mem_limit_mib": 1300
+  },
+  {
+   "id": "free_quad_pair",
+   "centre": "quad_pair",
+   "role": "chain",
+   "program": "ct_free.py",
+   "args": [
+    "OUT/RING_quad_pair.json",
+    "OUT/FREE_quad_pair.json"
+   ],
+   "output": "FREE_quad_pair.json",
+   "inputs": [
+    "OUT/RING_quad_pair.json"
+   ],
+   "expected_sha256": "6963e54980433e5f0e0cf359f8abcbe3bf7594220014c23305eabcb5aaba7821",
+   "r229_tag": "cr229_free_quad_pair_063454",
+   "r229_launch_record": "claude/r229/assembly/centres/logs/cr229_free_quad_pair_063454_launch.json",
+   "r229_code_sha256": "ca1f5baa02c8cf5313d51b739886f08fcdb7115a979ae31b92c38a7ac24be0a0",
+   "r229_seconds": 174.1,
+   "r229_peak_job_commit_bytes": 565886976,
+   "r229_mem_limit_mib": 900
+  },
+  {
+   "id": "free_doubled_triangle",
+   "centre": "doubled_triangle",
+   "role": "chain",
+   "program": "ct_free.py",
+   "args": [
+    "OUT/RING_doubled_triangle.json",
+    "OUT/FREE_doubled_triangle.json"
+   ],
+   "output": "FREE_doubled_triangle.json",
+   "inputs": [
+    "OUT/RING_doubled_triangle.json"
+   ],
+   "expected_sha256": "7a6d1a7d04a9254a6bf28420e1c73b346d0fb7c990f1c0e1db1f5bd2fccfb91b",
+   "r229_tag": "cr229_free_doubled_triangle_063230",
+   "r229_launch_record": "claude/r229/assembly/centres/logs/cr229_free_doubled_triangle_063230_launch.json",
+   "r229_code_sha256": "ca1f5baa02c8cf5313d51b739886f08fcdb7115a979ae31b92c38a7ac24be0a0",
+   "r229_seconds": 98.7,
+   "r229_peak_job_commit_bytes": 536887296,
+   "r229_mem_limit_mib": 900
+  },
+  {
+   "id": "free_triangle_zeros",
+   "centre": "triangle_zeros",
+   "role": "chain",
+   "program": "ct_free.py",
+   "args": [
+    "OUT/RING_triangle_zeros.json",
+    "OUT/FREE_triangle_zeros.json"
+   ],
+   "output": "FREE_triangle_zeros.json",
+   "inputs": [
+    "OUT/RING_triangle_zeros.json"
+   ],
+   "expected_sha256": "26320eb540f1263cfb3b2b8943a665f507a2d3c6985a388088809c781431a0a3",
+   "r229_tag": "cr229_free_triangle_zeros",
+   "r229_launch_record": "claude/r229/assembly/centres/logs/cr229_free_triangle_zeros_launch.json",
+   "r229_code_sha256": "ca1f5baa02c8cf5313d51b739886f08fcdb7115a979ae31b92c38a7ac24be0a0",
+   "r229_seconds": 116.0,
+   "r229_peak_job_commit_bytes": 577470464,
+   "r229_mem_limit_mib": 800
+  },
+  {
+   "id": "free_cross",
+   "centre": "cross",
+   "role": "chain",
+   "program": "ct_free.py",
+   "args": [
+    "OUT/RING_cross.json",
+    "OUT/FREE_cross.json"
+   ],
+   "output": "FREE_cross.json",
+   "inputs": [
+    "OUT/RING_cross.json"
+   ],
+   "expected_sha256": "5a32df9c97283b6095ebdc84ea547f15d17e28c6a037bcde97fcc1cbac19911a",
+   "r229_tag": "cr229_free_cross",
+   "r229_launch_record": "claude/r229/assembly/centres/logs/cr229_free_cross_launch.json",
+   "r229_code_sha256": "ca1f5baa02c8cf5313d51b739886f08fcdb7115a979ae31b92c38a7ac24be0a0",
+   "r229_seconds": 328.1,
+   "r229_peak_job_commit_bytes": 798355456,
+   "r229_mem_limit_mib": 800
+  },
+  {
+   "id": "c1bis_cross",
+   "centre": "cross",
+   "role": "chain",
+   "program": "ct_c1bis.py",
+   "args": [
+    "OUT/RING_cross.json",
+    "OUT/C1_cross.json",
+    "OUT/C1BIS_cross.json"
+   ],
+   "output": "C1BIS_cross.json",
+   "inputs": [
+    "OUT/RING_cross.json",
+    "OUT/C1_cross.json"
+   ],
+   "expected_sha256": "5c9f6dd26bcf8846843d3bc4835b7b54eab6951a83edd2b7c568c5dfa1781a60",
+   "r229_tag": "cr229_c1bis_cross_063438",
+   "r229_launch_record": "claude/r229/assembly/centres/logs/cr229_c1bis_cross_063438_launch.json",
+   "r229_code_sha256": "8105f2e734fce5d29260282b39f4b1bf2e9098b7b127744d02181dfee84e98f0",
+   "r229_seconds": 55.9,
+   "r229_peak_job_commit_bytes": 23814144,
+   "r229_mem_limit_mib": 600
+  },
+  {
+   "id": "freev2_cross",
+   "centre": "cross",
+   "role": "chain",
+   "program": "ct_free_v2.py",
+   "args": [
+    "OUT/RING_cross.json",
+    "OUT/FREE_cross.json",
+    "OUT/FREEV2_cross.json"
+   ],
+   "output": "FREEV2_cross.json",
+   "inputs": [
+    "OUT/RING_cross.json",
+    "OUT/FREE_cross.json"
+   ],
+   "expected_sha256": "e6b8333e3fa649c0b85e94406144c4d1bcc07aeeeb28bc919ce4d2a30a5c9101",
+   "r229_tag": "cr229_v2_cross",
+   "r229_launch_record": "claude/r229/assembly/centres/logs/cr229_v2_cross_launch.json",
+   "r229_code_sha256": "83a619a27b631903cf694c154e710d5dda59c0bb164de9ab1c36f06eb1ae99fb",
+   "r229_seconds": 3.7,
+   "r229_peak_job_commit_bytes": 19320832,
+   "r229_mem_limit_mib": 800
+  },
+  {
+   "id": "freev2_triangle_zeros",
+   "centre": "triangle_zeros",
+   "role": "chain",
+   "program": "ct_free_v2.py",
+   "args": [
+    "OUT/RING_triangle_zeros.json",
+    "OUT/FREE_triangle_zeros.json",
+    "OUT/FREEV2_triangle_zeros.json"
+   ],
+   "output": "FREEV2_triangle_zeros.json",
+   "inputs": [
+    "OUT/RING_triangle_zeros.json",
+    "OUT/FREE_triangle_zeros.json"
+   ],
+   "expected_sha256": "a775f3159ff1d71a13e329f1ddead2b49a44a459ebdf5b23b684efcb8da7af44",
+   "r229_tag": "cr229_free_v2_triangle_zeros_063528",
+   "r229_launch_record": "claude/r229/assembly/centres/logs/cr229_free_v2_triangle_zeros_063528_launch.json",
+   "r229_code_sha256": "83a619a27b631903cf694c154e710d5dda59c0bb164de9ab1c36f06eb1ae99fb",
+   "r229_seconds": 0.5,
+   "r229_peak_job_commit_bytes": 18915328,
+   "r229_mem_limit_mib": 600
+  },
+  {
+   "id": "finer4_cross_stab",
+   "centre": "cross",
+   "role": "chain",
+   "program": "ct_finer.py",
+   "args": [
+    "OUT/RING_cross.json",
+    "OUT/CENSUS_cross.json",
+    "OUT/FINER4_cross_stab.json",
+    "4",
+    "1-1-0-0-0-0",
+    "0-0-0-1-1-0",
+    "0-9-8-0-1-1",
+    "1-1-1-0-0-0",
+    "8-0-0-1-0-0",
+    "1-0-0-0-0-0"
+   ],
+   "output": "FINER4_cross_stab.json",
+   "inputs": [
+    "OUT/RING_cross.json",
+    "OUT/CENSUS_cross.json"
+   ],
+   "expected_sha256": "749387226d2ab2edd911f42e7bf599b2540a942fd234ca523d290db9c12ca697",
+   "r229_tag": "cr229_finer_cross_063808",
+   "r229_launch_record": "claude/r229/assembly/centres/logs/cr229_finer_cross_063808_launch.json",
+   "r229_code_sha256": "7390127bdc66f097d6cd763d8eb44806397fd67b4327d19aee0003cb9f0f5b15",
+   "r229_seconds": 28.6,
+   "r229_peak_job_commit_bytes": 195014656,
+   "r229_mem_limit_mib": 1200
+  },
+  {
+   "id": "finer5_cross_stab",
+   "centre": "cross",
+   "role": "chain",
+   "program": "ct_finer.py",
+   "args": [
+    "OUT/RING_cross.json",
+    "OUT/CENSUS_cross.json",
+    "OUT/FINER5_cross_stab.json",
+    "5",
+    "0-9-8-0-1-1",
+    "1-0-0-0-0-0"
+   ],
+   "output": "FINER5_cross_stab.json",
+   "inputs": [
+    "OUT/RING_cross.json",
+    "OUT/CENSUS_cross.json"
+   ],
+   "expected_sha256": "3db8adc52edc7b34ac7a435c14c001d7a7b7189911cac0a26e76ce4959dca83a",
+   "r229_tag": "cr229_finer_cross_064041",
+   "r229_launch_record": "claude/r229/assembly/centres/logs/cr229_finer_cross_064041_launch.json",
+   "r229_code_sha256": "ba3e78afcee2c26ccbf51d0db0d4c6b8fca2345f98c1e367a566131f75659d44",
+   "r229_seconds": 77.0,
+   "r229_peak_job_commit_bytes": 1650671616,
+   "r229_mem_limit_mib": 2200
+  },
+  {
+   "id": "finer4_cross_free",
+   "centre": "cross",
+   "role": "chain",
+   "program": "ct_finer.py",
+   "args": [
+    "OUT/RING_cross.json",
+    "OUT/CENSUS_cross.json",
+    "OUT/FINER4_cross_free.json",
+    "4",
+    "0-1-1-0-0-2",
+    "0-1-2-0-0-4",
+    "0-1-2-0-2-0",
+    "0-1-2-0-2-13",
+    "0-1-3-0-0-6",
+    "0-1-3-0-2-0",
+    "0-1-3-0-2-11",
+    "0-1-4-0-0-8",
+    "0-1-4-0-2-9",
+    "0-1-5-0-0-7",
+    "0-1-5-0-2-0",
+    "0-1-5-0-2-7",
+    "1-0-1-0-0-2",
+    "1-0-1-1-0-16",
+    "1-0-1-2-0-15",
+    "1-0-1-3-0-14",
+    "1-0-1-4-0-13",
+    "1-0-1-5-0-12",
+    "1-0-1-6-0-11",
+    "1-0-1-7-0-10",
+    "1-0-1-8-0-9",
+    "1-0-2-0-0-4",
+    "1-0-3-0-0-6",
+    "1-0-4-0-0-8",
+    "1-0-5-0-0-7",
+    "1-0-6-0-0-5",
+    "1-0-7-0-0-3",
+    "1-0-8-0-0-1",
+    "1-1-1-0-2-15",
+    "1-1-2-0-0-0",
+    "1-2-2-0-4-13",
+    "1-3-3-0-6-11",
+    "1-4-4-0-8-9",
+    "1-5-5-0-7-10",
+    "1-6-6-0-5-12",
+    "1-7-7-0-3-14",
+    "1-8-8-0-1-16"
+   ],
+   "output": "FINER4_cross_free.json",
+   "inputs": [
+    "OUT/RING_cross.json",
+    "OUT/CENSUS_cross.json"
+   ],
+   "expected_sha256": "b39c1b37cc899e6b71e017d075aa35422dbd975b3eb3c6a0fb30a8f5ec0d72e7",
+   "r229_tag": "cr229_finer_cross_064032",
+   "r229_launch_record": "claude/r229/assembly/centres/logs/cr229_finer_cross_064032_launch.json",
+   "r229_code_sha256": "ba3e78afcee2c26ccbf51d0db0d4c6b8fca2345f98c1e367a566131f75659d44",
+   "r229_seconds": 330.7,
+   "r229_peak_job_commit_bytes": 186769408,
+   "r229_mem_limit_mib": 1200
+  },
+  {
+   "id": "finer5_cross_free",
+   "centre": "cross",
+   "role": "chain",
+   "program": "ct_finer.py",
+   "args": [
+    "OUT/RING_cross.json",
+    "OUT/CENSUS_cross.json",
+    "OUT/FINER5_cross_free.json",
+    "5",
+    "1-0-1-0-0-2",
+    "1-0-1-2-0-15"
+   ],
+   "output": "FINER5_cross_free.json",
+   "inputs": [
+    "OUT/RING_cross.json",
+    "OUT/CENSUS_cross.json"
+   ],
+   "expected_sha256": "9e069463c5de5fa269eecfecb7a0cce06af0c46a1d1bf96374a63719520ef7cc",
+   "r229_tag": "cr229_finer_cross_064642",
+   "r229_launch_record": "claude/r229/assembly/centres/logs/cr229_finer_cross_064642_launch.json",
+   "r229_code_sha256": "ba3e78afcee2c26ccbf51d0db0d4c6b8fca2345f98c1e367a566131f75659d44",
+   "r229_seconds": 199.9,
+   "r229_peak_job_commit_bytes": 1690030080,
+   "r229_mem_limit_mib": 2200
+  },
+  {
+   "id": "cone2_cross",
+   "centre": "cross",
+   "role": "chain",
+   "program": "ct_cone2.py",
+   "args": [
+    "OUT/RING_cross.json",
+    "OUT/CENSUS_cross.json",
+    "OUT/CONE2_cross.json",
+    "0-1-0-0-0-0",
+    "0-0-0-0-1-0",
+    "0-1-0-0-1-0",
+    "0-2-0-0-1-0",
+    "0-3-0-0-1-0",
+    "0-4-0-0-1-0",
+    "0-5-0-0-1-0",
+    "0-6-0-0-1-0",
+    "0-7-0-0-1-0",
+    "0-8-0-0-1-0"
+   ],
+   "output": "CONE2_cross.json",
+   "inputs": [
+    "OUT/RING_cross.json",
+    "OUT/CENSUS_cross.json"
+   ],
+   "expected_sha256": "52c6b34d04e8d310a109b0a793082efcf4d8344de48b256b3c454d0c4e15778a",
+   "r229_tag": "cr229_cone2_cross_063817",
+   "r229_launch_record": "claude/r229/assembly/centres/logs/cr229_cone2_cross_063817_launch.json",
+   "r229_code_sha256": "4df204ede00a799de3018e85bfeef9ff3bb1fa73749de759241b8643f6cb7ab4",
+   "r229_seconds": 33.8,
+   "r229_peak_job_commit_bytes": 1063002112,
+   "r229_mem_limit_mib": 1200
+  },
+  {
+   "id": "cone2w5_cross",
+   "centre": "cross",
+   "role": "chain",
+   "program": "ct_cone2w.py",
+   "args": [
+    "OUT/RING_cross.json",
+    "OUT/CENSUS_cross.json",
+    "OUT/CONE2W5_cross.json",
+    "5",
+    "0-8-0-0-1-0",
+    "0-1-0-0-1-0"
+   ],
+   "output": "CONE2W5_cross.json",
+   "inputs": [
+    "OUT/RING_cross.json",
+    "OUT/CENSUS_cross.json"
+   ],
+   "expected_sha256": "0f485837dedafb8b97ca9eeab3899abed69c1f8aa0019a72d18456d6073de100",
+   "r229_tag": "cr229_cone2w_cross_065022",
+   "r229_launch_record": "claude/r229/assembly/centres/logs/cr229_cone2w_cross_065022_launch.json",
+   "r229_code_sha256": "e34fd6a7d18716f589492605099f2f513b73e324413294918b8a9c73b0dc73ca",
+   "r229_seconds": 17.9,
+   "r229_peak_job_commit_bytes": 201043968,
+   "r229_mem_limit_mib": 1500
+  },
+  {
+   "id": "rect2_cross_df5",
+   "centre": "cross",
+   "role": "chain",
+   "program": "ct_rect2.py",
+   "args": [
+    "OUT/RING_cross.json",
+    "OUT/CENSUS_cross.json",
+    "OUT/RECT2_cross_DF5.json",
+    "5",
+    "0-1-0-0-0-0"
+   ],
+   "output": "RECT2_cross_DF5.json",
+   "inputs": [
+    "OUT/RING_cross.json",
+    "OUT/CENSUS_cross.json"
+   ],
+   "expected_sha256": "4c6a23c48ea03e51ad3211da04fabd05b5716055cdb454b3ca0f9a93aebb4383",
+   "r229_tag": "cr229_rect2_cross_064510",
+   "r229_launch_record": "claude/r229/assembly/centres/logs/cr229_rect2_cross_064510_launch.json",
+   "r229_code_sha256": "19ee871186a28af2319b16a4680c0e1bc922dcd7c1d63da76cb655b8fb8d25db",
+   "r229_seconds": 27.9,
+   "r229_peak_job_commit_bytes": 1502564352,
+   "r229_mem_limit_mib": 2000
+  },
+  {
+   "id": "rect2_cross_df4",
+   "centre": "cross",
+   "role": "control",
+   "program": "ct_rect2.py",
+   "args": [
+    "OUT/RING_cross.json",
+    "OUT/CENSUS_cross.json",
+    "OUT/RECT2_cross.json",
+    "4",
+    "0-1-0-0-0-0"
+   ],
+   "output": "RECT2_cross.json",
+   "inputs": [
+    "OUT/RING_cross.json",
+    "OUT/CENSUS_cross.json"
+   ],
+   "expected_sha256": "94d78a5bd93507fcb3d96ab46e8ae98e28cb5c22834a3093014ffb4f1a3d8e6b",
+   "r229_tag": "cr229_rect2_cross_064420",
+   "r229_launch_record": "claude/r229/assembly/centres/logs/cr229_rect2_cross_064420_launch.json",
+   "r229_code_sha256": "19ee871186a28af2319b16a4680c0e1bc922dcd7c1d63da76cb655b8fb8d25db",
+   "r229_seconds": 23.2,
+   "r229_peak_job_commit_bytes": 1499443200,
+   "r229_mem_limit_mib": 1500
+  },
+  {
+   "id": "cone2_doubled_triangle",
+   "centre": "doubled_triangle",
+   "role": "chain",
+   "program": "ct_cone2.py",
+   "args": [
+    "OUT/RING_doubled_triangle.json",
+    "OUT/CENSUS_doubled_triangle.json",
+    "OUT/CONE2_doubled_triangle.json",
+    "6-5-11-1-0-1",
+    "0-1-16-2-1-1"
+   ],
+   "output": "CONE2_doubled_triangle.json",
+   "inputs": [
+    "OUT/RING_doubled_triangle.json",
+    "OUT/CENSUS_doubled_triangle.json"
+   ],
+   "expected_sha256": "0ebffb115eff2eb22976d6058be56d7ac8fcafa9c337723817c6e65b93d8df60",
+   "r229_tag": "cr229_cone2_doubled_triangle_063534",
+   "r229_launch_record": "claude/r229/assembly/centres/logs/cr229_cone2_doubled_triangle_063534_launch.json",
+   "r229_code_sha256": "4df204ede00a799de3018e85bfeef9ff3bb1fa73749de759241b8643f6cb7ab4",
+   "r229_seconds": 1.8,
+   "r229_peak_job_commit_bytes": 215707648,
+   "r229_mem_limit_mib": 900
+  },
+  {
+   "id": "finer4_doubled_triangle",
+   "centre": "doubled_triangle",
+   "role": "chain",
+   "program": "ct_finer.py",
+   "args": [
+    "OUT/RING_doubled_triangle.json",
+    "OUT/CENSUS_doubled_triangle.json",
+    "OUT/FINER4_doubled_triangle.json",
+    "4",
+    "8-9-0-8-8-1"
+   ],
+   "output": "FINER4_doubled_triangle.json",
+   "inputs": [
+    "OUT/RING_doubled_triangle.json",
+    "OUT/CENSUS_doubled_triangle.json"
+   ],
+   "expected_sha256": "924de0035085e65ed7cc5f01ec76282f525abc3bf4333acd6890efa9159adc77",
+   "r229_tag": "cr229_finer_doubled_triangle_063633",
+   "r229_launch_record": "claude/r229/assembly/centres/logs/cr229_finer_doubled_triangle_063633_launch.json",
+   "r229_code_sha256": "7390127bdc66f097d6cd763d8eb44806397fd67b4327d19aee0003cb9f0f5b15",
+   "r229_seconds": 6.4,
+   "r229_peak_job_commit_bytes": 115466240,
+   "r229_mem_limit_mib": 1800
+  },
+  {
+   "id": "cone2_triangle_zeros",
+   "centre": "triangle_zeros",
+   "role": "chain",
+   "program": "ct_cone2.py",
+   "args": [
+    "OUT/RING_triangle_zeros.json",
+    "OUT/CENSUS_triangle_zeros.json",
+    "OUT/CONE2_triangle_zeros.json",
+    "1-0-0-0-0-0",
+    "2-0-0-1-0-0",
+    "3-0-0-1-0-0",
+    "0-0-6-0-1-0",
+    "0-1-5-0-2-1",
+    "0-16-7-0-4-1"
+   ],
+   "output": "CONE2_triangle_zeros.json",
+   "inputs": [
+    "OUT/RING_triangle_zeros.json",
+    "OUT/CENSUS_triangle_zeros.json"
+   ],
+   "expected_sha256": "441fc5bbc2d7fdbdc6c76305076d391e8974d815c473c849ad0f3c281d6fc9b5",
+   "r229_tag": "cr229_cone2_triangle_zeros_063835",
+   "r229_launch_record": "claude/r229/assembly/centres/logs/cr229_cone2_triangle_zeros_063835_launch.json",
+   "r229_code_sha256": "4df204ede00a799de3018e85bfeef9ff3bb1fa73749de759241b8643f6cb7ab4",
+   "r229_seconds": 3.9,
+   "r229_peak_job_commit_bytes": 184414208,
+   "r229_mem_limit_mib": 1200
+  },
+  {
+   "id": "finer5_triangle_zeros",
+   "centre": "triangle_zeros",
+   "role": "chain",
+   "program": "ct_finer.py",
+   "args": [
+    "OUT/RING_triangle_zeros.json",
+    "OUT/CENSUS_triangle_zeros.json",
+    "OUT/FINER5_triangle_zeros.json",
+    "5",
+    "0-1-0-0-0-0",
+    "0-0-0-0-1-0",
+    "0-0-0-1-0-0",
+    "0-1-0-0-0-1",
+    "0-1-0-0-2-0",
+    "0-1-0-0-4-0"
+   ],
+   "output": "FINER5_triangle_zeros.json",
+   "inputs": [
+    "OUT/RING_triangle_zeros.json",
+    "OUT/CENSUS_triangle_zeros.json"
+   ],
+   "expected_sha256": "45e72678e9b672fcfac1706631830665322d3fdbdc05eddacdc9a4000821cdb2",
+   "r229_tag": "cr229_finer_triangle_zeros_064651",
+   "r229_launch_record": "claude/r229/assembly/centres/logs/cr229_finer_triangle_zeros_064651_launch.json",
+   "r229_code_sha256": "ba3e78afcee2c26ccbf51d0db0d4c6b8fca2345f98c1e367a566131f75659d44",
+   "r229_seconds": 211.5,
+   "r229_peak_job_commit_bytes": 1568509952,
+   "r229_mem_limit_mib": 2200
+  },
+  {
+   "id": "finer5n_triangle_zeros",
+   "centre": "triangle_zeros",
+   "role": "control",
+   "program": "ct_finer.py",
+   "args": [
+    "OUT/RING_triangle_zeros.json",
+    "OUT/CENSUS_triangle_zeros.json",
+    "OUT/FINER5n_triangle_zeros.json",
+    "5n",
+    "0-1-0-0-0-0",
+    "0-0-0-0-1-0",
+    "0-0-0-1-0-0",
+    "0-1-0-0-0-1",
+    "0-1-0-0-2-0",
+    "0-1-0-0-4-0"
+   ],
+   "output": "FINER5n_triangle_zeros.json",
+   "inputs": [
+    "OUT/RING_triangle_zeros.json",
+    "OUT/CENSUS_triangle_zeros.json"
+   ],
+   "expected_sha256": "e5be86f7dad76ddbb51686385d54dc9c9cbce7e778616f6902b1899f81125d7a",
+   "r229_tag": "cr229_finer_triangle_zeros_070203",
+   "r229_launch_record": "claude/r229/assembly/centres/logs/cr229_finer_triangle_zeros_070203_launch.json",
+   "r229_code_sha256": "ba3e78afcee2c26ccbf51d0db0d4c6b8fca2345f98c1e367a566131f75659d44",
+   "r229_seconds": 180.8,
+   "r229_peak_job_commit_bytes": 1568034816,
+   "r229_mem_limit_mib": 2200
+  }
+ ],
+ "code_changed_after_run": [
+  {
+   "job": "stab_quad_pair",
+   "program": "ct_stab.py",
+   "launch_code_sha256": "36d2d8c1878928fb60b8597f564d03023a820603134cc5add11c4f52a1cda65f",
+   "current": "3cc02a10b3be8f5c882de97416fb6552eb2fc578792b348a35956420655feb3f"
+  },
+  {
+   "job": "stab_triangle_zeros",
+   "program": "ct_stab.py",
+   "launch_code_sha256": "36d2d8c1878928fb60b8597f564d03023a820603134cc5add11c4f52a1cda65f",
+   "current": "3cc02a10b3be8f5c882de97416fb6552eb2fc578792b348a35956420655feb3f"
+  },
+  {
+   "job": "finer4_cross_stab",
+   "program": "ct_finer.py",
+   "launch_code_sha256": "7390127bdc66f097d6cd763d8eb44806397fd67b4327d19aee0003cb9f0f5b15",
+   "current": "ba3e78afcee2c26ccbf51d0db0d4c6b8fca2345f98c1e367a566131f75659d44"
+  },
+  {
+   "job": "finer4_doubled_triangle",
+   "program": "ct_finer.py",
+   "launch_code_sha256": "7390127bdc66f097d6cd763d8eb44806397fd67b4327d19aee0003cb9f0f5b15",
+   "current": "ba3e78afcee2c26ccbf51d0db0d4c6b8fca2345f98c1e367a566131f75659d44"
+  }
+ ],
+ "output_mtime_not_at_finish": []
+}

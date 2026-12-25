@@ -1,0 +1,1 @@
+{"centre": "triangle_zeros", "class_sizes": [3, 3, 3, 12], "generators": 15, "words": 815, "gr": {"2": 2, "3": 3, "4": 6, "5": 7, "6": 19}, "cumulative_ranks_mod_p": [2, 5, 11, 18, 37], "ranks_Q_vs_p_by_cutoff": {"2": [2, 2], "3": [5, 5], "4": [11, 11], "5": [18, 18], "6": [37, 37]}, "certified_degree": 6, "seconds": <T>}

@@ -1,0 +1,229 @@
+
+\section{The boundary rows of rank one}\label{main:rankone}
+
+Of the $264$ boundary rows of rank one, the $48$ with trivial stabilizer are decided by the linear route; the other $216$
+are decided by hand lemmas. Write the residue as $x=e\,uu^{T}$ with $u$ isotropic, $u\cdot\one=0$ and $e\ne0$.
+
+\begin{enumerate}
+\item \emph{The residues are already aligned.} The keys separate all $34{,}380$ boundary rows (Proposition~\ref{main:keys}),
+so after relabelling both residues are the row itself; the steps below assume nothing more. (An earlier alignment lemma,
+\code{RANK\_ONE.md}, which recovers a rank-one residue $e\,uu^{T}$ up to sign and permutation from the two multisets, is kept
+as a replayed control, job \code{M3.check17}; it is not a premise.)
+\item\label{main:rank1-local} \emph{First differences} (\code{LOCAL.md}): on the nine-dimensional space $\{H=H^{T}: H\one=Hu=0,\ \tr H=0\}$ the class
+sums have trivial kernel for the shapes with trivial stabilizer, and for the six shapes with one transposition the kernel is
+handled by invariant averages; $96$ orbits.
+\item\label{main:rank1-blocks} \emph{Two separate swaps or a triple} (\code{BLOCKS.md}): the six vectors $Xe_i$ in the metric plane
+$\operatorname{im}X$ are recovered from the Gram matrix of the group means, the frame identity $\sum (Xe_i)(Xe_i)^{*}=tI$ and the
+squared products given by the bins; $96$ orbits.
+\item\label{main:rank1-last} \emph{Opposite pairs and the group of order eight} (\code{LAST.md}, with the correction \code{E1.md}): $24$ orbits, by
+exact computations over a finite extension of $\Qp$ in which both metric planes have orthonormal bases; the final equality of
+Gram matrices up to a permutation descends to $\Qp$.
+\end{enumerate}
+The finite inputs are checked by jobs \code{M3.local}, \code{M3.fixed} and \code{M3.identities} ($38$ symbolic
+identities). A complete reading with own computations of the shapes, bins, groups and finite ranks is in
+Appendix~\ref{red:sec:rankone}.
+
+\section{The eighteen exceptional rows}\label{main:exceptional}
+
+All eighteen rows are interior. Each is decided by one primary route; secondary checks are kept apart from the proof
+inputs. The proofs are in Appendix~\ref{ex:sec:scope}; the local descent rules they share are in Section~\ref{main:descent} and
+Appendix~\ref{des:sec:descent}.
+
+\subsection{The six rectangles}\label{main:rectangles}
+Rows B34385, B52042, B58141, B58924, B65438, B70246 (stabilizer of order four). The route works on an
+equivariant curve through the residue, with the starting degree taken after exact elimination over $\Zp$ and the exact
+relation $xv=yu$ over $\Q(T)$. Jobs \code{M6.check}, \code{M6.check.bind\_REPS}, \code{M6.challenge} check the finite data;
+\code{M6.exact\_reader} is an independent exact reader. Lemma~M$^{*}$ is not used at these rows.
+
+\subsection{The three small rows of order four}\label{main:order4}
+Rows B45136, B58580, B70006. The common lemma works on slices through the fixed curve: exact bins with uniformity rules
+U1 and U2; Lemma~C on the slices, namely (C1) the certified forms separate the orbits and (C2) the Jacobian has full rank at
+every point; the group is a Klein four group acting by scalar blocks of dimensions $2,2,1$ (L0), the quadratic graded piece is
+complete ($7$ of $7$, L1), and the cubic piece is $z\cdot U$ with an annihilator of rank $2$ (L2). Job \code{M6b.lf\_verify}
+regenerates every output; \code{M6c.op\_verify} is an independent implementation with its own chart, slices and jets.
+
+\subsection{The row of order six, B70301, and why degree three is not enough}\label{main:b70301}
+At B70301 the group has order six. The moving coordinates are $w_0,\dots,w_4$, numbered from zero (older texts count from
+one and call the sign coordinate $w_5$); the involution $\rho$ of the chart changes the sign of $w_4$. Lemma~C is applied with
+the $22$ certified forms of degree at most four: (C1) by complete enumeration of $\F_{17}^{5}$, and (C2) at free points
+(rank $5$), at the three involution strata (Lemma~S, $8$ of $8$) and at the order-three line (second level: $27{,}841$ vectors in
+$27{,}841$ orbits, rank $4$).
+
+Every certified form is even or odd under $\rho$. The odd ones are one cubic $w_4Q$ and three quartics (indices $3$, $6$, $8$
+among the quartics); the other ten quartics are even (products of quadrics). \emph{Degree three is not enough}: the forms of
+degree at most three take $231{,}033$ value vectors on the $236{,}793$ orbits. Every fibre with two orbits is a pair
+$\{Gv,G\rho v\}$; the points involved are exactly those with $Q(v_{\mathrm{std}})=0$, $w_4\ne0$ and $\rho v\notin Gv$, namely
+$69{,}120=16\cdot(5{,}185-865)$ points, where $5{,}185=17^3+17^2-17$ is the number of zeros of $Q$ and $865$ counts the three
+reflection-fixed planes; this gives $69{,}120/12=5{,}760$ pairs and $236{,}793-5{,}760=231{,}033$.
+
+\begin{example}\label{main:example-b70301}
+In the chart coordinates, $v=(16,1,0,0,1)$ and $\rho v=(16,1,0,0,16)$ satisfy $Q(v)=0$, $v$ is a free point and $\rho v\notin Gv$.
+All nine certified forms of degree at most three agree at $v$ and $\rho v$, but (in the primary implementation's basis)
+the odd quartic of index $3$ takes the values $2$ and $15$, and the odd quartic of index $8$ takes $15$ and $2$. So the
+quartics are load-bearing.
+\end{example}
+
+The primary route uses all $22$ certified forms and is decided by both implementations. Which forms are load-bearing is
+measured by dropping forms. Without any odd quartic the row fails at exactly the $5{,}760$ pairs above; without the odd
+cubic the order-three line fails at the second level. With the odd cubic, every two of the three certified odd quartics
+satisfy every criterion of Lemma~C, and a suitable \emph{single} odd quartic suffices as well. Which single quartic works
+depends on the basis of certified forms: in the primary implementation's basis it is the quartic of index $8$, in the
+independent implementation's basis a different one; each of the others vanishes on one or three of the $18$ planes of
+$\{Q=0\}$ and leaves $320$ pairs per plane undecided. So two odd quartics are not necessary; one suitable odd quartic and
+the odd cubic are. (In the primary program's variant records, its \emph{decided} flag is false for the single quartic of
+index $8$ and for the two pairs containing the quartic of index $3$ only because of a series-consistency check that is not
+a proof input; the independent implementation decides these cases without such a check.) The variants are listed in
+Appendix~\ref{ex:sec:small}.
+
+\subsection{T12, T14 and the hexagon}\label{main:s3}\label{main:hexagon}
+Rows B67353 (T12) and B67355 (T14) have stabilizer of order six (the group $H$ generated by rotating two triples together
+and exchanging them). A reflection commuting with $H$ bounds the number of independent leading forms through degree three;
+a lifting rule (equal ranks of jets in characteristic zero and modulo $17$) certifies the observed forms through degree five;
+the quadrics and quartics are then complete, one cubic and one quintic are missing, and all invariants of degrees six and
+seven are spanned by products of observed forms ($41$ and $49$). With a unit quadric $q$ (the summands of the transverse space
+carry anisotropic forms modulo $17$, because $-3$ is not a square), every invariant difference between the two normalized
+points lies in $17$ times the ideal they generate, so that ideal is zero and the points are related by $H$. Row B67352 (the
+hexagon, order $12$) is decided by a complete cover of all matchings of the eighteen active labels, by a unit rank-twelve
+linear part, by cycle sums of rank six, and, for the $22{,}625$ remaining classes, by an integral criterion that lifts the
+relevant ideal exactly and closes it by Nakayama's lemma. Neither argument assumes a common first direction. Job
+\code{M5.check\_all} recomputes the finite tables. These programs work in their own charts and do not read the
+row file; the binding of the charts to the stored rows is checked separately: the T12 and T14 centres of \code{S3.md} are
+the stored rows B67353 and B67355 in their stored vertex order, and the hexagon of \code{HEXAGON.md} is B67352 after the
+vertex map sending chart vertex $i$ to stored vertex $(0,1,4,3,5,2)_i$ (so the chart's opposite pairs $03,14,25$ are the
+stored pairs $03,15,24$); $R(x)$ for the chart's row gives $R(\mathrm{B67352})$ by conjugation.
+
+\subsection{The square}\label{main:square}
+Row B37041, stabilizer of order $16$. The first level (C1) is decided by an explicit certificate checked in both orders;
+the second level (C2) at every direction class uses Lemma~R (alignment of directions by the group), Lemmas~S, M$^{*}$ and C,
+the finer algebras V, V2 and W(a), and the rectangle direction $(16,1,0,16,1,0)$ with rule H2 by Lemma~M$^{*}$ and rule H3.
+Both third-level descents are explicit: at $(16,1,0,0,0,0)$ and at the rectangle direction, $8$ of the $296$ second-level
+stabilizer vector orbits each; at every one of these nodes the stabilizer has order two, the quadrics have rank $9$ of $10$,
+no cubic is used, and the third-level comparison leaves no colliding pair and no rank-deficient free point. Jobs \code{M7.*} ($19$ jobs) and \code{M9.*} check the finite inputs;
+\code{M7b} is an independent checker ($250$ keyed comparisons).
+
+\subsection{The four centres}\label{main:centres}
+Rows B70167 (quad pair, order $48$), B67354 (doubled triangle, order $48$, which meets the $S_3$ class of
+Section~\ref{main:s3}), B34741 (triangle zeros, order $36$, after the substitution $(3,4,5,0,1,2)$) and B70015 (the cross,
+order $16$). The chains descend at exactly fixed centres; at the cross the $1{,}184$ colliding orbit pairs are $832$ decided by
+C1-bis and $352$ by explicit W(b) certificates, and the rectangle direction $(0,1,0,0,0,0)$ uses H2 by Lemma~M$^{*}$ and H3. The cross has two third-level descents,
+at $(0,0,0,0,1,0)$ and at its rectangle direction, with the same pattern as at the square ($8$ nodes each, stabilizer of
+order two, quadrics only, no colliding pair). Row B34741 enters its chart through the vertex substitution $(3,4,5,0,1,2)$.
+Jobs \code{M8.*} ($40$ jobs), \code{M4.run\_m4} ($352$ certificates), \code{M5.check\_all} and \code{M9.*}.
+
+At the square and the cross, $44$ second- and third-level nodes have an involution acting by $-1$ on a four-dimensional
+transversal and nine certified quadrics whose annihilator has rank at least three; one short lemma decides all of them
+(Lemma~\ref{des:lem:anti}: equal quadratic data force $\eta'=\pm\eta$, and the derivative is injective), with the
+enumerations kept as checks. The recursion over levels terminates because the stabilizer of a nonzero transverse
+direction is a proper subgroup, so group orders strictly drop (at most four descents from order $16$).
+
+\subsection{Descent at an exactly fixed centre}\label{main:descent}
+The exceptional routes compare two points on the slice of a pair at a common depth and pass from one level to the next only
+through \emph{certified} leading forms. One statement covers all uses (Proposition~\ref{des:prop:cert} and Lemma~\ref{des:lem:slice}): a formal leading
+form of degree $d$, computed by linear algebra modulo $17$, is certified when the lattice of jets of degree below $d$ at the
+exactly fixed slice centre is saturated; this holds for every depth $e\ge1$ and every slice. For $d=2$ that lattice is zero
+at an exactly fixed centre, so quadrics need nothing. For $d=3$ (rule H2) the lattice of slice-corrected quadrics must be
+saturated, either because it is complete or because it has codimension one and an exact functional kills every quadratic
+part of the pool without vanishing on the invariants (Lemma~M$^{*}$). For $d=4$ (rule H3) the lattice of (quadric, cubic)
+pairs must be saturated, which holds when the quadrics are saturated and the cubics complete; sums of third and fourth powers
+over a class are then certified as well. Without saturation a formal cubic can separate a genuine pair: $f_1=x^2$ and
+$f_2=x^2+17y^2+xyz$ take equal values at two points of depth two that no group element relates, while their formal cubics
+are $0$ and $1$.
+
+Lemma~M$^{*}$ needs functions that are sums, over label sets stable under the involution $s$, of functions of one labelled
+value, so that they are invariant under the swap of each $s$-orbit separately; merely $s$-invariant functions do not suffice
+(products of functions on different orbits violate the pairing: $27$ of $66$ such products fail at the square). It is
+load-bearing at exactly two directions, $(16,1,0,16,1,0)$ at the square and $(0,1,0,0,0,0)$ at the cross; in every other cone
+of the square and the centres cubics are used only when the quadrics are complete. Rule H3 is also load-bearing at the
+square: the third quartic generator reduces the second-level colliding orbit pairs at $(16,1,0,16,1,0)$ from $64$ to $8$ and
+the rank-deficient free points from $64$ to $0$, and it needs both the class-level and the finer forms. The precise
+statements, the exact rank conditions and the distinction between ranks modulo $17$ and ranks over $\Q$ are in
+Appendix~\ref{des:sec:descent}.
+
+\section{The rational statements}\label{main:rational}
+
+\begin{proof}[Proof of Corollary~\ref{main:cor-Q}]
+Let $P,P'$ be plane projectors over a field $K$ with an embedding $K\hookrightarrow\Qp$, with equal lists. The defining
+conditions are polynomial identities and a rank condition, preserved by any field embedding, so the images of $P,P'$ are
+plane projectors over $\Qp$ with equal lists. Theorem~\ref{main:thm-L} gives a permutation matrix $S$ with $P'=SPS^{T}$ in
+$M_6(\Qp)$. Both sides lie in the image of $M_6(K)$ and $S$ has entries $0$ and $1$, so the identity holds in $M_6(K)$. The
+permutation is one global object; no second local choice enters, and positivity is not used.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{main:cor-transfer}]
+Each labelled value of $P'$ is an element of $L_1(P)$ or $L_2(P)$, hence a rational number. So
+$P'_{ij}=(v_{ij}(P')-v_i(P')-v_j(P'))/2$ and $P'_{ii}=v_i(P')$ are rational. The identities $P'^2=P'$, $P'^{T}=P'$, $P'\one=0$
+hold in $M_6(\Q)$, and the rank of a rational matrix does not change under field extension, so $P'$ is a rational plane
+projector with the lists of $P$. Corollary~\ref{main:cor-Q} applies.
+\end{proof}
+
+The hypothesis is about entries. A multiset of elements of a number field can be stable under the Galois group, so that the
+polynomial with these roots has rational coefficients, while its elements are irrational; Section~\ref{main:boundary} gives a
+pair of planes whose two lists are of this kind. The transfer argument uses that every element of each list is rational, which
+holds when the entries of $P$ are rational.
+
+\section{The field boundary}\label{main:boundary}
+
+\paragraph{Real planes.} There are real plane projectors $P,P'$ with $L_1(P)=L_1(P')$ and $L_2(P)=L_2(P')$ that are not
+permutations of each other. A literal example, with exact verification of symmetry, idempotence, trace, zero row sums, list
+equality and the failure of permutation conjugacy, is in Remark~\ref{des:rem:pentagon}. What fails for the real comparison is the
+first step of the method: their entry fields have no embedding into $\Qp$, so there is no residue row to start from;
+Theorem~\ref{main:thm-L} is not contradicted.
+
+\paragraph{Rational multisets.} The heptagon pair of Remark~\ref{des:rem:heptagon} has lists whose polynomials have rational
+coefficients, while the entries, and the individual list values, are irrational; this is why Corollary~\ref{main:cor-transfer}
+is stated for rational entries.
+
+\section{How to check this edition}\label{main:verify}
+
+The edition is one folder (\code{two-lists-at-17-1.0.0}). All commands run offline with Python~3.11 and assertions enabled
+(\code{python -I -B}); the computational modules need NumPy~2.2, python-flint~0.9.0 and SymPy~1.14.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{@{}p{0.42\textwidth}p{0.52\textwidth}@{}}
+\toprule
+Command & What it does \\
+\midrule
+\code{python -I -B reader/reader.py verify} & file integrity (every file against \code{SHA256SUMS}), the row index against
+\code{data/REPS.bin} and the decision records. Reports file integrity separately from the index result \\ 
+\code{python -I -B reader/examples.py} & one rational pair and the two real counterexamples, with exact arithmetic over all $720$ permutations \\
+\code{python -I -B reader/reader.py row B34387} & one record with proof label and command for its finite checks \\
+\code{python -I -B run/full.py OUT --only "Q.*" "T1.*"} & the quick route, in seconds: an independent census of
+all rows with the three masses and the keys, the three exclusions modulo $289$ with one worked row, damaged-census
+controls, and the binding of the twenty charts of the eighteen exceptional rows to their stored rows \\
+\code{python -I -B run/full.py OUT --only KEY ...} & runs the named plan jobs (with their dependencies) in a scratch copy
+under \code{OUT}, compares every output with \code{data/expected}; never writes inside the package \\
+\code{python -I -B run/full.py OUT} & all $86$ steps ($76$ module jobs, $5$ quick checks, $4$ extractions and one copy), about
+$8{,}700$ job-seconds on one core per job, peak about $1.8$ GB per job \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\code{VERIFY.md} gives the expected output of each command, the negative controls (damaged copies that must be refused) and the
+resource figures measured on the machine used.
+
+\section{Status, review and credits}\label{main:status}
+
+This is a computer-assisted research preprint by bigjokker. Every step of the proof was
+read or recomputed by at least one AI reader other than its author during the preparation of this edition. The following
+parts rest on a single reading or on readings without a second method, and a human referee should look at them first:
+the invariant-theoretic step of the symmetric rows (two implementations agree; the written argument has AI readings only);
+the planar case analysis of the rank-one shapes with two swaps, a triple, or opposite pairs; the valuation steps of the
+square's rectangle, short-swap and three-fixed arguments; and the first-level certificates of the square and of the cross. AI systems assisted with the
+research, the proofs, the programs, the testing and the writing. There has been no independent human referee. The programs are released under the MIT
+license; the paper, the guides and the data are released under CC~BY~4.0.
+
+\appendix
+\section{Claims, finite inputs and checks}\label{main:claims-app}
+\input{app_claims}
+\input{red_part1}
+\input{red_part2}
+\input{red_part3}
+\input{red_checks}
+\input{ex_numbers}
+\input{ex_part1}
+\input{ex_part2}
+\input{ex_part3}
+\input{ex_part4}
+\input{ex_part5}
+\input{des_descent}

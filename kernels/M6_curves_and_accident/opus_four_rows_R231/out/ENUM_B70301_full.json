@@ -1,0 +1,1367 @@
+{
+ "C1": {
+  "burnside_exact_division": true,
+  "fixed_counts": [
+   289,
+   17,
+   289,
+   17,
+   289,
+   1419857
+  ],
+  "orbit_value_pairs": 236793,
+  "orbits_burnside": 236793,
+  "orbits_canonical": 236793,
+  "points": 1419857,
+  "separates": true,
+  "value_vectors": 236793
+ },
+ "decided": true,
+ "degrees": [
+  2,
+  2,
+  2,
+  2,
+  3,
+  3,
+  3,
+  3,
+  3,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4
+ ],
+ "forms_invariant": true,
+ "free_jac_rank_hist": {
+  "5": 88686
+ },
+ "free_points": 1418976,
+ "free_projective_points": 88686,
+ "n_forms": 22,
+ "row": "B70301",
+ "second_level": [
+  {
+   "A_first": {
+    "C1": {
+     "burnside_exact_division": true,
+     "fixed_counts": [
+      1,
+      1,
+      83521
+     ],
+     "orbit_value_pairs": 27841,
+     "orbits_burnside": 27841,
+     "orbits_canonical": 27841,
+     "points": 83521,
+     "separates": true,
+     "value_vectors": 27841
+    },
+    "all_nonzero_free": true,
+    "gr2": 4,
+    "gr3": 7,
+    "gr3_legitimate": true,
+    "inv_dims": {
+     "2": 4,
+     "3": 8,
+     "4": 9
+    },
+    "jac_full_everywhere": true,
+    "jac_min_rank": 4,
+    "linear_parts_zero": true,
+    "points": 83520,
+    "slice_phi_terms": 0,
+    "slice_phi_zero_mod17": true
+   },
+   "B_sum": {
+    "C1": {
+     "burnside_exact_division": true,
+     "fixed_counts": [
+      1,
+      1,
+      83521
+     ],
+     "orbit_value_pairs": 27841,
+     "orbits_burnside": 27841,
+     "orbits_canonical": 27841,
+     "points": 83521,
+     "separates": true,
+     "value_vectors": 27841
+    },
+    "all_nonzero_free": true,
+    "gr2": 4,
+    "gr3": 7,
+    "gr3_legitimate": true,
+    "inv_dims": {
+     "2": 4,
+     "3": 8,
+     "4": 9
+    },
+    "jac_full_everywhere": true,
+    "jac_min_rank": 4,
+    "linear_parts_zero": true,
+    "points": 83520,
+    "slice_phi_terms": 58,
+    "slice_phi_zero_mod17": false
+   },
+   "H": [
+    "(012)(345)",
+    "(021)(354)",
+    "id"
+   ],
+   "fixed_coords": [
+    4
+   ],
+   "omega": [
+    0,
+    0,
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "A_first": {
+    "C1": {
+     "burnside_exact_division": true,
+     "fixed_counts": [
+      1,
+      1,
+      83521
+     ],
+     "orbit_value_pairs": 27841,
+     "orbits_burnside": 27841,
+     "orbits_canonical": 27841,
+     "points": 83521,
+     "separates": true,
+     "value_vectors": 27841
+    },
+    "all_nonzero_free": true,
+    "gr2": 4,
+    "gr3": 7,
+    "gr3_legitimate": true,
+    "inv_dims": {
+     "2": 4,
+     "3": 8,
+     "4": 9
+    },
+    "jac_full_everywhere": true,
+    "jac_min_rank": 4,
+    "linear_parts_zero": true,
+    "points": 83520,
+    "slice_phi_terms": 0,
+    "slice_phi_zero_mod17": true
+   },
+   "B_sum": {
+    "C1": {
+     "burnside_exact_division": true,
+     "fixed_counts": [
+      1,
+      1,
+      83521
+     ],
+     "orbit_value_pairs": 27841,
+     "orbits_burnside": 27841,
+     "orbits_canonical": 27841,
+     "points": 83521,
+     "separates": true,
+     "value_vectors": 27841
+    },
+    "all_nonzero_free": true,
+    "gr2": 4,
+    "gr3": 7,
+    "gr3_legitimate": true,
+    "inv_dims": {
+     "2": 4,
+     "3": 8,
+     "4": 9
+    },
+    "jac_full_everywhere": true,
+    "jac_min_rank": 4,
+    "linear_parts_zero": true,
+    "points": 83520,
+    "slice_phi_terms": 65,
+    "slice_phi_zero_mod17": false
+   },
+   "H": [
+    "(012)(345)",
+    "(021)(354)",
+    "id"
+   ],
+   "fixed_coords": [
+    4
+   ],
+   "omega": [
+    0,
+    0,
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "A_first": {
+    "C1": {
+     "burnside_exact_division": true,
+     "fixed_counts": [
+      1,
+      1,
+      83521
+     ],
+     "orbit_value_pairs": 27841,
+     "orbits_burnside": 27841,
+     "orbits_canonical": 27841,
+     "points": 83521,
+     "separates": true,
+     "value_vectors": 27841
+    },
+    "all_nonzero_free": true,
+    "gr2": 4,
+    "gr3": 7,
+    "gr3_legitimate": true,
+    "inv_dims": {
+     "2": 4,
+     "3": 8,
+     "4": 9
+    },
+    "jac_full_everywhere": true,
+    "jac_min_rank": 4,
+    "linear_parts_zero": true,
+    "points": 83520,
+    "slice_phi_terms": 0,
+    "slice_phi_zero_mod17": true
+   },
+   "B_sum": {
+    "C1": {
+     "burnside_exact_division": true,
+     "fixed_counts": [
+      1,
+      1,
+      83521
+     ],
+     "orbit_value_pairs": 27841,
+     "orbits_burnside": 27841,
+     "orbits_canonical": 27841,
+     "points": 83521,
+     "separates": true,
+     "value_vectors": 27841
+    },
+    "all_nonzero_free": true,
+    "gr2": 4,
+    "gr3": 7,
+    "gr3_legitimate": true,
+    "inv_dims": {
+     "2": 4,
+     "3": 8,
+     "4": 9
+    },
+    "jac_full_everywhere": true,
+    "jac_min_rank": 4,
+    "linear_parts_zero": true,
+    "points": 83520,
+    "slice_phi_terms": 60,
+    "slice_phi_zero_mod17": false
+   },
+   "H": [
+    "(012)(345)",
+    "(021)(354)",
+    "id"
+   ],
+   "fixed_coords": [
+    4
+   ],
+   "omega": [
+    0,
+    0,
+    0,
+    0,
+    3
+   ]
+  },
+  {
+   "A_first": {
+    "C1": {
+     "burnside_exact_division": true,
+     "fixed_counts": [
+      1,
+      1,
+      83521
+     ],
+     "orbit_value_pairs": 27841,
+     "orbits_burnside": 27841,
+     "orbits_canonical": 27841,
+     "points": 83521,
+     "separates": true,
+     "value_vectors": 27841
+    },
+    "all_nonzero_free": true,
+    "gr2": 4,
+    "gr3": 7,
+    "gr3_legitimate": true,
+    "inv_dims": {
+     "2": 4,
+     "3": 8,
+     "4": 9
+    },
+    "jac_full_everywhere": true,
+    "jac_min_rank": 4,
+    "linear_parts_zero": true,
+    "points": 83520,
+    "slice_phi_terms": 0,
+    "slice_phi_zero_mod17": true
+   },
+   "B_sum": {
+    "C1": {
+     "burnside_exact_division": true,
+     "fixed_counts": [
+      1,
+      1,
+      83521
+     ],
+     "orbit_value_pairs": 27841,
+     "orbits_burnside": 27841,
+     "orbits_canonical": 27841,
+     "points": 83521,
+     "separates": true,
+     "value_vectors": 27841
+    },
+    "all_nonzero_free": true,
+    "gr2": 4,
+    "gr3": 7,
+    "gr3_legitimate": true,
+    "inv_dims": {
+     "2": 4,
+     "3": 8,
+     "4": 9
+    },
+    "jac_full_everywhere": true,
+    "jac_min_rank": 4,
+    "linear_parts_zero": true,
+    "points": 83520,
+    "slice_phi_terms": 60,
+    "slice_phi_zero_mod17": false
+   },
+   "H": [
+    "(012)(345)",
+    "(021)(354)",
+    "id"
+   ],
+   "fixed_coords": [
+    4
+   ],
+   "omega": [
+    0,
+    0,
+    0,
+    0,
+    4
+   ]
+  },
+  {
+   "A_first": {
+    "C1": {
+     "burnside_exact_division": true,
+     "fixed_counts": [
+      1,
+      1,
+      83521
+     ],
+     "orbit_value_pairs": 27841,
+     "orbits_burnside": 27841,
+     "orbits_canonical": 27841,
+     "points": 83521,
+     "separates": true,
+     "value_vectors": 27841
+    },
+    "all_nonzero_free": true,
+    "gr2": 4,
+    "gr3": 7,
+    "gr3_legitimate": true,
+    "inv_dims": {
+     "2": 4,
+     "3": 8,
+     "4": 9
+    },
+    "jac_full_everywhere": true,
+    "jac_min_rank": 4,
+    "linear_parts_zero": true,
+    "points": 83520,
+    "slice_phi_terms": 0,
+    "slice_phi_zero_mod17": true
+   },
+   "B_sum": {
+    "C1": {
+     "burnside_exact_division": true,
+     "fixed_counts": [
+      1,
+      1,
+      83521
+     ],
+     "orbit_value_pairs": 27841,
+     "orbits_burnside": 27841,
+     "orbits_canonical": 27841,
+     "points": 83521,
+     "separates": true,
+     "value_vectors": 27841
+    },
+    "all_nonzero_free": true,
+    "gr2": 4,
+    "gr3": 7,
+    "gr3_legitimate": true,
+    "inv_dims": {
+     "2": 4,
+     "3": 8,
+     "4": 9
+    },
+    "jac_full_everywhere": true,
+    "jac_min_rank": 4,
+    "linear_parts_zero": true,
+    "points": 83520,
+    "slice_phi_terms": 64,
+    "slice_phi_zero_mod17": false
+   },
+   "H": [
+    "(012)(345)",
+    "(021)(354)",
+    "id"
+   ],
+   "fixed_coords": [
+    4
+   ],
+   "omega": [
+    0,
+    0,
+    0,
+    0,
+    5
+   ]
+  },
+  {
+   "A_first": {
+    "C1": {
+     "burnside_exact_division": true,
+     "fixed_counts": [
+      1,
+      1,
+      83521
+     ],
+     "orbit_value_pairs": 27841,
+     "orbits_burnside": 27841,
+     "orbits_canonical": 27841,
+     "points": 83521,
+     "separates": true,
+     "value_vectors": 27841
+    },
+    "all_nonzero_free": true,
+    "gr2": 4,
+    "gr3": 7,
+    "gr3_legitimate": true,
+    "inv_dims": {
+     "2": 4,
+     "3": 8,
+     "4": 9
+    },
+    "jac_full_everywhere": true,
+    "jac_min_rank": 4,
+    "linear_parts_zero": true,
+    "points": 83520,
+    "slice_phi_terms": 0,
+    "slice_phi_zero_mod17": true
+   },
+   "B_sum": {
+    "C1": {
+     "burnside_exact_division": true,
+     "fixed_counts": [
+      1,
+      1,
+      83521
+     ],
+     "orbit_value_pairs": 27841,
+     "orbits_burnside": 27841,
+     "orbits_canonical": 27841,
+     "points": 83521,
+     "separates": true,
+     "value_vectors": 27841
+    },
+    "all_nonzero_free": true,
+    "gr2": 4,
+    "gr3": 7,
+    "gr3_legitimate": true,
+    "inv_dims": {
+     "2": 4,
+     "3": 8,
+     "4": 9
+    },
+    "jac_full_everywhere": true,
+    "jac_min_rank": 4,
+    "linear_parts_zero": true,
+    "points": 83520,
+    "slice_phi_terms": 60,
+    "slice_phi_zero_mod17": false
+   },
+   "H": [
+    "(012)(345)",
+    "(021)(354)",
+    "id"
+   ],
+   "fixed_coords": [
+    4
+   ],
+   "omega": [
+    0,
+    0,
+    0,
+    0,
+    6
+   ]
+  },
+  {
+   "A_first": {
+    "C1": {
+     "burnside_exact_division": true,
+     "fixed_counts": [
+      1,
+      1,
+      83521
+     ],
+     "orbit_value_pairs": 27841,
+     "orbits_burnside": 27841,
+     "orbits_canonical": 27841,
+     "points": 83521,
+     "separates": true,
+     "value_vectors": 27841
+    },
+    "all_nonzero_free": true,
+    "gr2": 4,
+    "gr3": 7,
+    "gr3_legitimate": true,
+    "inv_dims": {
+     "2": 4,
+     "3": 8,
+     "4": 9
+    },
+    "jac_full_everywhere": true,
+    "jac_min_rank": 4,
+    "linear_parts_zero": true,
+    "points": 83520,
+    "slice_phi_terms": 0,
+    "slice_phi_zero_mod17": true
+   },
+   "B_sum": {
+    "C1": {
+     "burnside_exact_division": true,
+     "fixed_counts": [
+      1,
+      1,
+      83521
+     ],
+     "orbit_value_pairs": 27841,
+     "orbits_burnside": 27841,
+     "orbits_canonical": 27841,
+     "points": 83521,
+     "separates": true,
+     "value_vectors": 27841
+    },
+    "all_nonzero_free": true,
+    "gr2": 4,
+    "gr3": 7,
+    "gr3_legitimate": true,
+    "inv_dims": {
+     "2": 4,
+     "3": 8,
+     "4": 9
+    },
+    "jac_full_everywhere": true,
+    "jac_min_rank": 4,
+    "linear_parts_zero": true,
+    "points": 83520,
+    "slice_phi_terms": 63,
+    "slice_phi_zero_mod17": false
+   },
+   "H": [
+    "(012)(345)",
+    "(021)(354)",
+    "id"
+   ],
+   "fixed_coords": [
+    4
+   ],
+   "omega": [
+    0,
+    0,
+    0,
+    0,
+    7
+   ]
+  },
+  {
+   "A_first": {
+    "C1": {
+     "burnside_exact_division": true,
+     "fixed_counts": [
+      1,
+      1,
+      83521
+     ],
+     "orbit_value_pairs": 27841,
+     "orbits_burnside": 27841,
+     "orbits_canonical": 27841,
+     "points": 83521,
+     "separates": true,
+     "value_vectors": 27841
+    },
+    "all_nonzero_free": true,
+    "gr2": 4,
+    "gr3": 7,
+    "gr3_legitimate": true,
+    "inv_dims": {
+     "2": 4,
+     "3": 8,
+     "4": 9
+    },
+    "jac_full_everywhere": true,
+    "jac_min_rank": 4,
+    "linear_parts_zero": true,
+    "points": 83520,
+    "slice_phi_terms": 0,
+    "slice_phi_zero_mod17": true
+   },
+   "B_sum": {
+    "C1": {
+     "burnside_exact_division": true,
+     "fixed_counts": [
+      1,
+      1,
+      83521
+     ],
+     "orbit_value_pairs": 27841,
+     "orbits_burnside": 27841,
+     "orbits_canonical": 27841,
+     "points": 83521,
+     "separates": true,
+     "value_vectors": 27841
+    },
+    "all_nonzero_free": true,
+    "gr2": 4,
+    "gr3": 7,
+    "gr3_legitimate": true,
+    "inv_dims": {
+     "2": 4,
+     "3": 8,
+     "4": 9
+    },
+    "jac_full_everywhere": true,
+    "jac_min_rank": 4,
+    "linear_parts_zero": true,
+    "points": 83520,
+    "slice_phi_terms": 60,
+    "slice_phi_zero_mod17": false
+   },
+   "H": [
+    "(012)(345)",
+    "(021)(354)",
+    "id"
+   ],
+   "fixed_coords": [
+    4
+   ],
+   "omega": [
+    0,
+    0,
+    0,
+    0,
+    8
+   ]
+  },
+  {
+   "A_first": {
+    "C1": {
+     "burnside_exact_division": true,
+     "fixed_counts": [
+      1,
+      1,
+      83521
+     ],
+     "orbit_value_pairs": 27841,
+     "orbits_burnside": 27841,
+     "orbits_canonical": 27841,
+     "points": 83521,
+     "separates": true,
+     "value_vectors": 27841
+    },
+    "all_nonzero_free": true,
+    "gr2": 4,
+    "gr3": 7,
+    "gr3_legitimate": true,
+    "inv_dims": {
+     "2": 4,
+     "3": 8,
+     "4": 9
+    },
+    "jac_full_everywhere": true,
+    "jac_min_rank": 4,
+    "linear_parts_zero": true,
+    "points": 83520,
+    "slice_phi_terms": 0,
+    "slice_phi_zero_mod17": true
+   },
+   "B_sum": {
+    "C1": {
+     "burnside_exact_division": true,
+     "fixed_counts": [
+      1,
+      1,
+      83521
+     ],
+     "orbit_value_pairs": 27841,
+     "orbits_burnside": 27841,
+     "orbits_canonical": 27841,
+     "points": 83521,
+     "separates": true,
+     "value_vectors": 27841
+    },
+    "all_nonzero_free": true,
+    "gr2": 4,
+    "gr3": 7,
+    "gr3_legitimate": true,
+    "inv_dims": {
+     "2": 4,
+     "3": 8,
+     "4": 9
+    },
+    "jac_full_everywhere": true,
+    "jac_min_rank": 4,
+    "linear_parts_zero": true,
+    "points": 83520,
+    "slice_phi_terms": 60,
+    "slice_phi_zero_mod17": false
+   },
+   "H": [
+    "(012)(345)",
+    "(021)(354)",
+    "id"
+   ],
+   "fixed_coords": [
+    4
+   ],
+   "omega": [
+    0,
+    0,
+    0,
+    0,
+    9
+   ]
+  },
+  {
+   "A_first": {
+    "C1": {
+     "burnside_exact_division": true,
+     "fixed_counts": [
+      1,
+      1,
+      83521
+     ],
+     "orbit_value_pairs": 27841,
+     "orbits_burnside": 27841,
+     "orbits_canonical": 27841,
+     "points": 83521,
+     "separates": true,
+     "value_vectors": 27841
+    },
+    "all_nonzero_free": true,
+    "gr2": 4,
+    "gr3": 7,
+    "gr3_legitimate": true,
+    "inv_dims": {
+     "2": 4,
+     "3": 8,
+     "4": 9
+    },
+    "jac_full_everywhere": true,
+    "jac_min_rank": 4,
+    "linear_parts_zero": true,
+    "points": 83520,
+    "slice_phi_terms": 0,
+    "slice_phi_zero_mod17": true
+   },
+   "B_sum": {
+    "C1": {
+     "burnside_exact_division": true,
+     "fixed_counts": [
+      1,
+      1,
+      83521
+     ],
+     "orbit_value_pairs": 27841,
+     "orbits_burnside": 27841,
+     "orbits_canonical": 27841,
+     "points": 83521,
+     "separates": true,
+     "value_vectors": 27841
+    },
+    "all_nonzero_free": true,
+    "gr2": 4,
+    "gr3": 7,
+    "gr3_legitimate": true,
+    "inv_dims": {
+     "2": 4,
+     "3": 8,
+     "4": 9
+    },
+    "jac_full_everywhere": true,
+    "jac_min_rank": 4,
+    "linear_parts_zero": true,
+    "points": 83520,
+    "slice_phi_terms": 62,
+    "slice_phi_zero_mod17": false
+   },
+   "H": [
+    "(012)(345)",
+    "(021)(354)",
+    "id"
+   ],
+   "fixed_coords": [
+    4
+   ],
+   "omega": [
+    0,
+    0,
+    0,
+    0,
+    10
+   ]
+  },
+  {
+   "A_first": {
+    "C1": {
+     "burnside_exact_division": true,
+     "fixed_counts": [
+      1,
+      1,
+      83521
+     ],
+     "orbit_value_pairs": 27841,
+     "orbits_burnside": 27841,
+     "orbits_canonical": 27841,
+     "points": 83521,
+     "separates": true,
+     "value_vectors": 27841
+    },
+    "all_nonzero_free": true,
+    "gr2": 4,
+    "gr3": 7,
+    "gr3_legitimate": true,
+    "inv_dims": {
+     "2": 4,
+     "3": 8,
+     "4": 9
+    },
+    "jac_full_everywhere": true,
+    "jac_min_rank": 4,
+    "linear_parts_zero": true,
+    "points": 83520,
+    "slice_phi_terms": 0,
+    "slice_phi_zero_mod17": true
+   },
+   "B_sum": {
+    "C1": {
+     "burnside_exact_division": true,
+     "fixed_counts": [
+      1,
+      1,
+      83521
+     ],
+     "orbit_value_pairs": 27841,
+     "orbits_burnside": 27841,
+     "orbits_canonical": 27841,
+     "points": 83521,
+     "separates": true,
+     "value_vectors": 27841
+    },
+    "all_nonzero_free": true,
+    "gr2": 4,
+    "gr3": 7,
+    "gr3_legitimate": true,
+    "inv_dims": {
+     "2": 4,
+     "3": 8,
+     "4": 9
+    },
+    "jac_full_everywhere": true,
+    "jac_min_rank": 4,
+    "linear_parts_zero": true,
+    "points": 83520,
+    "slice_phi_terms": 62,
+    "slice_phi_zero_mod17": false
+   },
+   "H": [
+    "(012)(345)",
+    "(021)(354)",
+    "id"
+   ],
+   "fixed_coords": [
+    4
+   ],
+   "omega": [
+    0,
+    0,
+    0,
+    0,
+    11
+   ]
+  },
+  {
+   "A_first": {
+    "C1": {
+     "burnside_exact_division": true,
+     "fixed_counts": [
+      1,
+      1,
+      83521
+     ],
+     "orbit_value_pairs": 27841,
+     "orbits_burnside": 27841,
+     "orbits_canonical": 27841,
+     "points": 83521,
+     "separates": true,
+     "value_vectors": 27841
+    },
+    "all_nonzero_free": true,
+    "gr2": 4,
+    "gr3": 7,
+    "gr3_legitimate": true,
+    "inv_dims": {
+     "2": 4,
+     "3": 8,
+     "4": 9
+    },
+    "jac_full_everywhere": true,
+    "jac_min_rank": 4,
+    "linear_parts_zero": true,
+    "points": 83520,
+    "slice_phi_terms": 0,
+    "slice_phi_zero_mod17": true
+   },
+   "B_sum": {
+    "C1": {
+     "burnside_exact_division": true,
+     "fixed_counts": [
+      1,
+      1,
+      83521
+     ],
+     "orbit_value_pairs": 27841,
+     "orbits_burnside": 27841,
+     "orbits_canonical": 27841,
+     "points": 83521,
+     "separates": true,
+     "value_vectors": 27841
+    },
+    "all_nonzero_free": true,
+    "gr2": 4,
+    "gr3": 7,
+    "gr3_legitimate": true,
+    "inv_dims": {
+     "2": 4,
+     "3": 8,
+     "4": 9
+    },
+    "jac_full_everywhere": true,
+    "jac_min_rank": 4,
+    "linear_parts_zero": true,
+    "points": 83520,
+    "slice_phi_terms": 62,
+    "slice_phi_zero_mod17": false
+   },
+   "H": [
+    "(012)(345)",
+    "(021)(354)",
+    "id"
+   ],
+   "fixed_coords": [
+    4
+   ],
+   "omega": [
+    0,
+    0,
+    0,
+    0,
+    12
+   ]
+  },
+  {
+   "A_first": {
+    "C1": {
+     "burnside_exact_division": true,
+     "fixed_counts": [
+      1,
+      1,
+      83521
+     ],
+     "orbit_value_pairs": 27841,
+     "orbits_burnside": 27841,
+     "orbits_canonical": 27841,
+     "points": 83521,
+     "separates": true,
+     "value_vectors": 27841
+    },
+    "all_nonzero_free": true,
+    "gr2": 4,
+    "gr3": 7,
+    "gr3_legitimate": true,
+    "inv_dims": {
+     "2": 4,
+     "3": 8,
+     "4": 9
+    },
+    "jac_full_everywhere": true,
+    "jac_min_rank": 4,
+    "linear_parts_zero": true,
+    "points": 83520,
+    "slice_phi_terms": 0,
+    "slice_phi_zero_mod17": true
+   },
+   "B_sum": {
+    "C1": {
+     "burnside_exact_division": true,
+     "fixed_counts": [
+      1,
+      1,
+      83521
+     ],
+     "orbit_value_pairs": 27841,
+     "orbits_burnside": 27841,
+     "orbits_canonical": 27841,
+     "points": 83521,
+     "separates": true,
+     "value_vectors": 27841
+    },
+    "all_nonzero_free": true,
+    "gr2": 4,
+    "gr3": 7,
+    "gr3_legitimate": true,
+    "inv_dims": {
+     "2": 4,
+     "3": 8,
+     "4": 9
+    },
+    "jac_full_everywhere": true,
+    "jac_min_rank": 4,
+    "linear_parts_zero": true,
+    "points": 83520,
+    "slice_phi_terms": 60,
+    "slice_phi_zero_mod17": false
+   },
+   "H": [
+    "(012)(345)",
+    "(021)(354)",
+    "id"
+   ],
+   "fixed_coords": [
+    4
+   ],
+   "omega": [
+    0,
+    0,
+    0,
+    0,
+    13
+   ]
+  },
+  {
+   "A_first": {
+    "C1": {
+     "burnside_exact_division": true,
+     "fixed_counts": [
+      1,
+      1,
+      83521
+     ],
+     "orbit_value_pairs": 27841,
+     "orbits_burnside": 27841,
+     "orbits_canonical": 27841,
+     "points": 83521,
+     "separates": true,
+     "value_vectors": 27841
+    },
+    "all_nonzero_free": true,
+    "gr2": 4,
+    "gr3": 7,
+    "gr3_legitimate": true,
+    "inv_dims": {
+     "2": 4,
+     "3": 8,
+     "4": 9
+    },
+    "jac_full_everywhere": true,
+    "jac_min_rank": 4,
+    "linear_parts_zero": true,
+    "points": 83520,
+    "slice_phi_terms": 0,
+    "slice_phi_zero_mod17": true
+   },
+   "B_sum": {
+    "C1": {
+     "burnside_exact_division": true,
+     "fixed_counts": [
+      1,
+      1,
+      83521
+     ],
+     "orbit_value_pairs": 27841,
+     "orbits_burnside": 27841,
+     "orbits_canonical": 27841,
+     "points": 83521,
+     "separates": true,
+     "value_vectors": 27841
+    },
+    "all_nonzero_free": true,
+    "gr2": 4,
+    "gr3": 7,
+    "gr3_legitimate": true,
+    "inv_dims": {
+     "2": 4,
+     "3": 8,
+     "4": 9
+    },
+    "jac_full_everywhere": true,
+    "jac_min_rank": 4,
+    "linear_parts_zero": true,
+    "points": 83520,
+    "slice_phi_terms": 60,
+    "slice_phi_zero_mod17": false
+   },
+   "H": [
+    "(012)(345)",
+    "(021)(354)",
+    "id"
+   ],
+   "fixed_coords": [
+    4
+   ],
+   "omega": [
+    0,
+    0,
+    0,
+    0,
+    14
+   ]
+  },
+  {
+   "A_first": {
+    "C1": {
+     "burnside_exact_division": true,
+     "fixed_counts": [
+      1,
+      1,
+      83521
+     ],
+     "orbit_value_pairs": 27841,
+     "orbits_burnside": 27841,
+     "orbits_canonical": 27841,
+     "points": 83521,
+     "separates": true,
+     "value_vectors": 27841
+    },
+    "all_nonzero_free": true,
+    "gr2": 4,
+    "gr3": 7,
+    "gr3_legitimate": true,
+    "inv_dims": {
+     "2": 4,
+     "3": 8,
+     "4": 9
+    },
+    "jac_full_everywhere": true,
+    "jac_min_rank": 4,
+    "linear_parts_zero": true,
+    "points": 83520,
+    "slice_phi_terms": 0,
+    "slice_phi_zero_mod17": true
+   },
+   "B_sum": {
+    "C1": {
+     "burnside_exact_division": true,
+     "fixed_counts": [
+      1,
+      1,
+      83521
+     ],
+     "orbit_value_pairs": 27841,
+     "orbits_burnside": 27841,
+     "orbits_canonical": 27841,
+     "points": 83521,
+     "separates": true,
+     "value_vectors": 27841
+    },
+    "all_nonzero_free": true,
+    "gr2": 4,
+    "gr3": 7,
+    "gr3_legitimate": true,
+    "inv_dims": {
+     "2": 4,
+     "3": 8,
+     "4": 9
+    },
+    "jac_full_everywhere": true,
+    "jac_min_rank": 4,
+    "linear_parts_zero": true,
+    "points": 83520,
+    "slice_phi_terms": 64,
+    "slice_phi_zero_mod17": false
+   },
+   "H": [
+    "(012)(345)",
+    "(021)(354)",
+    "id"
+   ],
+   "fixed_coords": [
+    4
+   ],
+   "omega": [
+    0,
+    0,
+    0,
+    0,
+    15
+   ]
+  },
+  {
+   "A_first": {
+    "C1": {
+     "burnside_exact_division": true,
+     "fixed_counts": [
+      1,
+      1,
+      83521
+     ],
+     "orbit_value_pairs": 27841,
+     "orbits_burnside": 27841,
+     "orbits_canonical": 27841,
+     "points": 83521,
+     "separates": true,
+     "value_vectors": 27841
+    },
+    "all_nonzero_free": true,
+    "gr2": 4,
+    "gr3": 7,
+    "gr3_legitimate": true,
+    "inv_dims": {
+     "2": 4,
+     "3": 8,
+     "4": 9
+    },
+    "jac_full_everywhere": true,
+    "jac_min_rank": 4,
+    "linear_parts_zero": true,
+    "points": 83520,
+    "slice_phi_terms": 0,
+    "slice_phi_zero_mod17": true
+   },
+   "B_sum": {
+    "C1": {
+     "burnside_exact_division": true,
+     "fixed_counts": [
+      1,
+      1,
+      83521
+     ],
+     "orbit_value_pairs": 27841,
+     "orbits_burnside": 27841,
+     "orbits_canonical": 27841,
+     "points": 83521,
+     "separates": true,
+     "value_vectors": 27841
+    },
+    "all_nonzero_free": true,
+    "gr2": 4,
+    "gr3": 7,
+    "gr3_legitimate": true,
+    "inv_dims": {
+     "2": 4,
+     "3": 8,
+     "4": 9
+    },
+    "jac_full_everywhere": true,
+    "jac_min_rank": 4,
+    "linear_parts_zero": true,
+    "points": 83520,
+    "slice_phi_terms": 60,
+    "slice_phi_zero_mod17": false
+   },
+   "H": [
+    "(012)(345)",
+    "(021)(354)",
+    "id"
+   ],
+   "fixed_coords": [
+    4
+   ],
+   "omega": [
+    0,
+    0,
+    0,
+    0,
+    16
+   ]
+  }
+ ],
+ "seconds": 24.1,
+ "strata": {
+  "(01)(34)|id": {
+   "cotangent_dims": [
+    2,
+    6,
+    0
+   ],
+   "image_rank_hist": {
+    "8/8": 288
+   },
+   "points": 288
+  },
+  "(012)(345)|(021)(354)|id": {
+   "cotangent_dims": [
+    1,
+    4,
+    8,
+    0
+   ],
+   "image_rank_hist": {
+    "12/13": 16
+   },
+   "points": 16
+  },
+  "(02)(35)|id": {
+   "cotangent_dims": [
+    2,
+    6,
+    0
+   ],
+   "image_rank_hist": {
+    "8/8": 288
+   },
+   "points": 288
+  },
+  "(12)(45)|id": {
+   "cotangent_dims": [
+    2,
+    6,
+    0
+   ],
+   "image_rank_hist": {
+    "8/8": 288
+   },
+   "points": 288
+  }
+ },
+ "variant": "full"
+}

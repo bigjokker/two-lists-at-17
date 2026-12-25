@@ -1,0 +1,19 @@
+PASS B34385 charts=1 stabiliser=4 rectangles T=8
+PASS B34741 charts=1 stabiliser=36 centres triangle_zeros
+PASS B37041 charts=1 stabiliser=16 square
+PASS B45136 charts=1 stabiliser=4 small_rows
+PASS B52042 charts=1 stabiliser=4 rectangles T=5
+PASS B58141 charts=1 stabiliser=4 rectangles T=3
+PASS B58580 charts=1 stabiliser=4 small_rows
+PASS B58924 charts=1 stabiliser=4 rectangles T=1
+PASS B65438 charts=1 stabiliser=4 rectangles T=4
+PASS B67352 charts=1 stabiliser=12 hexagon
+PASS B67353 charts=1 stabiliser=6 S3 T=12
+PASS B67354 charts=2 stabiliser=48 centres doubled_triangle; S3 T=0
+PASS B67355 charts=1 stabiliser=6 S3 T=14
+PASS B70006 charts=1 stabiliser=4 small_rows
+PASS B70015 charts=2 stabiliser=16 centres cross; cross certificates
+PASS B70167 charts=1 stabiliser=48 centres quad_pair
+PASS B70246 charts=1 stabiliser=4 rectangles T=6
+PASS B70301 charts=1 stabiliser=6 small_rows
+PASS charts: 18 rows, 20 charts

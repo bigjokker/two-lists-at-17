@@ -1,0 +1,1 @@
+{"centre": "square_zeros", "class_sizes": [2, 3, 4, 4, 8], "generators": 19, "words": 1539, "gr": {"2": 4, "3": 0, "4": 19, "5": 0, "6": 58}, "cumulative_ranks_mod_p": [4, 4, 23, 23, 81], "ranks_Q_vs_p_by_cutoff": {"2": [4, 4], "3": [4, 4], "4": [23, 23], "5": [23, 23], "6": [81, 81]}, "certified_degree": 6, "seconds": <T>}

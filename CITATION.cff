@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Please cite the paper below when using its results or its verification programs."
+title: "Two lists of values determine a plane at the prime 17"
+type: software
+authors:
+  - name: "bigjokker"
+version: "1.0.0"
+date-released: "2026-12-25"
+license:
+  - MIT
+  - CC-BY-4.0
+abstract: "In the sum-zero hyperplane of six coordinates with the standard dot product, a nondegenerate plane is recorded by its orthogonal projector P. Keep the six diagonal entries as one multiset and the fifteen numbers P_ii + P_jj + 2P_ij (i < j) as a second multiset, forgetting the labels. Over the 17-adic field two plane projectors with the same two multisets are conjugate by a permutation of the coordinates. The same holds over the rationals, and a rational projector forces any rival over a field of characteristic zero with the same two multisets to have rational entries. The proof reduces both projectors modulo 17 to one of 70,330 residue rows and decides each row: 70,096 by a common linear or invariant-theoretic argument, 216 rank-one boundary rows with nontrivial stabilizer by hand lemmas and 18 exceptional rows by local descent arguments with finite certificates. Over the reals the statement is false. The proofs are computer-assisted; the programs that check the finite inputs are included. The code is under MIT and the paper, guides and data under CC BY 4.0. The author used AI assistance. There is no independent human referee report."
+keywords:
+  - "orthogonal projectors"
+  - "p-adic numbers"
+  - "reconstruction from unlabelled data"
+  - "permutation conjugacy"
+  - "invariant theory"
+  - "computer-assisted proof"
+preferred-citation:
+  type: unpublished
+  authors:
+    - name: "bigjokker"
+  title: "Two lists of values determine a plane at the prime 17"
+  year: 2026
+  version: "1.0.0"
+  notes: "Computer-assisted research preprint, version 1.0.0, 25 December 2026."

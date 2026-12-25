@@ -1,0 +1,69 @@
+
+\section{Replay, checks and controls}\label{ex:sec:replay}
+
+\paragraph{The rerun.} Every job of the exceptional modules was run once more from a fresh copy of the frozen
+package, checked file by file against the freeze record before the first job: \RepPlanJobs{} plan jobs (cross
+certificates, S3 and hexagon, rectangles, small rows, square, centres, Lemma M$^{*}$) and the three unpacking steps of
+the bundled archives, each archive checked against the package manifest first. Each program ran as a plain
+\texttt{python -I -B} child with the working directory at the copy root. Result: \RepExitZero{} of \RepPlanJobs{}
+plan jobs exited $0$ with a complete receipt; package files changed by the run: \RepChanged; new files written:
+\RepNewFiles, of which \RepByteEqual{} are byte-equal to the earlier clean run and \RepJsonEqual{} equal after masking
+timing and path fields; the other \RepAbsent{} sit in the small-row verifier's time-stamped work folder and agree
+with the earlier run's folder after the same masking, and \RepDifferent{} (a progress log of the Lemma M$^{*}$
+checker) agrees after masking elapsed seconds. Every standard output agrees with the earlier run after masking
+timing and path fields, except the three unpacking steps, which use a different tool.
+
+\paragraph{Independent checks.} The small rows were decided a second time by an independent implementation (M6c):
+all \MsixCompared{} compared fields agree with M6b (value vectors, orbits, free points and ranks, strata, second levels).
+The square's W(a) witnesses and second levels have a second implementation (M7b). Lemma M$^{*}$ has two
+readings and an exact checker (M9). The chart bindings were checked from the module constants (T1, Table~\ref{ex:tab:rows}).
+
+\paragraph{Controls.} Each control must fail, and does:
+\begin{itemize}
+\item small rows: six negative controls of the verifier (changed or swapped record byte, a tampered single-orbit flag,
+a coarser binning, a missing second-level successor, a missing stratum); B70301 without degree four (not decided,
+$231{,}033$ value vectors), the order-four rows with quadrics only ($189{,}225$ value vectors for $355{,}113$ orbits) and
+the suppressions of Section~\ref{ex:sec:small};
+\item square: four controls of the decision; damage.py on the first-comparison certificate; without V$''$ the three W(a)
+classes still pass (V$''$ not needed); without the finer forms the rectangle second level leaves $64$ colliding pairs;
+\item centres: six controls of the decision; at the triangle with zeros, without V$''$ exactly two classes fail; at the
+cross, finer forms of degree $\le4$ leave $22$ of $26$ quartics; the ring of the square recomputed in the centre chart
+(regression);
+\item cross certificates: five mutated certificates (a doubled or dropped pivot term, equal directions, a shifted
+right-hand side, exchanged sides) are rejected by the verifier (mutate\_certs.py, run as an extra control outside the
+plan);
+\item charts: one damaged byte in each of the eighteen rows is rejected (charts.py --controls).
+\end{itemize}
+
+\section{Conditions used, row by row}\label{ex:sec:cond}
+
+Throughout: $p=17$ is odd and prime to $2,3$ and to every group order that occurs ($4,6,12,16,36,48$); class sizes
+are at most $15<17$, so power sums and elementary symmetric functions determine each other over $\mathbb Z_{(17)}$;
+every chart has unit Gram determinants. In addition:
+\begin{itemize}
+\item rectangles: $T\in\{1,3,4,5,6,8\}\bmod17$, $T$ and $g=4+2T^{2}$ units, the three $\lambda^{2}$ distinct; merged
+bins at $T\equiv4,5,6$ handled at precision $17\delta^{2}$;
+\item small rows: the slice coordinate has a unit derivative along the fixed curve ($30/169$, $2/25$, $8/25$, $-2/25$);
+the merged bins of B45136, B70006, B70301 are never used in a $\pi$ form or Lemma V;
+\item T12, T14: $17\equiv2\pmod 3$ (the norm $x^{2}+xy+y^{2}$ is anisotropic), $|H|=6$ and $6!$ units;
+\item hexagon: exact row denominators prime to $17$ in the elimination; the chart is a relabelling of the stored row;
+\item square and centres: classes separated by residue at the exact centre (T1); all saturation statements are rank
+equalities over $\mathbb Q$ and mod $17$; Lemma M$^{*}$ at the two rectangle directions needs an antipodal involution
+$s$ with $s=-1$ on the centre plane at every point of the fixed line, and $q$ with a nonzero invariant part mod $17$.
+\end{itemize}
+Signs and orientations: every sign change used in the rectangle and square arguments is realised by an actual vertex
+permutation; common scaling of directions by $\mathbb F_{17}^{*}$ is used only for homogeneous obstructions and
+classes of directions, never as a map between planes.
+
+\section{Corrections and failures recorded in this round}\label{ex:sec:fail}
+
+\begin{itemize}
+\item The S3 and hexagon module does not read the stored rows; the binding of B67352, B67353, B67355 is now checked
+(T1, charts.py). The numbered hexagon of HEXAGON.md is a relabelling of the stored row.
+\item At B70301 the statement ``the odd cubic and any two of the three odd quartics decide the row'' is correct and
+sufficient; one of the three quartics alone also satisfies every criterion, so the text does not claim that two are
+needed.
+\item A first rerun was discarded: its wrapper started each program with a new hidden console, which outlived the
+program and made the launcher report a lingering descendant; the rerun reported here starts each program detached
+with its standard handles passed explicitly.
+\end{itemize}

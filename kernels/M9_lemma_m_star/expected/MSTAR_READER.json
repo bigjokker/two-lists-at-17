@@ -1,0 +1,2111 @@
+{
+ "GetConsoleWindow": 0,
+ "cross": {
+  "G_order": 16,
+  "H": [
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   [
+    0,
+    1,
+    3,
+    2,
+    5,
+    4
+   ],
+   [
+    1,
+    0,
+    4,
+    5,
+    2,
+    3
+   ],
+   [
+    1,
+    0,
+    5,
+    4,
+    3,
+    2
+   ]
+  ],
+  "H_orbits": {
+   "0": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3,
+     4,
+     5
+    ]
+   ],
+   "1": [
+    [
+     6
+    ],
+    [
+     7,
+     8,
+     13,
+     14
+    ],
+    [
+     9,
+     10,
+     11,
+     12
+    ],
+    [
+     15,
+     20
+    ],
+    [
+     16,
+     19
+    ],
+    [
+     17,
+     18
+    ]
+   ]
+  },
+  "N_plus": [
+   [
+    "1",
+    "0",
+    "0"
+   ],
+   [
+    "0",
+    "0",
+    "1"
+   ]
+  ],
+  "Ts_minus_inside_TprimeH": true,
+  "V2_relations": 5,
+  "a_minus_I_in_H": [
+   [
+    1,
+    0,
+    4,
+    5,
+    2,
+    3
+   ]
+  ],
+  "adverse_H_invariant": [
+   98,
+   252
+  ],
+  "adverse_s_invariant": [
+   370,
+   924
+  ],
+  "centre": "cross",
+  "classes_centre": [
+   [
+    0,
+    "1/2",
+    [
+     0,
+     1
+    ]
+   ],
+   [
+    0,
+    "1/4",
+    [
+     2,
+     3,
+     4,
+     5
+    ]
+   ],
+   [
+    1,
+    "0",
+    [
+     6,
+     15,
+     16,
+     19,
+     20
+    ]
+   ],
+   [
+    1,
+    "3/4",
+    [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ]
+   ],
+   [
+    1,
+    "1",
+    [
+     17,
+     18
+    ]
+   ]
+  ],
+  "convention_v_gx_rho_g_t_eq_v_x_t": true,
+  "dim_A": [
+   "1",
+   "0",
+   "7",
+   "4",
+   "26"
+  ],
+  "dim_A2_cap_tau_perp_Q": 6,
+  "dim_A2_cap_tau_perp_mod17": 6,
+  "dim_A2_reynolds": 7,
+  "dim_TH": 1,
+  "dim_TprimeH": 5,
+  "dim_Ts_minus": 4,
+  "invariant_pairing_nonzero_exact": true,
+  "invariant_pairing_nonzero_mod17": true,
+  "invariant_pairing_own_A2_basis": [
+   "0",
+   "1",
+   "0",
+   "-1",
+   "0",
+   "0",
+   "0"
+  ],
+  "omega_hat": [
+   "0",
+   "1",
+   "0",
+   "0",
+   "0",
+   "0"
+  ],
+  "other_involutions_minus1_dims": [
+   {
+    "a": [
+     [
+      "1",
+      "0"
+     ],
+     [
+      "0",
+      "-1"
+     ]
+    ],
+    "dim_minus1": 3,
+    "g": [
+     0,
+     1,
+     3,
+     2,
+     5,
+     4
+    ]
+   },
+   {
+    "a": [
+     [
+      "-1",
+      "0"
+     ],
+     [
+      "0",
+      "1"
+     ]
+    ],
+    "dim_minus1": 3,
+    "g": [
+     1,
+     0,
+     5,
+     4,
+     3,
+     2
+    ]
+   }
+  ],
+  "points": [
+   {
+    "J_rank_17": 5,
+    "J_rank_17_by_kind": {
+     "V2": 2,
+     "g1": 2,
+     "g2": 3,
+     "p1": 1,
+     "p2": 5,
+     "p3": 0
+    },
+    "J_rank_17_plus_17xadverse": 5,
+    "J_rank_17_without_p1_p3": 5,
+    "J_rank_Q": 6,
+    "J_rank_Q_by_kind": {
+     "V2": 2,
+     "g1": 2,
+     "g2": 5,
+     "p1": 4,
+     "p2": 6,
+     "p3": 5
+    },
+    "J_rank_Q_plus_17xadverse": 7,
+    "J_rank_Q_plus_adverse": 7,
+    "M_sx_eq_minus_M_x": true,
+    "adverse_H_invariant_slice_pairing_nonzero": 11,
+    "adverse_H_invariant_tested": 28,
+    "adverse_example_labels": [
+     [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ]
+    ],
+    "adverse_s_invariant_pairing_nonzero": 27,
+    "adverse_s_invariant_tested": 66,
+    "class_functions_tested": 220,
+    "class_linear_parts_vanish_on_Ts_minus": true,
+    "class_raw_pairing_nonzero": 0,
+    "e": 1,
+    "graph_chart_dtBN_perp_Wstar": true,
+    "kind": "H_fixed_disc",
+    "p3_quadratic_parts_nonzero_exact": 6,
+    "p3_quadratic_parts_zero_mod17": true,
+    "param": "0",
+    "per_label_Q_pairing0": true,
+    "per_label_rank_le1": true,
+    "pool_linear_nonzero_on_TprimeH": 0,
+    "pool_not_in_A2": 0,
+    "pool_size": 39,
+    "pool_slice_pairing_nonzero": 0,
+    "s_fixed_labels_M0": true,
+    "s_minus1_on_Wstar": true,
+    "slice_function": "g1",
+    "tstar": [
+     "0",
+     "17",
+     "0",
+     "0",
+     "0",
+     "0"
+    ]
+   },
+   {
+    "J_rank_17": 5,
+    "J_rank_17_by_kind": {
+     "V2": 2,
+     "g1": 2,
+     "g2": 3,
+     "p1": 1,
+     "p2": 5,
+     "p3": 0
+    },
+    "J_rank_17_plus_17xadverse": 5,
+    "J_rank_17_without_p1_p3": 5,
+    "J_rank_Q": 6,
+    "J_rank_Q_by_kind": {
+     "V2": 2,
+     "g1": 2,
+     "g2": 5,
+     "p1": 4,
+     "p2": 6,
+     "p3": 5
+    },
+    "J_rank_Q_plus_17xadverse": 7,
+    "J_rank_Q_plus_adverse": 7,
+    "M_sx_eq_minus_M_x": true,
+    "adverse_H_invariant_slice_pairing_nonzero": 11,
+    "adverse_H_invariant_tested": 28,
+    "adverse_example_labels": [
+     [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ]
+    ],
+    "adverse_s_invariant_pairing_nonzero": 27,
+    "adverse_s_invariant_tested": 66,
+    "class_functions_tested": 211,
+    "class_linear_parts_vanish_on_Ts_minus": true,
+    "class_raw_pairing_nonzero": 0,
+    "e": 1,
+    "graph_chart_dtBN_perp_Wstar": true,
+    "kind": "H_fixed_disc",
+    "p3_quadratic_parts_nonzero_exact": 6,
+    "p3_quadratic_parts_zero_mod17": true,
+    "param": "1",
+    "per_label_Q_pairing0": true,
+    "per_label_rank_le1": true,
+    "pool_linear_nonzero_on_TprimeH": 0,
+    "pool_not_in_A2": 0,
+    "pool_size": 39,
+    "pool_slice_pairing_nonzero": 0,
+    "s_fixed_labels_M0": true,
+    "s_minus1_on_Wstar": true,
+    "slice_function": "g1",
+    "tstar": [
+     "0",
+     "306",
+     "0",
+     "0",
+     "0",
+     "0"
+    ]
+   },
+   {
+    "J_rank_17": 5,
+    "J_rank_17_by_kind": {
+     "V2": 2,
+     "g1": 2,
+     "g2": 3,
+     "p1": 1,
+     "p2": 5,
+     "p3": 0
+    },
+    "J_rank_17_plus_17xadverse": 5,
+    "J_rank_17_without_p1_p3": 5,
+    "J_rank_Q": 6,
+    "J_rank_Q_by_kind": {
+     "V2": 2,
+     "g1": 2,
+     "g2": 5,
+     "p1": 4,
+     "p2": 6,
+     "p3": 5
+    },
+    "J_rank_Q_plus_17xadverse": 7,
+    "J_rank_Q_plus_adverse": 7,
+    "M_sx_eq_minus_M_x": true,
+    "adverse_H_invariant_slice_pairing_nonzero": 11,
+    "adverse_H_invariant_tested": 28,
+    "adverse_example_labels": [
+     [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ]
+    ],
+    "adverse_s_invariant_pairing_nonzero": 27,
+    "adverse_s_invariant_tested": 66,
+    "class_functions_tested": 238,
+    "class_linear_parts_vanish_on_Ts_minus": true,
+    "class_raw_pairing_nonzero": 0,
+    "e": 2,
+    "graph_chart_dtBN_perp_Wstar": true,
+    "kind": "H_fixed_disc",
+    "p3_quadratic_parts_nonzero_exact": 6,
+    "p3_quadratic_parts_zero_mod17": true,
+    "param": "5",
+    "per_label_Q_pairing0": true,
+    "per_label_rank_le1": true,
+    "pool_linear_nonzero_on_TprimeH": 0,
+    "pool_not_in_A2": 0,
+    "pool_size": 39,
+    "pool_slice_pairing_nonzero": 0,
+    "s_fixed_labels_M0": true,
+    "s_minus1_on_Wstar": true,
+    "slice_function": "g1",
+    "tstar": [
+     "0",
+     "24854",
+     "0",
+     "0",
+     "0",
+     "0"
+    ]
+   },
+   {
+    "J_rank_17": 5,
+    "J_rank_17_by_kind": {
+     "V2": 2,
+     "g1": 2,
+     "g2": 3,
+     "p1": 1,
+     "p2": 5,
+     "p3": 0
+    },
+    "J_rank_17_plus_17xadverse": 5,
+    "J_rank_17_without_p1_p3": 5,
+    "J_rank_Q": 6,
+    "J_rank_Q_by_kind": {
+     "V2": 2,
+     "g1": 2,
+     "g2": 5,
+     "p1": 4,
+     "p2": 6,
+     "p3": 5
+    },
+    "J_rank_Q_plus_17xadverse": 7,
+    "J_rank_Q_plus_adverse": 7,
+    "M_sx_eq_minus_M_x": true,
+    "adverse_H_invariant_slice_pairing_nonzero": 11,
+    "adverse_H_invariant_tested": 28,
+    "adverse_example_labels": [
+     [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ]
+    ],
+    "adverse_s_invariant_pairing_nonzero": 27,
+    "adverse_s_invariant_tested": 66,
+    "class_functions_tested": 211,
+    "class_linear_parts_vanish_on_Ts_minus": true,
+    "class_raw_pairing_nonzero": 0,
+    "e": 3,
+    "graph_chart_dtBN_perp_Wstar": true,
+    "kind": "H_fixed_disc",
+    "p3_quadratic_parts_nonzero_exact": 6,
+    "p3_quadratic_parts_zero_mod17": true,
+    "param": "-3",
+    "per_label_Q_pairing0": true,
+    "per_label_rank_le1": true,
+    "pool_linear_nonzero_on_TprimeH": 0,
+    "pool_not_in_A2": 0,
+    "pool_size": 39,
+    "pool_slice_pairing_nonzero": 0,
+    "s_fixed_labels_M0": true,
+    "s_minus1_on_Wstar": true,
+    "slice_function": "g1",
+    "tstar": [
+     "0",
+     "-245650",
+     "0",
+     "0",
+     "0",
+     "0"
+    ]
+   },
+   {
+    "J_rank_17": 5,
+    "J_rank_17_by_kind": {
+     "V2": 2,
+     "g1": 2,
+     "g2": 3,
+     "p1": 1,
+     "p2": 5,
+     "p3": 0
+    },
+    "J_rank_17_plus_17xadverse": 5,
+    "J_rank_17_without_p1_p3": 5,
+    "J_rank_Q": 6,
+    "J_rank_Q_by_kind": {
+     "V2": 2,
+     "g1": 2,
+     "g2": 5,
+     "p1": 4,
+     "p2": 6,
+     "p3": 5
+    },
+    "J_rank_Q_plus_17xadverse": 7,
+    "J_rank_Q_plus_adverse": 7,
+    "M_sx_eq_minus_M_x": true,
+    "adverse_H_invariant_slice_pairing_nonzero": 11,
+    "adverse_H_invariant_tested": 28,
+    "adverse_example_labels": [
+     [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ]
+    ],
+    "adverse_s_invariant_pairing_nonzero": 27,
+    "adverse_s_invariant_tested": 66,
+    "class_functions_tested": 211,
+    "class_linear_parts_vanish_on_Ts_minus": true,
+    "class_raw_pairing_nonzero": 0,
+    "e": 1,
+    "graph_chart_dtBN_perp_Wstar": true,
+    "kind": "H_fixed_disc",
+    "p3_quadratic_parts_nonzero_exact": 6,
+    "p3_quadratic_parts_zero_mod17": true,
+    "param": "2/3",
+    "per_label_Q_pairing0": true,
+    "per_label_rank_le1": true,
+    "pool_linear_nonzero_on_TprimeH": 0,
+    "pool_not_in_A2": 0,
+    "pool_size": 39,
+    "pool_slice_pairing_nonzero": 0,
+    "s_fixed_labels_M0": true,
+    "s_minus1_on_Wstar": true,
+    "slice_function": "g1",
+    "tstar": [
+     "0",
+     "629/3",
+     "0",
+     "0",
+     "0",
+     "0"
+    ]
+   },
+   {
+    "J_rank_17": 5,
+    "J_rank_17_by_kind": {
+     "V2": 2,
+     "g1": 2,
+     "g2": 3,
+     "p1": 1,
+     "p2": 5,
+     "p3": 0
+    },
+    "J_rank_17_plus_17xadverse": 5,
+    "J_rank_17_without_p1_p3": 5,
+    "J_rank_Q": 6,
+    "J_rank_Q_by_kind": {
+     "V2": 2,
+     "g1": 2,
+     "g2": 5,
+     "p1": 4,
+     "p2": 6,
+     "p3": 5
+    },
+    "J_rank_Q_plus_17xadverse": 7,
+    "J_rank_Q_plus_adverse": 7,
+    "M_sx_eq_minus_M_x": true,
+    "adverse_H_invariant_slice_pairing_nonzero": 11,
+    "adverse_H_invariant_tested": 28,
+    "adverse_example_labels": [
+     [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ]
+    ],
+    "adverse_s_invariant_pairing_nonzero": 27,
+    "adverse_s_invariant_tested": 66,
+    "class_functions_tested": 211,
+    "class_linear_parts_vanish_on_Ts_minus": true,
+    "class_raw_pairing_nonzero": 0,
+    "e": 2,
+    "graph_chart_dtBN_perp_Wstar": true,
+    "kind": "H_fixed_disc",
+    "p3_quadratic_parts_nonzero_exact": 6,
+    "p3_quadratic_parts_zero_mod17": true,
+    "param": "-7/5",
+    "per_label_Q_pairing0": true,
+    "per_label_rank_le1": true,
+    "pool_linear_nonzero_on_TprimeH": 0,
+    "pool_not_in_A2": 0,
+    "pool_size": 39,
+    "pool_slice_pairing_nonzero": 0,
+    "s_fixed_labels_M0": true,
+    "s_minus1_on_Wstar": true,
+    "slice_function": "g1",
+    "tstar": [
+     "0",
+     "-32946/5",
+     "0",
+     "0",
+     "0",
+     "0"
+    ]
+   },
+   {
+    "J_rank_Q": 6,
+    "J_rank_Q_plus_adverse": 7,
+    "M_sx_eq_minus_M_x": true,
+    "adverse_H_invariant_slice_pairing_nonzero": 11,
+    "adverse_H_invariant_tested": 28,
+    "adverse_example_labels": [
+     [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ]
+    ],
+    "adverse_s_invariant_pairing_nonzero": 27,
+    "adverse_s_invariant_tested": 66,
+    "class_functions_tested": 220,
+    "class_linear_parts_vanish_on_Ts_minus": true,
+    "class_raw_pairing_nonzero": 0,
+    "e": null,
+    "graph_chart_dtBN_perp_Wstar": true,
+    "kind": "H_fixed_outside",
+    "param": "3/7",
+    "per_label_Q_pairing0": true,
+    "per_label_rank_le1": true,
+    "pool_linear_nonzero_on_TprimeH": 0,
+    "pool_not_in_A2": 0,
+    "pool_size": 39,
+    "pool_slice_pairing_nonzero": 0,
+    "s_fixed_labels_M0": true,
+    "s_minus1_on_Wstar": true,
+    "slice_function": "g1",
+    "tstar": [
+     "0",
+     "3/7",
+     "0",
+     "0",
+     "0",
+     "0"
+    ]
+   },
+   {
+    "J_rank_Q": 6,
+    "J_rank_Q_plus_adverse": 7,
+    "M_sx_eq_minus_M_x": true,
+    "adverse_H_invariant_slice_pairing_nonzero": 10,
+    "adverse_H_invariant_tested": 28,
+    "adverse_example_labels": [
+     [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ]
+    ],
+    "adverse_s_invariant_pairing_nonzero": 24,
+    "adverse_s_invariant_tested": 66,
+    "class_functions_tested": 238,
+    "class_linear_parts_vanish_on_Ts_minus": true,
+    "class_raw_pairing_nonzero": 0,
+    "e": null,
+    "graph_chart_dtBN_perp_Wstar": true,
+    "kind": "H_fixed_outside",
+    "param": "1",
+    "per_label_Q_pairing0": true,
+    "per_label_rank_le1": true,
+    "pool_linear_nonzero_on_TprimeH": 0,
+    "pool_not_in_A2": 0,
+    "pool_size": 39,
+    "pool_slice_pairing_nonzero": 0,
+    "s_fixed_labels_M0": true,
+    "s_minus1_on_Wstar": true,
+    "slice_function": "g1",
+    "tstar": [
+     "0",
+     "1",
+     "0",
+     "0",
+     "0",
+     "0"
+    ]
+   },
+   {
+    "J_rank_Q": 6,
+    "J_rank_Q_plus_adverse": 7,
+    "M_sx_eq_minus_M_x": true,
+    "adverse_H_invariant_slice_pairing_nonzero": 11,
+    "adverse_H_invariant_tested": 28,
+    "adverse_example_labels": [
+     [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ]
+    ],
+    "adverse_s_invariant_pairing_nonzero": 27,
+    "adverse_s_invariant_tested": 66,
+    "class_functions_tested": 220,
+    "class_linear_parts_vanish_on_Ts_minus": true,
+    "class_raw_pairing_nonzero": 0,
+    "e": null,
+    "graph_chart_dtBN_perp_Wstar": true,
+    "kind": "H_fixed_outside",
+    "param": "-2",
+    "per_label_Q_pairing0": true,
+    "per_label_rank_le1": true,
+    "pool_linear_nonzero_on_TprimeH": 0,
+    "pool_not_in_A2": 0,
+    "pool_size": 39,
+    "pool_slice_pairing_nonzero": 0,
+    "s_fixed_labels_M0": true,
+    "s_minus1_on_Wstar": true,
+    "slice_function": "g1",
+    "tstar": [
+     "0",
+     "-2",
+     "0",
+     "0",
+     "0",
+     "0"
+    ]
+   },
+   {
+    "M_sx_eq_minus_M_x": true,
+    "adverse_s_invariant_pairing_nonzero": 27,
+    "adverse_s_invariant_tested": 66,
+    "class_functions_tested": 229,
+    "class_linear_parts_vanish_on_Ts_minus": true,
+    "class_raw_pairing_nonzero": 0,
+    "e": null,
+    "graph_chart_dtBN_perp_Wstar": true,
+    "kind": "s_fixed_not_H",
+    "param": "17,34",
+    "per_label_Q_pairing0": true,
+    "per_label_rank_le1": true,
+    "s_fixed_labels_M0": true,
+    "s_minus1_on_Wstar": true,
+    "tstar": [
+     "0",
+     "17",
+     "0",
+     "0",
+     "34",
+     "0"
+    ]
+   },
+   {
+    "M_sx_eq_minus_M_x": true,
+    "adverse_s_invariant_pairing_nonzero": 27,
+    "adverse_s_invariant_tested": 66,
+    "class_functions_tested": 220,
+    "class_linear_parts_vanish_on_Ts_minus": true,
+    "class_raw_pairing_nonzero": 0,
+    "e": null,
+    "graph_chart_dtBN_perp_Wstar": true,
+    "kind": "s_fixed_not_H",
+    "param": "34,-85",
+    "per_label_Q_pairing0": true,
+    "per_label_rank_le1": true,
+    "s_fixed_labels_M0": true,
+    "s_minus1_on_Wstar": true,
+    "tstar": [
+     "0",
+     "34",
+     "0",
+     "0",
+     "-85",
+     "0"
+    ]
+   },
+   {
+    "M_sx_eq_minus_M_x": true,
+    "adverse_s_invariant_pairing_nonzero": 27,
+    "adverse_s_invariant_tested": 66,
+    "class_functions_tested": 238,
+    "class_linear_parts_vanish_on_Ts_minus": true,
+    "class_raw_pairing_nonzero": 0,
+    "e": null,
+    "graph_chart_dtBN_perp_Wstar": true,
+    "kind": "s_fixed_not_H",
+    "param": "17/3,289",
+    "per_label_Q_pairing0": true,
+    "per_label_rank_le1": true,
+    "s_fixed_labels_M0": true,
+    "s_minus1_on_Wstar": true,
+    "tstar": [
+     "0",
+     "17/3",
+     "0",
+     "0",
+     "289",
+     "0"
+    ]
+   },
+   {
+    "M_sx_eq_minus_M_x": true,
+    "adverse_s_invariant_pairing_nonzero": 27,
+    "adverse_s_invariant_tested": 66,
+    "class_functions_tested": 229,
+    "class_linear_parts_vanish_on_Ts_minus": true,
+    "class_raw_pairing_nonzero": 0,
+    "e": null,
+    "graph_chart_dtBN_perp_Wstar": true,
+    "kind": "s_fixed_not_H",
+    "param": "1/3,2/5",
+    "per_label_Q_pairing0": true,
+    "per_label_rank_le1": true,
+    "s_fixed_labels_M0": true,
+    "s_minus1_on_Wstar": true,
+    "tstar": [
+     "0",
+     "1/3",
+     "0",
+     "0",
+     "2/5",
+     "0"
+    ]
+   },
+   {
+    "M_sx_eq_minus_M_x": true,
+    "adverse_s_invariant_pairing_nonzero": 22,
+    "adverse_s_invariant_tested": 66,
+    "class_functions_tested": 220,
+    "class_linear_parts_vanish_on_Ts_minus": true,
+    "class_raw_pairing_nonzero": 0,
+    "e": null,
+    "graph_chart_dtBN_perp_Wstar": true,
+    "kind": "s_fixed_not_H",
+    "param": "2,-1",
+    "per_label_Q_pairing0": true,
+    "per_label_rank_le1": true,
+    "s_fixed_labels_M0": true,
+    "s_minus1_on_Wstar": true,
+    "tstar": [
+     "0",
+     "2",
+     "0",
+     "0",
+     "-1",
+     "0"
+    ]
+   }
+  ],
+  "rank_Lambda_17": 1,
+  "rank_Lambda_Q": 1,
+  "s_orbits": {
+   "0": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     5
+    ]
+   ],
+   "1": [
+    [
+     6
+    ],
+    [
+     7,
+     13
+    ],
+    [
+     8,
+     14
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     10,
+     12
+    ],
+    [
+     15,
+     20
+    ],
+    [
+     16
+    ],
+    [
+     17,
+     18
+    ],
+    [
+     19
+    ]
+   ]
+  },
+  "seconds": 4.07,
+  "subclasses": [
+   [
+    0,
+    1
+   ],
+   [
+    2,
+    3,
+    4,
+    5
+   ],
+   [
+    6,
+    15,
+    16,
+    19,
+    20
+   ],
+   [
+    7,
+    8,
+    13,
+    14
+   ],
+   [
+    9,
+    10,
+    11,
+    12
+   ],
+   [
+    17,
+    18
+   ]
+  ],
+  "subclasses_H_stable": true,
+  "vpp_splits": [
+   [
+    6,
+    16,
+    19
+   ],
+   [
+    15,
+    20
+   ]
+  ]
+ },
+ "finished_utc": "2026-12-24T00:42:43Z",
+ "square": {
+  "G_order": 16,
+  "H": [
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   [
+    0,
+    1,
+    3,
+    2,
+    5,
+    4
+   ],
+   [
+    1,
+    0,
+    4,
+    5,
+    2,
+    3
+   ],
+   [
+    1,
+    0,
+    5,
+    4,
+    3,
+    2
+   ]
+  ],
+  "H_orbits": {
+   "0": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3,
+     4,
+     5
+    ]
+   ],
+   "1": [
+    [
+     6
+    ],
+    [
+     7,
+     8,
+     13,
+     14
+    ],
+    [
+     9,
+     10,
+     11,
+     12
+    ],
+    [
+     15,
+     20
+    ],
+    [
+     16,
+     19
+    ],
+    [
+     17,
+     18
+    ]
+   ]
+  },
+  "N_plus": [
+   [
+    "1",
+    "1",
+    "0"
+   ],
+   [
+    "0",
+    "0",
+    "1"
+   ]
+  ],
+  "Ts_minus_inside_TprimeH": true,
+  "V2_relations": 5,
+  "a_minus_I_in_H": [
+   [
+    1,
+    0,
+    5,
+    4,
+    3,
+    2
+   ]
+  ],
+  "adverse_H_invariant": [
+   99,
+   252
+  ],
+  "adverse_s_invariant": [
+   375,
+   924
+  ],
+  "centre": "square",
+  "classes_centre": [
+   [
+    0,
+    "0",
+    [
+     0,
+     1
+    ]
+   ],
+   [
+    0,
+    "1/2",
+    [
+     2,
+     3,
+     4,
+     5
+    ]
+   ],
+   [
+    1,
+    "0",
+    [
+     6,
+     17,
+     18
+    ]
+   ],
+   [
+    1,
+    "1/2",
+    [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ]
+   ],
+   [
+    1,
+    "1",
+    [
+     15,
+     16,
+     19,
+     20
+    ]
+   ]
+  ],
+  "convention_v_gx_rho_g_t_eq_v_x_t": true,
+  "dim_A": [
+   "1",
+   "0",
+   "7",
+   "4",
+   "26"
+  ],
+  "dim_A2_cap_tau_perp_Q": 6,
+  "dim_A2_cap_tau_perp_mod17": 6,
+  "dim_A2_reynolds": 7,
+  "dim_TH": 1,
+  "dim_TprimeH": 5,
+  "dim_Ts_minus": 4,
+  "invariant_pairing_nonzero_exact": true,
+  "invariant_pairing_nonzero_mod17": true,
+  "invariant_pairing_own_A2_basis": [
+   "2",
+   "2",
+   "-2",
+   "-2",
+   "2",
+   "0",
+   "0"
+  ],
+  "omega_hat": [
+   "-1",
+   "1",
+   "0",
+   "-1",
+   "1",
+   "0"
+  ],
+  "other_involutions_minus1_dims": [
+   {
+    "a": [
+     [
+      "0",
+      "1"
+     ],
+     [
+      "1",
+      "0"
+     ]
+    ],
+    "dim_minus1": 3,
+    "g": [
+     0,
+     1,
+     3,
+     2,
+     5,
+     4
+    ]
+   },
+   {
+    "a": [
+     [
+      "0",
+      "-1"
+     ],
+     [
+      "-1",
+      "0"
+     ]
+    ],
+    "dim_minus1": 3,
+    "g": [
+     1,
+     0,
+     4,
+     5,
+     2,
+     3
+    ]
+   }
+  ],
+  "points": [
+   {
+    "J_rank_17": 4,
+    "J_rank_17_by_kind": {
+     "V2": 2,
+     "g1": 2,
+     "g2": 3,
+     "p1": 1,
+     "p2": 3,
+     "p3": 0
+    },
+    "J_rank_17_plus_17xadverse": 4,
+    "J_rank_17_without_p1_p3": 4,
+    "J_rank_Q": 6,
+    "J_rank_Q_by_kind": {
+     "V2": 2,
+     "g1": 2,
+     "g2": 4,
+     "p1": 3,
+     "p2": 5,
+     "p3": 5
+    },
+    "J_rank_Q_plus_17xadverse": 7,
+    "J_rank_Q_plus_adverse": 7,
+    "M_sx_eq_minus_M_x": true,
+    "adverse_H_invariant_slice_pairing_nonzero": 11,
+    "adverse_H_invariant_tested": 28,
+    "adverse_example_labels": [
+     [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ]
+    ],
+    "adverse_s_invariant_pairing_nonzero": 27,
+    "adverse_s_invariant_tested": 66,
+    "class_functions_tested": 220,
+    "class_linear_parts_vanish_on_Ts_minus": true,
+    "class_raw_pairing_nonzero": 0,
+    "e": 1,
+    "graph_chart_dtBN_perp_Wstar": true,
+    "kind": "H_fixed_disc",
+    "p3_quadratic_parts_nonzero_exact": 5,
+    "p3_quadratic_parts_zero_mod17": true,
+    "param": "0",
+    "per_label_Q_pairing0": true,
+    "per_label_rank_le1": true,
+    "pool_linear_nonzero_on_TprimeH": 0,
+    "pool_not_in_A2": 0,
+    "pool_size": 33,
+    "pool_slice_pairing_nonzero": 0,
+    "s_fixed_labels_M0": true,
+    "s_minus1_on_Wstar": true,
+    "slice_function": "g1",
+    "tstar": [
+     "-17",
+     "17",
+     "0",
+     "-17",
+     "17",
+     "0"
+    ]
+   },
+   {
+    "J_rank_17": 4,
+    "J_rank_17_by_kind": {
+     "V2": 2,
+     "g1": 2,
+     "g2": 3,
+     "p1": 1,
+     "p2": 3,
+     "p3": 0
+    },
+    "J_rank_17_plus_17xadverse": 4,
+    "J_rank_17_without_p1_p3": 4,
+    "J_rank_Q": 6,
+    "J_rank_Q_by_kind": {
+     "V2": 2,
+     "g1": 2,
+     "g2": 4,
+     "p1": 3,
+     "p2": 5,
+     "p3": 5
+    },
+    "J_rank_Q_plus_17xadverse": 7,
+    "J_rank_Q_plus_adverse": 7,
+    "M_sx_eq_minus_M_x": true,
+    "adverse_H_invariant_slice_pairing_nonzero": 11,
+    "adverse_H_invariant_tested": 28,
+    "adverse_example_labels": [
+     [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ]
+    ],
+    "adverse_s_invariant_pairing_nonzero": 27,
+    "adverse_s_invariant_tested": 66,
+    "class_functions_tested": 211,
+    "class_linear_parts_vanish_on_Ts_minus": true,
+    "class_raw_pairing_nonzero": 0,
+    "e": 1,
+    "graph_chart_dtBN_perp_Wstar": true,
+    "kind": "H_fixed_disc",
+    "p3_quadratic_parts_nonzero_exact": 5,
+    "p3_quadratic_parts_zero_mod17": true,
+    "param": "1",
+    "per_label_Q_pairing0": true,
+    "per_label_rank_le1": true,
+    "pool_linear_nonzero_on_TprimeH": 0,
+    "pool_not_in_A2": 0,
+    "pool_size": 33,
+    "pool_slice_pairing_nonzero": 0,
+    "s_fixed_labels_M0": true,
+    "s_minus1_on_Wstar": true,
+    "slice_function": "g1",
+    "tstar": [
+     "-306",
+     "306",
+     "0",
+     "-306",
+     "306",
+     "0"
+    ]
+   },
+   {
+    "J_rank_17": 4,
+    "J_rank_17_by_kind": {
+     "V2": 2,
+     "g1": 2,
+     "g2": 3,
+     "p1": 1,
+     "p2": 3,
+     "p3": 0
+    },
+    "J_rank_17_plus_17xadverse": 4,
+    "J_rank_17_without_p1_p3": 4,
+    "J_rank_Q": 6,
+    "J_rank_Q_by_kind": {
+     "V2": 2,
+     "g1": 2,
+     "g2": 4,
+     "p1": 3,
+     "p2": 5,
+     "p3": 5
+    },
+    "J_rank_Q_plus_17xadverse": 7,
+    "J_rank_Q_plus_adverse": 7,
+    "M_sx_eq_minus_M_x": true,
+    "adverse_H_invariant_slice_pairing_nonzero": 11,
+    "adverse_H_invariant_tested": 28,
+    "adverse_example_labels": [
+     [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ]
+    ],
+    "adverse_s_invariant_pairing_nonzero": 27,
+    "adverse_s_invariant_tested": 66,
+    "class_functions_tested": 238,
+    "class_linear_parts_vanish_on_Ts_minus": true,
+    "class_raw_pairing_nonzero": 0,
+    "e": 2,
+    "graph_chart_dtBN_perp_Wstar": true,
+    "kind": "H_fixed_disc",
+    "p3_quadratic_parts_nonzero_exact": 5,
+    "p3_quadratic_parts_zero_mod17": true,
+    "param": "5",
+    "per_label_Q_pairing0": true,
+    "per_label_rank_le1": true,
+    "pool_linear_nonzero_on_TprimeH": 0,
+    "pool_not_in_A2": 0,
+    "pool_size": 33,
+    "pool_slice_pairing_nonzero": 0,
+    "s_fixed_labels_M0": true,
+    "s_minus1_on_Wstar": true,
+    "slice_function": "g1",
+    "tstar": [
+     "-24854",
+     "24854",
+     "0",
+     "-24854",
+     "24854",
+     "0"
+    ]
+   },
+   {
+    "J_rank_17": 4,
+    "J_rank_17_by_kind": {
+     "V2": 2,
+     "g1": 2,
+     "g2": 3,
+     "p1": 1,
+     "p2": 3,
+     "p3": 0
+    },
+    "J_rank_17_plus_17xadverse": 4,
+    "J_rank_17_without_p1_p3": 4,
+    "J_rank_Q": 6,
+    "J_rank_Q_by_kind": {
+     "V2": 2,
+     "g1": 2,
+     "g2": 4,
+     "p1": 3,
+     "p2": 5,
+     "p3": 5
+    },
+    "J_rank_Q_plus_17xadverse": 7,
+    "J_rank_Q_plus_adverse": 7,
+    "M_sx_eq_minus_M_x": true,
+    "adverse_H_invariant_slice_pairing_nonzero": 11,
+    "adverse_H_invariant_tested": 28,
+    "adverse_example_labels": [
+     [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ]
+    ],
+    "adverse_s_invariant_pairing_nonzero": 27,
+    "adverse_s_invariant_tested": 66,
+    "class_functions_tested": 211,
+    "class_linear_parts_vanish_on_Ts_minus": true,
+    "class_raw_pairing_nonzero": 0,
+    "e": 3,
+    "graph_chart_dtBN_perp_Wstar": true,
+    "kind": "H_fixed_disc",
+    "p3_quadratic_parts_nonzero_exact": 5,
+    "p3_quadratic_parts_zero_mod17": true,
+    "param": "-3",
+    "per_label_Q_pairing0": true,
+    "per_label_rank_le1": true,
+    "pool_linear_nonzero_on_TprimeH": 0,
+    "pool_not_in_A2": 0,
+    "pool_size": 33,
+    "pool_slice_pairing_nonzero": 0,
+    "s_fixed_labels_M0": true,
+    "s_minus1_on_Wstar": true,
+    "slice_function": "g1",
+    "tstar": [
+     "245650",
+     "-245650",
+     "0",
+     "245650",
+     "-245650",
+     "0"
+    ]
+   },
+   {
+    "J_rank_17": 4,
+    "J_rank_17_by_kind": {
+     "V2": 2,
+     "g1": 2,
+     "g2": 3,
+     "p1": 1,
+     "p2": 3,
+     "p3": 0
+    },
+    "J_rank_17_plus_17xadverse": 4,
+    "J_rank_17_without_p1_p3": 4,
+    "J_rank_Q": 6,
+    "J_rank_Q_by_kind": {
+     "V2": 2,
+     "g1": 2,
+     "g2": 4,
+     "p1": 3,
+     "p2": 5,
+     "p3": 5
+    },
+    "J_rank_Q_plus_17xadverse": 7,
+    "J_rank_Q_plus_adverse": 7,
+    "M_sx_eq_minus_M_x": true,
+    "adverse_H_invariant_slice_pairing_nonzero": 11,
+    "adverse_H_invariant_tested": 28,
+    "adverse_example_labels": [
+     [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ]
+    ],
+    "adverse_s_invariant_pairing_nonzero": 27,
+    "adverse_s_invariant_tested": 66,
+    "class_functions_tested": 211,
+    "class_linear_parts_vanish_on_Ts_minus": true,
+    "class_raw_pairing_nonzero": 0,
+    "e": 1,
+    "graph_chart_dtBN_perp_Wstar": true,
+    "kind": "H_fixed_disc",
+    "p3_quadratic_parts_nonzero_exact": 5,
+    "p3_quadratic_parts_zero_mod17": true,
+    "param": "2/3",
+    "per_label_Q_pairing0": true,
+    "per_label_rank_le1": true,
+    "pool_linear_nonzero_on_TprimeH": 0,
+    "pool_not_in_A2": 0,
+    "pool_size": 33,
+    "pool_slice_pairing_nonzero": 0,
+    "s_fixed_labels_M0": true,
+    "s_minus1_on_Wstar": true,
+    "slice_function": "g1",
+    "tstar": [
+     "-629/3",
+     "629/3",
+     "0",
+     "-629/3",
+     "629/3",
+     "0"
+    ]
+   },
+   {
+    "J_rank_17": 4,
+    "J_rank_17_by_kind": {
+     "V2": 2,
+     "g1": 2,
+     "g2": 3,
+     "p1": 1,
+     "p2": 3,
+     "p3": 0
+    },
+    "J_rank_17_plus_17xadverse": 4,
+    "J_rank_17_without_p1_p3": 4,
+    "J_rank_Q": 6,
+    "J_rank_Q_by_kind": {
+     "V2": 2,
+     "g1": 2,
+     "g2": 4,
+     "p1": 3,
+     "p2": 5,
+     "p3": 5
+    },
+    "J_rank_Q_plus_17xadverse": 7,
+    "J_rank_Q_plus_adverse": 7,
+    "M_sx_eq_minus_M_x": true,
+    "adverse_H_invariant_slice_pairing_nonzero": 11,
+    "adverse_H_invariant_tested": 28,
+    "adverse_example_labels": [
+     [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ]
+    ],
+    "adverse_s_invariant_pairing_nonzero": 27,
+    "adverse_s_invariant_tested": 66,
+    "class_functions_tested": 211,
+    "class_linear_parts_vanish_on_Ts_minus": true,
+    "class_raw_pairing_nonzero": 0,
+    "e": 2,
+    "graph_chart_dtBN_perp_Wstar": true,
+    "kind": "H_fixed_disc",
+    "p3_quadratic_parts_nonzero_exact": 5,
+    "p3_quadratic_parts_zero_mod17": true,
+    "param": "-7/5",
+    "per_label_Q_pairing0": true,
+    "per_label_rank_le1": true,
+    "pool_linear_nonzero_on_TprimeH": 0,
+    "pool_not_in_A2": 0,
+    "pool_size": 33,
+    "pool_slice_pairing_nonzero": 0,
+    "s_fixed_labels_M0": true,
+    "s_minus1_on_Wstar": true,
+    "slice_function": "g1",
+    "tstar": [
+     "32946/5",
+     "-32946/5",
+     "0",
+     "32946/5",
+     "-32946/5",
+     "0"
+    ]
+   },
+   {
+    "J_rank_Q": 6,
+    "J_rank_Q_plus_adverse": 7,
+    "M_sx_eq_minus_M_x": true,
+    "adverse_H_invariant_slice_pairing_nonzero": 11,
+    "adverse_H_invariant_tested": 28,
+    "adverse_example_labels": [
+     [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ]
+    ],
+    "adverse_s_invariant_pairing_nonzero": 27,
+    "adverse_s_invariant_tested": 66,
+    "class_functions_tested": 220,
+    "class_linear_parts_vanish_on_Ts_minus": true,
+    "class_raw_pairing_nonzero": 0,
+    "e": null,
+    "graph_chart_dtBN_perp_Wstar": true,
+    "kind": "H_fixed_outside",
+    "param": "3/7",
+    "per_label_Q_pairing0": true,
+    "per_label_rank_le1": true,
+    "pool_linear_nonzero_on_TprimeH": 0,
+    "pool_not_in_A2": 0,
+    "pool_size": 33,
+    "pool_slice_pairing_nonzero": 0,
+    "s_fixed_labels_M0": true,
+    "s_minus1_on_Wstar": true,
+    "slice_function": "g1",
+    "tstar": [
+     "-3/7",
+     "3/7",
+     "0",
+     "-3/7",
+     "3/7",
+     "0"
+    ]
+   },
+   {
+    "J_rank_Q": 6,
+    "J_rank_Q_plus_adverse": 7,
+    "M_sx_eq_minus_M_x": true,
+    "adverse_H_invariant_slice_pairing_nonzero": 11,
+    "adverse_H_invariant_tested": 28,
+    "adverse_example_labels": [
+     [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ]
+    ],
+    "adverse_s_invariant_pairing_nonzero": 27,
+    "adverse_s_invariant_tested": 66,
+    "class_functions_tested": 238,
+    "class_linear_parts_vanish_on_Ts_minus": true,
+    "class_raw_pairing_nonzero": 0,
+    "e": null,
+    "graph_chart_dtBN_perp_Wstar": true,
+    "kind": "H_fixed_outside",
+    "param": "1",
+    "per_label_Q_pairing0": true,
+    "per_label_rank_le1": true,
+    "pool_linear_nonzero_on_TprimeH": 0,
+    "pool_not_in_A2": 0,
+    "pool_size": 33,
+    "pool_slice_pairing_nonzero": 0,
+    "s_fixed_labels_M0": true,
+    "s_minus1_on_Wstar": true,
+    "slice_function": "g1",
+    "tstar": [
+     "-1",
+     "1",
+     "0",
+     "-1",
+     "1",
+     "0"
+    ]
+   },
+   {
+    "J_rank_Q": 6,
+    "J_rank_Q_plus_adverse": 7,
+    "M_sx_eq_minus_M_x": true,
+    "adverse_H_invariant_slice_pairing_nonzero": 11,
+    "adverse_H_invariant_tested": 28,
+    "adverse_example_labels": [
+     [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ]
+    ],
+    "adverse_s_invariant_pairing_nonzero": 27,
+    "adverse_s_invariant_tested": 66,
+    "class_functions_tested": 220,
+    "class_linear_parts_vanish_on_Ts_minus": true,
+    "class_raw_pairing_nonzero": 0,
+    "e": null,
+    "graph_chart_dtBN_perp_Wstar": true,
+    "kind": "H_fixed_outside",
+    "param": "-2",
+    "per_label_Q_pairing0": true,
+    "per_label_rank_le1": true,
+    "pool_linear_nonzero_on_TprimeH": 0,
+    "pool_not_in_A2": 0,
+    "pool_size": 33,
+    "pool_slice_pairing_nonzero": 0,
+    "s_fixed_labels_M0": true,
+    "s_minus1_on_Wstar": true,
+    "slice_function": "g1",
+    "tstar": [
+     "2",
+     "-2",
+     "0",
+     "2",
+     "-2",
+     "0"
+    ]
+   },
+   {
+    "M_sx_eq_minus_M_x": true,
+    "adverse_s_invariant_pairing_nonzero": 27,
+    "adverse_s_invariant_tested": 66,
+    "class_functions_tested": 229,
+    "class_linear_parts_vanish_on_Ts_minus": true,
+    "class_raw_pairing_nonzero": 0,
+    "e": null,
+    "graph_chart_dtBN_perp_Wstar": true,
+    "kind": "s_fixed_not_H",
+    "param": "17,34",
+    "per_label_Q_pairing0": true,
+    "per_label_rank_le1": true,
+    "s_fixed_labels_M0": true,
+    "s_minus1_on_Wstar": true,
+    "tstar": [
+     "-17",
+     "17",
+     "0",
+     "-34",
+     "34",
+     "0"
+    ]
+   },
+   {
+    "M_sx_eq_minus_M_x": true,
+    "adverse_s_invariant_pairing_nonzero": 27,
+    "adverse_s_invariant_tested": 66,
+    "class_functions_tested": 220,
+    "class_linear_parts_vanish_on_Ts_minus": true,
+    "class_raw_pairing_nonzero": 0,
+    "e": null,
+    "graph_chart_dtBN_perp_Wstar": true,
+    "kind": "s_fixed_not_H",
+    "param": "34,-85",
+    "per_label_Q_pairing0": true,
+    "per_label_rank_le1": true,
+    "s_fixed_labels_M0": true,
+    "s_minus1_on_Wstar": true,
+    "tstar": [
+     "-34",
+     "34",
+     "0",
+     "85",
+     "-85",
+     "0"
+    ]
+   },
+   {
+    "M_sx_eq_minus_M_x": true,
+    "adverse_s_invariant_pairing_nonzero": 27,
+    "adverse_s_invariant_tested": 66,
+    "class_functions_tested": 238,
+    "class_linear_parts_vanish_on_Ts_minus": true,
+    "class_raw_pairing_nonzero": 0,
+    "e": null,
+    "graph_chart_dtBN_perp_Wstar": true,
+    "kind": "s_fixed_not_H",
+    "param": "17/3,289",
+    "per_label_Q_pairing0": true,
+    "per_label_rank_le1": true,
+    "s_fixed_labels_M0": true,
+    "s_minus1_on_Wstar": true,
+    "tstar": [
+     "-17/3",
+     "17/3",
+     "0",
+     "-289",
+     "289",
+     "0"
+    ]
+   },
+   {
+    "M_sx_eq_minus_M_x": true,
+    "adverse_s_invariant_pairing_nonzero": 27,
+    "adverse_s_invariant_tested": 66,
+    "class_functions_tested": 229,
+    "class_linear_parts_vanish_on_Ts_minus": true,
+    "class_raw_pairing_nonzero": 0,
+    "e": null,
+    "graph_chart_dtBN_perp_Wstar": true,
+    "kind": "s_fixed_not_H",
+    "param": "1/3,2/5",
+    "per_label_Q_pairing0": true,
+    "per_label_rank_le1": true,
+    "s_fixed_labels_M0": true,
+    "s_minus1_on_Wstar": true,
+    "tstar": [
+     "-1/3",
+     "1/3",
+     "0",
+     "-2/5",
+     "2/5",
+     "0"
+    ]
+   },
+   {
+    "M_sx_eq_minus_M_x": true,
+    "adverse_s_invariant_pairing_nonzero": 24,
+    "adverse_s_invariant_tested": 66,
+    "class_functions_tested": 220,
+    "class_linear_parts_vanish_on_Ts_minus": true,
+    "class_raw_pairing_nonzero": 0,
+    "e": null,
+    "graph_chart_dtBN_perp_Wstar": true,
+    "kind": "s_fixed_not_H",
+    "param": "2,-1",
+    "per_label_Q_pairing0": true,
+    "per_label_rank_le1": true,
+    "s_fixed_labels_M0": true,
+    "s_minus1_on_Wstar": true,
+    "tstar": [
+     "-2",
+     "2",
+     "0",
+     "1",
+     "-1",
+     "0"
+    ]
+   }
+  ],
+  "rank_Lambda_17": 1,
+  "rank_Lambda_Q": 1,
+  "s_orbits": {
+   "0": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "1": [
+    [
+     6
+    ],
+    [
+     7,
+     14
+    ],
+    [
+     8,
+     13
+    ],
+    [
+     9,
+     12
+    ],
+    [
+     10,
+     11
+    ],
+    [
+     15,
+     20
+    ],
+    [
+     16,
+     19
+    ],
+    [
+     17
+    ],
+    [
+     18
+    ]
+   ]
+  },
+  "seconds": 4.79,
+  "subclasses": [
+   [
+    0,
+    1
+   ],
+   [
+    2,
+    3,
+    4,
+    5
+   ],
+   [
+    6,
+    17,
+    18
+   ],
+   [
+    7,
+    8,
+    13,
+    14
+   ],
+   [
+    9,
+    10,
+    11,
+    12
+   ],
+   [
+    15,
+    16,
+    19,
+    20
+   ]
+  ],
+  "subclasses_H_stable": true,
+  "vpp_splits": []
+ },
+ "started_utc": "2026-12-24T00:42:34Z",
+ "tool": "claude/r233/lead/mstar/mstar_reader.py",
+ "tool_sha256": "19fb21c415fafe96a3edd4953dabbb46782bd566dbc731d87adb51a3273ca8ab"
+}

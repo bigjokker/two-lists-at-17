@@ -1,0 +1,18 @@
+B39771/B39775 admissible True True F 261 159 PASS
+worked row B43653
+  label 3      group (1, 10)  value mod 289 129  coefficient   1
+  label 4      group (1, 12)  value mod 289 182  coefficient   1
+  label 5      group (1, 14)  value mod 289 269  coefficient  -8
+  label 02     group (2, 9)   value mod 289 128  coefficient  -1
+  label 03     group (2, 10)  value mod 289 129  coefficient  -3
+  label 04     group (2, 12)  value mod 289 182  coefficient   1
+  label 05     group (2, 14)  value mod 289 269  coefficient   3
+  label 13     group (2, 10)  value mod 289 282  coefficient  -3
+  label 14     group (2, 6)   value mod 289  74  coefficient  -6
+  label 15     group (2, 10)  value mod 289  78  coefficient  -3
+  label 23     group (2, 0)   value mod 289 102  coefficient  -1
+  label 35     group (2, 6)   value mod 289 244  coefficient  -6
+  F = 167 (mod 289)
+B43653/B43654 admissible True True F 167 116 PASS
+B57837/B57840 admissible True True F 169 118 PASS
+PASS

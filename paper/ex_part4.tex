@@ -1,0 +1,91 @@
+
+\section{The four isolated centres}\label{ex:sec:centres}
+
+At each centre the rational plane $W_0$ has no invariant tangent direction ($T^{G}=0$), the classes are exact (one
+exact base value per class, and different classes of one list have different residues: T1), and Lemma~\ref{ex:lem:C}
+is applied in the full chart. The chains, all from the centre module (M8), are:
+\begin{center}
+ring $\to$ census $\to$ (C1) $\to$ free directions $\to$ directions with a stabiliser
+$\to$ finer forms $\to$ second level $\to$ decide,
+\end{center}
+where ``ring'' certifies the leading forms at the centre by equal cumulative ranks over $\mathbb Q$ and mod $17$ at
+the cutoffs $2,\dots,6$, and ``census'' lists the classes of directions with a stabiliser under $G\times\mathbb
+F_{17}^{*}$.
+
+\begin{table}[ht]\centering\footnotesize
+\begin{tabular}{lrrrrr}
+\hline
+ & B70167 & B67354 & B34741 & B70015 \\
+ & quadruple pair & doubled triangle & triangle with zeros & cross \\ \hline
+$|G|$ & 48 & 48 & 36 & 16 \\
+cumulative ranks, cutoffs $2..6$ & $2,4,11,17,35$ & $2,2,10,10,29$ & $2,5,11,18,37$ & $4,6,21,30,72$ \\
+(C1): value vectors / colliding pairs & $514{,}401/0$ & $509{,}385/0$ & $679{,}137/0$ & $1{,}519{,}753/1{,}184$ \\
+free: deficient / after V / after V2 & $168/0$ & $336/0$ & $36/36/36$ & $692/524/292$ \\
+classes with a stabiliser & $1{,}455$ & $1{,}620$ & $1{,}079$ & $1{,}582$ \\
+Lemma S fails at & 0 & 4 & 10 & 16 \\ \hline
+\end{tabular}
+\caption{The centre chains (records of the centre module; recomputed in the complete rerun made for this edition).}\label{ex:tab:centres}
+\end{table}
+
+\paragraph{B70167 (quadruple point with a mirror pair).} (C1) holds with the certified forms; the $168$ deficient free
+projective points ($7$ classes) pass with Lemma V; all $1{,}455$ classes with a stabiliser pass Lemma S.
+
+\paragraph{B67354 (doubled triangle).} (C1) holds; $336$ deficient free points ($14$ classes) pass with Lemma V;
+$1{,}616$ classes pass Lemma S, and the other four: $(6,5,11,1,0,1)$ and $(0,1,16,2,1,1)$ (stabiliser of order $3$,
+fixed dimension $2$) by a second level with complete quadrics ($4$ of $4$) and cubics $6$ of $8$, respectively $7$ of
+$8$; $(8,9,0,8,8,1)$ (order $6$) by Lemma S with the finer forms through degree $4$ (all words; ranks $1,6,15,39$ over
+$\mathbb Q$ and mod $17$); and the S3 direction $(11,6,5,1,1,0)$ (order $6$, fixed dimension $1$). This last class
+contains $w=(16,1,15,3,3,0)=3\cdot(11,6,5,1,1,0)$; after (C1) and Lemma~\ref{ex:lem:R} both planes have the same depth
+and the same leading vector $cw$, and S3.md's normal form $y=\delta x$, $x\equiv w$, applies with $\delta=17^{e}c$:
+the rest is S3.md \S\S2--4 (Section~\ref{ex:sec:m5}), transferred by hand in an earlier internal note on the S3 transfer. This is a
+step of B67354, not a decision of T12 or T14.
+
+\paragraph{B34741 (triangle with three zero vectors; chart vertex $i\mapsto(3,4,5,0,1,2)_i$).} (C1) holds; the $36$
+deficient free points ($2$ classes) are not repaired by V or V2 and pass with the finer forms of degree $5$ (all
+words, ranks over $\mathbb Q$ and mod $17$ equal through cutoff $5$), with or without V$''$; $1{,}069$ classes pass
+Lemma S, $6$ a second level with complete quadrics ($3$ of $3$ or $4$ of $4$), and $4$ Lemma S with the finer forms of
+degree $5$: $(0,1,0,0,0,0)$, $(0,0,0,0,1,0)$, $(0,0,0,1,0,0)$, $(0,1,0,0,0,1)$. V$''$ is load-bearing exactly at
+$(0,1,0,0,0,0)$ and $(0,0,0,0,1,0)$ (control finer5n).
+
+\paragraph{B70015 (the cross).}
+\begin{itemize}
+\item \emph{First comparison.} $1{,}184$ colliding orbit pairs. The second-order pair test (Lemma~\ref{ex:lem:C1bis},
+all lattices saturated) excludes $832$; the remaining $352$ are excluded by the pair form of the finer algebra
+(Lemma~\ref{ex:lem:W}(b)), each by an explicit $17$-integral combination with exactly vanishing lower jets on both
+sides and a nonzero degree-$d$ difference mod $17$: $288$ at $d=3$, $56$ at $d=4$, $8$ at $d=5$ (M4, an independent
+verifier written for the reader; V$''$ sub-classes are needed in the pair form). The $352$ form $44$ classes of $8$
+under common scaling, and M4 also verifies one certificate per class: $396$ certificates, $352$ exclusions (T6). The
+test is invariant under independent relabelling of the two planes, so one test per orbit pair suffices.
+\item \emph{Free directions.} $692$ deficient projective points ($87$ classes); Lemma V leaves $524$ ($66$); V2 leaves
+$292$ ($37$); the finer forms pass $35$ classes at degree $4$ and $2$ at degree $5$.
+\item \emph{Directions with a stabiliser} ($1{,}582$ classes): $1{,}566$ pass Lemma S; $6$ pass with the finer forms ($4$
+at degree $4$, $2$ at degree $5$); $8$ pass a second level with quadrics and cubics, the quadrics complete:
+$(0,0,0,0,1,0)$ (order $4$, fixed dimension $1$; there $8$ of the $296$ second-level stabiliser vector orbits go to a
+third level) and $(0,k,0,0,1,0)$, $k=1,\dots,7$; $(0,8,0,0,1,0)$ passes the second level with finer forms of degree
+$5$ (quadrics $9$ of $10$, no pair, no deficient point); and the rectangle direction $(0,1,0,0,0,0)$, as at the square:
+quadrics $6$ of $7$ orthogonal to the minor form of the antipodal $s=(01)(24)(35)$ (Lemma M$^{*}$, H2), cubics $4$ of
+$4$ (H3), quartics $24$ of $26$ with finer forms through degree $5$; second-level (C1) without a pair; no deficient
+point among $1{,}419{,}264$; $296$ stabiliser vector orbits, $288$ by Lemma S and $8$ by a third level. With finer forms
+of degree $\le4$ only, $22$ of the $26$ quartics and $120$ colliding pairs would remain (control rect2\_cross\_df4).
+\end{itemize}
+The third descents at the cross, at $(0,0,0,0,1,0)$ and at the rectangle direction, have the same shape as at the
+square: $K$ of order $2$, fixed dimension $1$, transversal $4$, quadrics $9$ of $10$, no cubics, no colliding pair on
+$\mathbb F_{17}^{4}$, every nonzero point free with full rank.
+
+\section{Every use of the degree rules, and the third descents}\label{ex:sec:levels}
+
+A scan of every local analysis recorded by the square and centre modules (test T4/T5) gives:
+\begin{itemize}
+\item cubics or quartics are used with incomplete quadrics at exactly two places, the rectangle directions of the
+square and of the cross; at both the quadrics are $6$ of $7$ and orthogonal to $q$ with a nonzero invariant part, so
+H2 holds by Lemma M$^{*}$, and H3 holds because the cubics are complete;
+\item every other use of cubics has complete quadrics (H2 complete): the square at $(16,1,0,0,0,0)$ and the cross at
+$(0,0,0,0,1,0)$ ($7$ of $7$), two second levels at the doubled triangle ($4$ of $4$) and six at the triangle with zeros
+($3$ of $3$ or $4$ of $4$);
+\item third levels occur at exactly four places, eight nodes each, all with quadrics only.
+\end{itemize}
+Outside the square and the centres, the small rows use U2 and U3 (complete quadrics, complete cubics), the S3 discs use
+the reflection bound, and the rectangles and the hexagon use no leading form beyond what their direct arguments
+certify. Reduced ranks and characteristic-zero ranks are kept apart throughout: every certificate is an equality of a
+rank over $\mathbb Q$ (or $\mathbb Q(T)$) with a rank mod $17$, or a completeness statement mod $17$ that implies it by
+Nakayama, or an exact identity over $\mathbb Z$.

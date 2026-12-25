@@ -1,0 +1,1 @@
+PASS M9: fresh output equal to expected (volatile fields excepted); decisive keys hold at both directions

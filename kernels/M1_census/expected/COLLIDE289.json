@@ -1,0 +1,101 @@
+{
+ "pairs": [
+  {
+   "x": "B39771",
+   "y": "B39775",
+   "classes": 17,
+   "coefficient_rank": 42,
+   "augmented_rank": 43,
+   "inconsistent": true,
+   "x_lifts": true,
+   "y_lifts": true,
+   "x_lift_kernel": 6,
+   "y_lift_kernel": 6
+  },
+  {
+   "x": "B39775",
+   "y": "B39771",
+   "classes": 17,
+   "coefficient_rank": 42,
+   "augmented_rank": 43,
+   "inconsistent": true,
+   "x_lifts": true,
+   "y_lifts": true,
+   "x_lift_kernel": 6,
+   "y_lift_kernel": 6
+  },
+  {
+   "x": "B43653",
+   "y": "B43654",
+   "classes": 17,
+   "coefficient_rank": 42,
+   "augmented_rank": 43,
+   "inconsistent": true,
+   "x_lifts": true,
+   "y_lifts": true,
+   "x_lift_kernel": 6,
+   "y_lift_kernel": 6
+  },
+  {
+   "x": "B43654",
+   "y": "B43653",
+   "classes": 17,
+   "coefficient_rank": 42,
+   "augmented_rank": 43,
+   "inconsistent": true,
+   "x_lifts": true,
+   "y_lifts": true,
+   "x_lift_kernel": 6,
+   "y_lift_kernel": 6
+  },
+  {
+   "x": "B57837",
+   "y": "B57840",
+   "classes": 18,
+   "coefficient_rank": 42,
+   "augmented_rank": 43,
+   "inconsistent": true,
+   "x_lifts": true,
+   "y_lifts": true,
+   "x_lift_kernel": 6,
+   "y_lift_kernel": 6
+  },
+  {
+   "x": "B57840",
+   "y": "B57837",
+   "classes": 18,
+   "coefficient_rank": 42,
+   "augmented_rank": 43,
+   "inconsistent": true,
+   "x_lifts": true,
+   "y_lifts": true,
+   "x_lift_kernel": 6,
+   "y_lift_kernel": 6
+  }
+ ],
+ "groups": [
+  "B39771,B39775",
+  "B43653,B43654",
+  "B57837,B57840"
+ ],
+ "self_controls_consistent": {
+  "B39771": true,
+  "B39775": true,
+  "B43653": true,
+  "B43654": true,
+  "B57837": true,
+  "B57840": true
+ },
+ "counts": {
+  "isotropic_vectors_with_zero": 83521,
+  "isotropic_lines": 5220,
+  "planes": 25734890,
+  "nondegenerate_planes": 24221090,
+  "totally_isotropic_planes": 5220,
+  "radical_one_planes": 1508580,
+  "interior_points": 24221090,
+  "rank_one_boundary_points": 83520,
+  "rank_two_boundary_points": 24137280
+ },
+ "seconds": 7.4
+}

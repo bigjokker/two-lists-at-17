@@ -1,0 +1,1 @@
+PASS square first directions, all 1,516,293 orbits including zero and 86,660 candidate pairs

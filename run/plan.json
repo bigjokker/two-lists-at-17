@@ -1,0 +1,1609 @@
+{
+ "format": "plane17 run plan 1",
+ "note": "argv templates use {X} for the scratch copy; cwd = {X} for every step",
+ "steps": [
+  {
+   "key": "M1.run_m1.all_rows",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M1_census/run_m1.py",
+    "{X}/out_m1"
+   ],
+   "deps": [],
+   "mem_mib": 1500,
+   "wall_s": 1800,
+   "outputs": [
+    "out_m1/COLLIDE289.json",
+    "out_m1/COVERAGE.tsv.gz",
+    "out_m1/COVERAGE_BUILD.json"
+   ]
+  },
+  {
+   "key": "lab.unpack_M2",
+   "kind": "unpack",
+   "src": "M2_common/A5-reductions-17-R228-local.zip",
+   "dest": "M2_run",
+   "deps": [],
+   "sha256": "9085174f8b18e5124f4f4fee9b1ba17935a1914b80263521ee6cd9394e7eb875"
+  },
+  {
+   "key": "M2.replay",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M2_run/A5-reductions-17-R228-local/replay.py"
+   ],
+   "deps": [
+    "lab.unpack_M2"
+   ],
+   "mem_mib": 2000,
+   "wall_s": 1800,
+   "outputs": []
+  },
+  {
+   "key": "lab.copy_M3",
+   "kind": "copy",
+   "src": "M3_rank_one/fiber",
+   "dest": "M3_run",
+   "deps": []
+  },
+  {
+   "key": "M3.check17",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M3_run/check17.py",
+    "CHECK_new.json"
+   ],
+   "deps": [
+    "lab.copy_M3"
+   ],
+   "mem_mib": 800,
+   "wall_s": 1200,
+   "outputs": [
+    "M3_run/CHECK_new.json"
+   ]
+  },
+  {
+   "key": "M3.local",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M3_run/local.py",
+    "LOCAL_new.json"
+   ],
+   "deps": [
+    "lab.copy_M3"
+   ],
+   "mem_mib": 800,
+   "wall_s": 1200,
+   "outputs": [
+    "M3_run/LOCAL_new.json"
+   ]
+  },
+  {
+   "key": "M3.fixed",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M3_run/fixed.py",
+    "FIXED_new.json"
+   ],
+   "deps": [
+    "lab.copy_M3"
+   ],
+   "mem_mib": 800,
+   "wall_s": 1200,
+   "outputs": [
+    "M3_run/FIXED_new.json"
+   ]
+  },
+  {
+   "key": "M3.identities",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M3_run/identities.py"
+   ],
+   "deps": [
+    "lab.copy_M3"
+   ],
+   "mem_mib": 1500,
+   "wall_s": 1800,
+   "outputs": []
+  },
+  {
+   "key": "M4.run_m4",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M4_cross_certificates/run_m4.py",
+    "{X}/out_m4.json"
+   ],
+   "deps": [],
+   "mem_mib": 800,
+   "wall_s": 1800,
+   "outputs": [
+    "out_m4.json"
+   ]
+  },
+  {
+   "key": "lab.unpack_M5",
+   "kind": "unpack",
+   "src": "M5_s3_hexagon/A5-two-lists-17-R228-local.zip",
+   "dest": "M5_run",
+   "deps": [],
+   "sha256": "04c506468b0d5a81e103ff0cae788802d6b042cf4a0a0f83d9842862228835d0"
+  },
+  {
+   "key": "M5.check_all",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M5_run/A5-two-lists-17-R228-local/check_all.py"
+   ],
+   "deps": [
+    "lab.unpack_M5"
+   ],
+   "mem_mib": 2000,
+   "wall_s": 2400,
+   "outputs": []
+  },
+  {
+   "key": "lab.unpack_M6",
+   "kind": "unpack",
+   "src": "M6_curves_and_accident/A5-six-rectangles-R229-local.zip",
+   "dest": "M6_run",
+   "deps": [],
+   "sha256": "b05b66670630eec4388e2abc9d0ef393747ebc280b9894ba1b4efb2ba6237125"
+  },
+  {
+   "key": "M6.check",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M6_run/A5-six-rectangles-R229-local/check.py"
+   ],
+   "deps": [
+    "lab.unpack_M6"
+   ],
+   "mem_mib": 1000,
+   "wall_s": 1200,
+   "outputs": []
+  },
+  {
+   "key": "M6.check.bind_REPS",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M6_run/A5-six-rectangles-R229-local/check.py",
+    "--bind",
+    "{X}/data/REPS.bin"
+   ],
+   "deps": [
+    "lab.unpack_M6"
+   ],
+   "mem_mib": 1000,
+   "wall_s": 1200,
+   "outputs": []
+  },
+  {
+   "key": "M6.challenge",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M6_run/A5-six-rectangles-R229-local/challenge.py"
+   ],
+   "deps": [
+    "lab.unpack_M6"
+   ],
+   "mem_mib": 1000,
+   "wall_s": 1200,
+   "outputs": []
+  },
+  {
+   "key": "M6.exact_reader",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M6_curves_and_accident/opus_reader/reader.py",
+    "{X}/data/REPS.bin",
+    "{X}/out_m6_verdict.json"
+   ],
+   "deps": [],
+   "mem_mib": 2000,
+   "wall_s": 2400,
+   "outputs": [
+    "out_m6_verdict.json"
+   ]
+  },
+  {
+   "key": "M6b.lf_verify",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M6_curves_and_accident/lfable_four_cases/code/lf_verify.py",
+    "--reps",
+    "{X}/data/REPS.bin"
+   ],
+   "deps": [],
+   "mem_mib": 1500,
+   "wall_s": 1800,
+   "outputs": [
+    "M6_curves_and_accident/lfable_four_cases/replay/verify_20000101T000000Z/B70301.json",
+    "M6_curves_and_accident/lfable_four_cases/replay/verify_20000101T000000Z/B70301_MINIMAL.json",
+    "M6_curves_and_accident/lfable_four_cases/replay/verify_20000101T000000Z/DECISIONS.json",
+    "M6_curves_and_accident/lfable_four_cases/replay/verify_20000101T000000Z/JETS_D4.json",
+    "M6_curves_and_accident/lfable_four_cases/replay/verify_20000101T000000Z/ORDER4.json",
+    "M6_curves_and_accident/lfable_four_cases/replay/verify_20000101T000000Z/SUBSETS.json",
+    "M6_curves_and_accident/lfable_four_cases/replay/verify_20000101T000000Z/VERIFY_SUMMARY.json"
+   ]
+  },
+  {
+   "key": "M6c.op_verify",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M6_curves_and_accident/opus_four_rows_R231/code/op_verify.py",
+    "--reps",
+    "{X}/data/REPS.bin",
+    "--out",
+    "{X}/out_m6c"
+   ],
+   "deps": [],
+   "mem_mib": 1300,
+   "wall_s": 1800,
+   "outputs": [
+    "out_m6c/ENUM_B45136_full.json",
+    "out_m6c/ENUM_B58580_full.json",
+    "out_m6c/ENUM_B70006_full.json",
+    "out_m6c/ENUM_B70301_full.json",
+    "out_m6c/JETS.json",
+    "out_m6c/LEMMA.json",
+    "out_m6c/VERIFY_SUMMARY.json"
+   ]
+  },
+  {
+   "key": "M7.run_m7.job.ring",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M7_square/run_m7.py",
+    "job",
+    "ring",
+    "{X}/out_m7"
+   ],
+   "deps": [],
+   "mem_mib": 400,
+   "wall_s": 1800,
+   "outputs": [
+    "out_m7/RING.json"
+   ]
+  },
+  {
+   "key": "M7.run_m7.job.census",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M7_square/run_m7.py",
+    "job",
+    "census",
+    "{X}/out_m7"
+   ],
+   "deps": [],
+   "mem_mib": 723,
+   "wall_s": 1800,
+   "outputs": [
+    "out_m7/CENSUS.json"
+   ]
+  },
+  {
+   "key": "M7.run_m7.job.free",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M7_square/run_m7.py",
+    "job",
+    "free",
+    "{X}/out_m7"
+   ],
+   "deps": [
+    "M7.run_m7.job.ring"
+   ],
+   "mem_mib": 1074,
+   "wall_s": 1800,
+   "outputs": [
+    "out_m7/FREE.json"
+   ]
+  },
+  {
+   "key": "M7.run_m7.job.free_v2",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M7_square/run_m7.py",
+    "job",
+    "free_v2",
+    "{X}/out_m7"
+   ],
+   "deps": [
+    "M7.run_m7.job.ring",
+    "M7.run_m7.job.free"
+   ],
+   "mem_mib": 400,
+   "wall_s": 1800,
+   "outputs": [
+    "out_m7/FREE_V2.json"
+   ]
+  },
+  {
+   "key": "M7.run_m7.job.stab",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M7_square/run_m7.py",
+    "job",
+    "stab",
+    "{X}/out_m7"
+   ],
+   "deps": [
+    "M7.run_m7.job.census",
+    "M7.run_m7.job.ring"
+   ],
+   "mem_mib": 400,
+   "wall_s": 1800,
+   "outputs": [
+    "out_m7/STAB.json"
+   ]
+  },
+  {
+   "key": "M7.run_m7.job.finer4",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M7_square/run_m7.py",
+    "job",
+    "finer4",
+    "{X}/out_m7"
+   ],
+   "deps": [
+    "M7.run_m7.job.ring",
+    "M7.run_m7.job.census"
+   ],
+   "mem_mib": 423,
+   "wall_s": 1800,
+   "outputs": [
+    "out_m7/FINER4.json"
+   ]
+  },
+  {
+   "key": "M7.run_m7.job.finer4_noV2",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M7_square/run_m7.py",
+    "job",
+    "finer4_noV2",
+    "{X}/out_m7"
+   ],
+   "deps": [
+    "M7.run_m7.job.ring",
+    "M7.run_m7.job.census"
+   ],
+   "mem_mib": 421,
+   "wall_s": 1800,
+   "outputs": [
+    "out_m7/FINER4_noV2.json"
+   ]
+  },
+  {
+   "key": "M7.run_m7.job.cone2",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M7_square/run_m7.py",
+    "job",
+    "cone2",
+    "{X}/out_m7"
+   ],
+   "deps": [
+    "M7.run_m7.job.ring",
+    "M7.run_m7.job.census"
+   ],
+   "mem_mib": 1260,
+   "wall_s": 1800,
+   "outputs": [
+    "out_m7/CONE2_r2.json"
+   ]
+  },
+  {
+   "key": "M7.run_m7.job.rect2_df4",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M7_square/run_m7.py",
+    "job",
+    "rect2_df4",
+    "{X}/out_m7"
+   ],
+   "deps": [
+    "M7.run_m7.job.ring",
+    "M7.run_m7.job.census"
+   ],
+   "mem_mib": 1681,
+   "wall_s": 1800,
+   "outputs": [
+    "out_m7/RECT2_DF4.json"
+   ]
+  },
+  {
+   "key": "M7.run_m7.job.rect2_df1",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M7_square/run_m7.py",
+    "job",
+    "rect2_df1",
+    "{X}/out_m7"
+   ],
+   "deps": [
+    "M7.run_m7.job.ring",
+    "M7.run_m7.job.census"
+   ],
+   "mem_mib": 1678,
+   "wall_s": 1800,
+   "outputs": [
+    "out_m7/RECT2_DF1.json"
+   ]
+  },
+  {
+   "key": "lab.unpack_M7",
+   "kind": "unpack",
+   "src": "M7_square/A5-square-17-R227-local.zip",
+   "dest": "M7_run",
+   "deps": [],
+   "sha256": "4a1d5525325191f53cd11ddf1d04c62f5b36a2fc8b7790dd8bf5e6f1dff2feae"
+  },
+  {
+   "key": "M7.archive.verify",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M7_run/A5-square-17-R227-local/verify.py"
+   ],
+   "deps": [
+    "lab.unpack_M7"
+   ],
+   "mem_mib": 900,
+   "wall_s": 1800,
+   "outputs": []
+  },
+  {
+   "key": "M7.archive.damage",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M7_run/A5-square-17-R227-local/damage.py"
+   ],
+   "deps": [
+    "lab.unpack_M7"
+   ],
+   "mem_mib": 900,
+   "wall_s": 1800,
+   "outputs": []
+  },
+  {
+   "key": "M7.archive.tie_check",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M7_run/A5-square-17-R227-local/tie_check.py"
+   ],
+   "deps": [
+    "lab.unpack_M7"
+   ],
+   "mem_mib": 300,
+   "wall_s": 600,
+   "outputs": []
+  },
+  {
+   "key": "M7.archive.hand_checks",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M7_run/A5-square-17-R227-local/hand_checks.py"
+   ],
+   "deps": [
+    "lab.unpack_M7"
+   ],
+   "mem_mib": 1500,
+   "wall_s": 1800,
+   "outputs": []
+  },
+  {
+   "key": "M7.archive.generate",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M7_run/A5-square-17-R227-local/generate.py"
+   ],
+   "deps": [
+    "lab.unpack_M7"
+   ],
+   "mem_mib": 2000,
+   "wall_s": 2400,
+   "outputs": []
+  },
+  {
+   "key": "M7.both_orders",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M7_square/both_orders.py",
+    "{X}/M7_run/A5-square-17-R227-local",
+    "{X}/out_m7_both.json"
+   ],
+   "deps": [
+    "lab.unpack_M7"
+   ],
+   "mem_mib": 900,
+   "wall_s": 1800,
+   "outputs": [
+    "out_m7_both.json"
+   ]
+  },
+  {
+   "key": "M7.run_m7.compare",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M7_square/run_m7.py",
+    "compare",
+    "{X}/out_m7",
+    "{X}/out_m7_compare.json"
+   ],
+   "deps": [
+    "M7.run_m7.job.ring",
+    "M7.run_m7.job.census",
+    "M7.run_m7.job.free",
+    "M7.run_m7.job.free_v2",
+    "M7.run_m7.job.stab",
+    "M7.run_m7.job.finer4",
+    "M7.run_m7.job.finer4_noV2",
+    "M7.run_m7.job.cone2",
+    "M7.run_m7.job.rect2_df4",
+    "M7.run_m7.job.rect2_df1"
+   ],
+   "mem_mib": 500,
+   "wall_s": 600,
+   "outputs": [
+    "out_m7_compare.json"
+   ]
+  },
+  {
+   "key": "M7.run_m7.decide",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M7_square/run_m7.py",
+    "decide",
+    "{X}/out_m7",
+    "{X}/M7_run/A5-square-17-R227-local",
+    "{X}/out_m7_both.json",
+    "{X}/data/REPS.bin",
+    "{X}/out_m7_decision.json"
+   ],
+   "deps": [
+    "M7.run_m7.job.ring",
+    "M7.run_m7.job.census",
+    "M7.run_m7.job.free",
+    "M7.run_m7.job.free_v2",
+    "M7.run_m7.job.stab",
+    "M7.run_m7.job.finer4",
+    "M7.run_m7.job.finer4_noV2",
+    "M7.run_m7.job.cone2",
+    "M7.run_m7.job.rect2_df4",
+    "M7.run_m7.job.rect2_df1",
+    "M7.both_orders",
+    "M7.archive.verify"
+   ],
+   "mem_mib": 600,
+   "wall_s": 900,
+   "outputs": [
+    "out_m7_decision.json"
+   ]
+  },
+  {
+   "key": "M7.run_m7.controls",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M7_square/run_m7.py",
+    "controls",
+    "{X}/out_m7",
+    "{X}/M7_run/A5-square-17-R227-local",
+    "{X}/out_m7_both.json",
+    "{X}/data/REPS.bin",
+    "{X}/out_m7_controls.json"
+   ],
+   "deps": [
+    "M7.run_m7.job.ring",
+    "M7.run_m7.job.census",
+    "M7.run_m7.job.free",
+    "M7.run_m7.job.free_v2",
+    "M7.run_m7.job.stab",
+    "M7.run_m7.job.finer4",
+    "M7.run_m7.job.finer4_noV2",
+    "M7.run_m7.job.cone2",
+    "M7.run_m7.job.rect2_df4",
+    "M7.run_m7.job.rect2_df1",
+    "M7.both_orders",
+    "M7.run_m7.decide"
+   ],
+   "mem_mib": 600,
+   "wall_s": 900,
+   "outputs": [
+    "out_m7_controls.json"
+   ]
+  },
+  {
+   "key": "M7b.square_checker",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M7_square/opus_checker_R233/op233_check.py",
+    "{X}/data/REPS.bin",
+    "{X}/M7_square/expected",
+    "{X}/out_m7b"
+   ],
+   "deps": [],
+   "mem_mib": 1000,
+   "wall_s": 900,
+   "outputs": [
+    "out_m7b/CHECK.json",
+    "out_m7b/COMPARE.json",
+    "out_m7b/SQUARE_OWN.json",
+    "out_m7b/controls/a_word_deleted/CONE2_r2.json",
+    "out_m7b/controls/a_word_deleted/FINER4.json",
+    "out_m7b/controls/a_word_deleted/FINER4_noV2.json",
+    "out_m7b/controls/a_word_deleted/RECT2_DF4.json",
+    "out_m7b/controls/a_word_deleted/STAB.json",
+    "out_m7b/controls/a_word_deleted_COMPARE.json",
+    "out_m7b/controls/b_reentry_deleted/CONE2_r2.json",
+    "out_m7b/controls/b_reentry_deleted/FINER4.json",
+    "out_m7b/controls/b_reentry_deleted/FINER4_noV2.json",
+    "out_m7b/controls/b_reentry_deleted/RECT2_DF4.json",
+    "out_m7b/controls/b_reentry_deleted/STAB.json",
+    "out_m7b/controls/b_reentry_deleted_COMPARE.json",
+    "out_m7b/controls/c_child_perturbed/CONE2_r2.json",
+    "out_m7b/controls/c_child_perturbed/FINER4.json",
+    "out_m7b/controls/c_child_perturbed/FINER4_noV2.json",
+    "out_m7b/controls/c_child_perturbed/RECT2_DF4.json",
+    "out_m7b/controls/c_child_perturbed/STAB.json",
+    "out_m7b/controls/c_child_perturbed_COMPARE.json",
+    "out_m7b/controls/d_degree_perturbed/CONE2_r2.json",
+    "out_m7b/controls/d_degree_perturbed/FINER4.json",
+    "out_m7b/controls/d_degree_perturbed/FINER4_noV2.json",
+    "out_m7b/controls/d_degree_perturbed/RECT2_DF4.json",
+    "out_m7b/controls/d_degree_perturbed/STAB.json",
+    "out_m7b/controls/d_degree_perturbed_COMPARE.json",
+    "out_m7b/controls/e_certified_degree_perturbed/CONE2_r2.json",
+    "out_m7b/controls/e_certified_degree_perturbed/FINER4.json",
+    "out_m7b/controls/e_certified_degree_perturbed/FINER4_noV2.json",
+    "out_m7b/controls/e_certified_degree_perturbed/RECT2_DF4.json",
+    "out_m7b/controls/e_certified_degree_perturbed/STAB.json",
+    "out_m7b/controls/e_certified_degree_perturbed_COMPARE.json",
+    "out_m7b/work/CENSUS.json",
+    "out_m7b/work/RING.json",
+    "out_m7b/work/STAB.json"
+   ]
+  },
+  {
+   "key": "M8.run_m8.job.ring_quad_pair",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M8_centres/run_m8.py",
+    "job",
+    "ring_quad_pair",
+    "{X}/out_m8"
+   ],
+   "deps": [],
+   "mem_mib": 457,
+   "wall_s": 3600,
+   "outputs": [
+    "out_m8/RING_quad_pair.json"
+   ]
+  },
+  {
+   "key": "M8.run_m8.job.ring_doubled_triangle",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M8_centres/run_m8.py",
+    "job",
+    "ring_doubled_triangle",
+    "{X}/out_m8"
+   ],
+   "deps": [],
+   "mem_mib": 400,
+   "wall_s": 3600,
+   "outputs": [
+    "out_m8/RING_doubled_triangle.json"
+   ]
+  },
+  {
+   "key": "M8.run_m8.job.ring_triangle_zeros",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M8_centres/run_m8.py",
+    "job",
+    "ring_triangle_zeros",
+    "{X}/out_m8"
+   ],
+   "deps": [],
+   "mem_mib": 400,
+   "wall_s": 3600,
+   "outputs": [
+    "out_m8/RING_triangle_zeros.json"
+   ]
+  },
+  {
+   "key": "M8.run_m8.job.ring_cross",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M8_centres/run_m8.py",
+    "job",
+    "ring_cross",
+    "{X}/out_m8"
+   ],
+   "deps": [],
+   "mem_mib": 458,
+   "wall_s": 3600,
+   "outputs": [
+    "out_m8/RING_cross.json"
+   ]
+  },
+  {
+   "key": "M8.run_m8.job.ring_square_zeros",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M8_centres/run_m8.py",
+    "job",
+    "ring_square_zeros",
+    "{X}/out_m8"
+   ],
+   "deps": [],
+   "mem_mib": 458,
+   "wall_s": 3600,
+   "outputs": [
+    "out_m8/RING_square_zeros.json"
+   ]
+  },
+  {
+   "key": "M8.run_m8.job.census_quad_pair",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M8_centres/run_m8.py",
+    "job",
+    "census_quad_pair",
+    "{X}/out_m8"
+   ],
+   "deps": [],
+   "mem_mib": 592,
+   "wall_s": 3600,
+   "outputs": [
+    "out_m8/CENSUS_quad_pair.json"
+   ]
+  },
+  {
+   "key": "M8.run_m8.job.census_doubled_triangle",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M8_centres/run_m8.py",
+    "job",
+    "census_doubled_triangle",
+    "{X}/out_m8"
+   ],
+   "deps": [],
+   "mem_mib": 592,
+   "wall_s": 3600,
+   "outputs": [
+    "out_m8/CENSUS_doubled_triangle.json"
+   ]
+  },
+  {
+   "key": "M8.run_m8.job.census_triangle_zeros",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M8_centres/run_m8.py",
+    "job",
+    "census_triangle_zeros",
+    "{X}/out_m8"
+   ],
+   "deps": [],
+   "mem_mib": 514,
+   "wall_s": 3600,
+   "outputs": [
+    "out_m8/CENSUS_triangle_zeros.json"
+   ]
+  },
+  {
+   "key": "M8.run_m8.job.census_cross",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M8_centres/run_m8.py",
+    "job",
+    "census_cross",
+    "{X}/out_m8"
+   ],
+   "deps": [],
+   "mem_mib": 400,
+   "wall_s": 3600,
+   "outputs": [
+    "out_m8/CENSUS_cross.json"
+   ]
+  },
+  {
+   "key": "M8.run_m8.job.c1_quad_pair",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M8_centres/run_m8.py",
+    "job",
+    "c1_quad_pair",
+    "{X}/out_m8"
+   ],
+   "deps": [
+    "M8.run_m8.job.ring_quad_pair"
+   ],
+   "mem_mib": 830,
+   "wall_s": 3600,
+   "outputs": [
+    "out_m8/C1_quad_pair.json"
+   ]
+  },
+  {
+   "key": "M8.run_m8.job.c1_doubled_triangle",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M8_centres/run_m8.py",
+    "job",
+    "c1_doubled_triangle",
+    "{X}/out_m8"
+   ],
+   "deps": [
+    "M8.run_m8.job.ring_doubled_triangle"
+   ],
+   "mem_mib": 831,
+   "wall_s": 3600,
+   "outputs": [
+    "out_m8/C1_doubled_triangle.json"
+   ]
+  },
+  {
+   "key": "M8.run_m8.job.c1_triangle_zeros",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M8_centres/run_m8.py",
+    "job",
+    "c1_triangle_zeros",
+    "{X}/out_m8"
+   ],
+   "deps": [
+    "M8.run_m8.job.ring_triangle_zeros"
+   ],
+   "mem_mib": 831,
+   "wall_s": 3600,
+   "outputs": [
+    "out_m8/C1_triangle_zeros.json"
+   ]
+  },
+  {
+   "key": "M8.run_m8.job.c1_cross",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M8_centres/run_m8.py",
+    "job",
+    "c1_cross",
+    "{X}/out_m8"
+   ],
+   "deps": [
+    "M8.run_m8.job.ring_cross"
+   ],
+   "mem_mib": 843,
+   "wall_s": 3600,
+   "outputs": [
+    "out_m8/C1_cross.json"
+   ]
+  },
+  {
+   "key": "M8.run_m8.job.stab_quad_pair",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M8_centres/run_m8.py",
+    "job",
+    "stab_quad_pair",
+    "{X}/out_m8"
+   ],
+   "deps": [
+    "M8.run_m8.job.census_quad_pair",
+    "M8.run_m8.job.ring_quad_pair"
+   ],
+   "mem_mib": 1337,
+   "wall_s": 3600,
+   "outputs": [
+    "out_m8/STAB_quad_pair.json"
+   ]
+  },
+  {
+   "key": "M8.run_m8.job.stab_doubled_triangle",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M8_centres/run_m8.py",
+    "job",
+    "stab_doubled_triangle",
+    "{X}/out_m8"
+   ],
+   "deps": [
+    "M8.run_m8.job.census_doubled_triangle",
+    "M8.run_m8.job.ring_doubled_triangle"
+   ],
+   "mem_mib": 400,
+   "wall_s": 3600,
+   "outputs": [
+    "out_m8/STAB_doubled_triangle.json"
+   ]
+  },
+  {
+   "key": "M8.run_m8.job.stab_triangle_zeros",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M8_centres/run_m8.py",
+    "job",
+    "stab_triangle_zeros",
+    "{X}/out_m8"
+   ],
+   "deps": [
+    "M8.run_m8.job.census_triangle_zeros",
+    "M8.run_m8.job.ring_triangle_zeros"
+   ],
+   "mem_mib": 1336,
+   "wall_s": 3600,
+   "outputs": [
+    "out_m8/STAB_triangle_zeros.json"
+   ]
+  },
+  {
+   "key": "M8.run_m8.job.stab_cross",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M8_centres/run_m8.py",
+    "job",
+    "stab_cross",
+    "{X}/out_m8"
+   ],
+   "deps": [
+    "M8.run_m8.job.census_cross",
+    "M8.run_m8.job.ring_cross"
+   ],
+   "mem_mib": 400,
+   "wall_s": 3600,
+   "outputs": [
+    "out_m8/STAB_cross.json"
+   ]
+  },
+  {
+   "key": "M8.run_m8.job.free_quad_pair",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M8_centres/run_m8.py",
+    "job",
+    "free_quad_pair",
+    "{X}/out_m8"
+   ],
+   "deps": [
+    "M8.run_m8.job.ring_quad_pair"
+   ],
+   "mem_mib": 789,
+   "wall_s": 3600,
+   "outputs": [
+    "out_m8/FREE_quad_pair.json"
+   ]
+  },
+  {
+   "key": "M8.run_m8.job.free_doubled_triangle",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M8_centres/run_m8.py",
+    "job",
+    "free_doubled_triangle",
+    "{X}/out_m8"
+   ],
+   "deps": [
+    "M8.run_m8.job.ring_doubled_triangle"
+   ],
+   "mem_mib": 762,
+   "wall_s": 3600,
+   "outputs": [
+    "out_m8/FREE_doubled_triangle.json"
+   ]
+  },
+  {
+   "key": "M8.run_m8.job.free_triangle_zeros",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M8_centres/run_m8.py",
+    "job",
+    "free_triangle_zeros",
+    "{X}/out_m8"
+   ],
+   "deps": [
+    "M8.run_m8.job.ring_triangle_zeros"
+   ],
+   "mem_mib": 800,
+   "wall_s": 3600,
+   "outputs": [
+    "out_m8/FREE_triangle_zeros.json"
+   ]
+  },
+  {
+   "key": "M8.run_m8.job.free_cross",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M8_centres/run_m8.py",
+    "job",
+    "free_cross",
+    "{X}/out_m8"
+   ],
+   "deps": [
+    "M8.run_m8.job.ring_cross"
+   ],
+   "mem_mib": 1011,
+   "wall_s": 3600,
+   "outputs": [
+    "out_m8/FREE_cross.json"
+   ]
+  },
+  {
+   "key": "M8.run_m8.job.c1bis_cross",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M8_centres/run_m8.py",
+    "job",
+    "c1bis_cross",
+    "{X}/out_m8"
+   ],
+   "deps": [
+    "M8.run_m8.job.ring_cross",
+    "M8.run_m8.job.c1_cross"
+   ],
+   "mem_mib": 400,
+   "wall_s": 3600,
+   "outputs": [
+    "out_m8/C1BIS_cross.json"
+   ]
+  },
+  {
+   "key": "M8.run_m8.job.freev2_cross",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M8_centres/run_m8.py",
+    "job",
+    "freev2_cross",
+    "{X}/out_m8"
+   ],
+   "deps": [
+    "M8.run_m8.job.ring_cross",
+    "M8.run_m8.job.free_cross"
+   ],
+   "mem_mib": 400,
+   "wall_s": 3600,
+   "outputs": [
+    "out_m8/FREEV2_cross.json"
+   ]
+  },
+  {
+   "key": "M8.run_m8.job.freev2_triangle_zeros",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M8_centres/run_m8.py",
+    "job",
+    "freev2_triangle_zeros",
+    "{X}/out_m8"
+   ],
+   "deps": [
+    "M8.run_m8.job.ring_triangle_zeros",
+    "M8.run_m8.job.free_triangle_zeros"
+   ],
+   "mem_mib": 400,
+   "wall_s": 3600,
+   "outputs": [
+    "out_m8/FREEV2_triangle_zeros.json"
+   ]
+  },
+  {
+   "key": "M8.run_m8.job.finer4_cross_stab",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M8_centres/run_m8.py",
+    "job",
+    "finer4_cross_stab",
+    "{X}/out_m8"
+   ],
+   "deps": [
+    "M8.run_m8.job.ring_cross",
+    "M8.run_m8.job.census_cross"
+   ],
+   "mem_mib": 435,
+   "wall_s": 3600,
+   "outputs": [
+    "out_m8/FINER4_cross_stab.json"
+   ]
+  },
+  {
+   "key": "M8.run_m8.job.finer5_cross_stab",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M8_centres/run_m8.py",
+    "job",
+    "finer5_cross_stab",
+    "{X}/out_m8"
+   ],
+   "deps": [
+    "M8.run_m8.job.ring_cross",
+    "M8.run_m8.job.census_cross"
+   ],
+   "mem_mib": 1824,
+   "wall_s": 3600,
+   "outputs": [
+    "out_m8/FINER5_cross_stab.json"
+   ]
+  },
+  {
+   "key": "M8.run_m8.job.finer4_cross_free",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M8_centres/run_m8.py",
+    "job",
+    "finer4_cross_free",
+    "{X}/out_m8"
+   ],
+   "deps": [
+    "M8.run_m8.job.ring_cross",
+    "M8.run_m8.job.census_cross"
+   ],
+   "mem_mib": 428,
+   "wall_s": 3600,
+   "outputs": [
+    "out_m8/FINER4_cross_free.json"
+   ]
+  },
+  {
+   "key": "M8.run_m8.job.finer5_cross_free",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M8_centres/run_m8.py",
+    "job",
+    "finer5_cross_free",
+    "{X}/out_m8"
+   ],
+   "deps": [
+    "M8.run_m8.job.ring_cross",
+    "M8.run_m8.job.census_cross"
+   ],
+   "mem_mib": 1861,
+   "wall_s": 3600,
+   "outputs": [
+    "out_m8/FINER5_cross_free.json"
+   ]
+  },
+  {
+   "key": "M8.run_m8.job.cone2_cross",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M8_centres/run_m8.py",
+    "job",
+    "cone2_cross",
+    "{X}/out_m8"
+   ],
+   "deps": [
+    "M8.run_m8.job.ring_cross",
+    "M8.run_m8.job.census_cross"
+   ],
+   "mem_mib": 1263,
+   "wall_s": 3600,
+   "outputs": [
+    "out_m8/CONE2_cross.json"
+   ]
+  },
+  {
+   "key": "M8.run_m8.job.cone2w5_cross",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M8_centres/run_m8.py",
+    "job",
+    "cone2w5_cross",
+    "{X}/out_m8"
+   ],
+   "deps": [
+    "M8.run_m8.job.ring_cross",
+    "M8.run_m8.job.census_cross"
+   ],
+   "mem_mib": 441,
+   "wall_s": 3600,
+   "outputs": [
+    "out_m8/CONE2W5_cross.json"
+   ]
+  },
+  {
+   "key": "M8.run_m8.job.rect2_cross_df5",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M8_centres/run_m8.py",
+    "job",
+    "rect2_cross_df5",
+    "{X}/out_m8"
+   ],
+   "deps": [
+    "M8.run_m8.job.ring_cross",
+    "M8.run_m8.job.census_cross"
+   ],
+   "mem_mib": 1682,
+   "wall_s": 3600,
+   "outputs": [
+    "out_m8/RECT2_cross_DF5.json"
+   ]
+  },
+  {
+   "key": "M8.run_m8.job.rect2_cross_df4",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M8_centres/run_m8.py",
+    "job",
+    "rect2_cross_df4",
+    "{X}/out_m8"
+   ],
+   "deps": [
+    "M8.run_m8.job.ring_cross",
+    "M8.run_m8.job.census_cross"
+   ],
+   "mem_mib": 1679,
+   "wall_s": 3600,
+   "outputs": [
+    "out_m8/RECT2_cross.json"
+   ]
+  },
+  {
+   "key": "M8.run_m8.job.cone2_doubled_triangle",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M8_centres/run_m8.py",
+    "job",
+    "cone2_doubled_triangle",
+    "{X}/out_m8"
+   ],
+   "deps": [
+    "M8.run_m8.job.ring_doubled_triangle",
+    "M8.run_m8.job.census_doubled_triangle"
+   ],
+   "mem_mib": 455,
+   "wall_s": 3600,
+   "outputs": [
+    "out_m8/CONE2_doubled_triangle.json"
+   ]
+  },
+  {
+   "key": "M8.run_m8.job.finer4_doubled_triangle",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M8_centres/run_m8.py",
+    "job",
+    "finer4_doubled_triangle",
+    "{X}/out_m8"
+   ],
+   "deps": [
+    "M8.run_m8.job.ring_doubled_triangle",
+    "M8.run_m8.job.census_doubled_triangle"
+   ],
+   "mem_mib": 400,
+   "wall_s": 3600,
+   "outputs": [
+    "out_m8/FINER4_doubled_triangle.json"
+   ]
+  },
+  {
+   "key": "M8.run_m8.job.cone2_triangle_zeros",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M8_centres/run_m8.py",
+    "job",
+    "cone2_triangle_zeros",
+    "{X}/out_m8"
+   ],
+   "deps": [
+    "M8.run_m8.job.ring_triangle_zeros",
+    "M8.run_m8.job.census_triangle_zeros"
+   ],
+   "mem_mib": 425,
+   "wall_s": 3600,
+   "outputs": [
+    "out_m8/CONE2_triangle_zeros.json"
+   ]
+  },
+  {
+   "key": "M8.run_m8.job.finer5_triangle_zeros",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M8_centres/run_m8.py",
+    "job",
+    "finer5_triangle_zeros",
+    "{X}/out_m8"
+   ],
+   "deps": [
+    "M8.run_m8.job.ring_triangle_zeros",
+    "M8.run_m8.job.census_triangle_zeros"
+   ],
+   "mem_mib": 1745,
+   "wall_s": 3600,
+   "outputs": [
+    "out_m8/FINER5_triangle_zeros.json"
+   ]
+  },
+  {
+   "key": "M8.run_m8.job.finer5n_triangle_zeros",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M8_centres/run_m8.py",
+    "job",
+    "finer5n_triangle_zeros",
+    "{X}/out_m8"
+   ],
+   "deps": [
+    "M8.run_m8.job.ring_triangle_zeros",
+    "M8.run_m8.job.census_triangle_zeros"
+   ],
+   "mem_mib": 1745,
+   "wall_s": 3600,
+   "outputs": [
+    "out_m8/FINER5n_triangle_zeros.json"
+   ]
+  },
+  {
+   "key": "M8.run_m8.compare",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M8_centres/run_m8.py",
+    "compare",
+    "{X}/out_m8",
+    "{X}/out_m8_compare.json"
+   ],
+   "deps": [
+    "M8.run_m8.job.ring_quad_pair",
+    "M8.run_m8.job.ring_doubled_triangle",
+    "M8.run_m8.job.ring_triangle_zeros",
+    "M8.run_m8.job.ring_cross",
+    "M8.run_m8.job.ring_square_zeros",
+    "M8.run_m8.job.census_quad_pair",
+    "M8.run_m8.job.census_doubled_triangle",
+    "M8.run_m8.job.census_triangle_zeros",
+    "M8.run_m8.job.census_cross",
+    "M8.run_m8.job.c1_quad_pair",
+    "M8.run_m8.job.c1_doubled_triangle",
+    "M8.run_m8.job.c1_triangle_zeros",
+    "M8.run_m8.job.c1_cross",
+    "M8.run_m8.job.stab_quad_pair",
+    "M8.run_m8.job.stab_doubled_triangle",
+    "M8.run_m8.job.stab_triangle_zeros",
+    "M8.run_m8.job.stab_cross",
+    "M8.run_m8.job.free_quad_pair",
+    "M8.run_m8.job.free_doubled_triangle",
+    "M8.run_m8.job.free_triangle_zeros",
+    "M8.run_m8.job.free_cross",
+    "M8.run_m8.job.c1bis_cross",
+    "M8.run_m8.job.freev2_cross",
+    "M8.run_m8.job.freev2_triangle_zeros",
+    "M8.run_m8.job.finer4_cross_stab",
+    "M8.run_m8.job.finer5_cross_stab",
+    "M8.run_m8.job.finer4_cross_free",
+    "M8.run_m8.job.finer5_cross_free",
+    "M8.run_m8.job.cone2_cross",
+    "M8.run_m8.job.cone2w5_cross",
+    "M8.run_m8.job.rect2_cross_df5",
+    "M8.run_m8.job.rect2_cross_df4",
+    "M8.run_m8.job.cone2_doubled_triangle",
+    "M8.run_m8.job.finer4_doubled_triangle",
+    "M8.run_m8.job.cone2_triangle_zeros",
+    "M8.run_m8.job.finer5_triangle_zeros",
+    "M8.run_m8.job.finer5n_triangle_zeros"
+   ],
+   "mem_mib": 600,
+   "wall_s": 900,
+   "outputs": [
+    "out_m8_compare.json"
+   ]
+  },
+  {
+   "key": "M8.run_m8.decide",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M8_centres/run_m8.py",
+    "decide",
+    "{X}/out_m8",
+    "{X}/out_m4.json",
+    "{X}/data/REPS.bin",
+    "{X}/out_m8_decision.json"
+   ],
+   "deps": [
+    "M8.run_m8.job.ring_quad_pair",
+    "M8.run_m8.job.ring_doubled_triangle",
+    "M8.run_m8.job.ring_triangle_zeros",
+    "M8.run_m8.job.ring_cross",
+    "M8.run_m8.job.ring_square_zeros",
+    "M8.run_m8.job.census_quad_pair",
+    "M8.run_m8.job.census_doubled_triangle",
+    "M8.run_m8.job.census_triangle_zeros",
+    "M8.run_m8.job.census_cross",
+    "M8.run_m8.job.c1_quad_pair",
+    "M8.run_m8.job.c1_doubled_triangle",
+    "M8.run_m8.job.c1_triangle_zeros",
+    "M8.run_m8.job.c1_cross",
+    "M8.run_m8.job.stab_quad_pair",
+    "M8.run_m8.job.stab_doubled_triangle",
+    "M8.run_m8.job.stab_triangle_zeros",
+    "M8.run_m8.job.stab_cross",
+    "M8.run_m8.job.free_quad_pair",
+    "M8.run_m8.job.free_doubled_triangle",
+    "M8.run_m8.job.free_triangle_zeros",
+    "M8.run_m8.job.free_cross",
+    "M8.run_m8.job.c1bis_cross",
+    "M8.run_m8.job.freev2_cross",
+    "M8.run_m8.job.freev2_triangle_zeros",
+    "M8.run_m8.job.finer4_cross_stab",
+    "M8.run_m8.job.finer5_cross_stab",
+    "M8.run_m8.job.finer4_cross_free",
+    "M8.run_m8.job.finer5_cross_free",
+    "M8.run_m8.job.cone2_cross",
+    "M8.run_m8.job.cone2w5_cross",
+    "M8.run_m8.job.rect2_cross_df5",
+    "M8.run_m8.job.rect2_cross_df4",
+    "M8.run_m8.job.cone2_doubled_triangle",
+    "M8.run_m8.job.finer4_doubled_triangle",
+    "M8.run_m8.job.cone2_triangle_zeros",
+    "M8.run_m8.job.finer5_triangle_zeros",
+    "M8.run_m8.job.finer5n_triangle_zeros",
+    "M4.run_m4"
+   ],
+   "mem_mib": 700,
+   "wall_s": 900,
+   "outputs": [
+    "out_m8_decision.json"
+   ]
+  },
+  {
+   "key": "M8.run_m8.controls",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M8_centres/run_m8.py",
+    "controls",
+    "{X}/out_m8",
+    "{X}/out_m4.json",
+    "{X}/data/REPS.bin",
+    "{X}/out_m8_controls.json"
+   ],
+   "deps": [
+    "M8.run_m8.job.ring_quad_pair",
+    "M8.run_m8.job.ring_doubled_triangle",
+    "M8.run_m8.job.ring_triangle_zeros",
+    "M8.run_m8.job.ring_cross",
+    "M8.run_m8.job.ring_square_zeros",
+    "M8.run_m8.job.census_quad_pair",
+    "M8.run_m8.job.census_doubled_triangle",
+    "M8.run_m8.job.census_triangle_zeros",
+    "M8.run_m8.job.census_cross",
+    "M8.run_m8.job.c1_quad_pair",
+    "M8.run_m8.job.c1_doubled_triangle",
+    "M8.run_m8.job.c1_triangle_zeros",
+    "M8.run_m8.job.c1_cross",
+    "M8.run_m8.job.stab_quad_pair",
+    "M8.run_m8.job.stab_doubled_triangle",
+    "M8.run_m8.job.stab_triangle_zeros",
+    "M8.run_m8.job.stab_cross",
+    "M8.run_m8.job.free_quad_pair",
+    "M8.run_m8.job.free_doubled_triangle",
+    "M8.run_m8.job.free_triangle_zeros",
+    "M8.run_m8.job.free_cross",
+    "M8.run_m8.job.c1bis_cross",
+    "M8.run_m8.job.freev2_cross",
+    "M8.run_m8.job.freev2_triangle_zeros",
+    "M8.run_m8.job.finer4_cross_stab",
+    "M8.run_m8.job.finer5_cross_stab",
+    "M8.run_m8.job.finer4_cross_free",
+    "M8.run_m8.job.finer5_cross_free",
+    "M8.run_m8.job.cone2_cross",
+    "M8.run_m8.job.cone2w5_cross",
+    "M8.run_m8.job.rect2_cross_df5",
+    "M8.run_m8.job.rect2_cross_df4",
+    "M8.run_m8.job.cone2_doubled_triangle",
+    "M8.run_m8.job.finer4_doubled_triangle",
+    "M8.run_m8.job.cone2_triangle_zeros",
+    "M8.run_m8.job.finer5_triangle_zeros",
+    "M8.run_m8.job.finer5n_triangle_zeros",
+    "M4.run_m4",
+    "M8.run_m8.decide"
+   ],
+   "mem_mib": 700,
+   "wall_s": 1200,
+   "outputs": [
+    "out_m8_controls.json"
+   ]
+  },
+  {
+   "key": "M9.mstar_reader",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M9_lemma_m_star/code/mstar_reader.py",
+    "{X}/out_m9_MSTAR.json"
+   ],
+   "deps": [],
+   "mem_mib": 400,
+   "wall_s": 900,
+   "outputs": [
+    "out_m9_MSTAR.json",
+    "out_m9_MSTAR_progress.txt"
+   ]
+  },
+  {
+   "key": "M9.compare",
+   "kind": "kernel",
+   "argv": [
+    "{X}/M9_lemma_m_star/compare_m9.py",
+    "{X}/out_m9_MSTAR.json"
+   ],
+   "deps": [
+    "M9.mstar_reader"
+   ],
+   "mem_mib": 300,
+   "wall_s": 300,
+   "outputs": []
+  },
+  {
+   "key": "T1.charts",
+   "kind": "kernel",
+   "argv": [
+    "{X}/T1_charts/charts.py",
+    "{X}"
+   ],
+   "deps": [],
+   "mem_mib": 300,
+   "wall_s": 600,
+   "outputs": [],
+   "stdout_full": true
+  },
+  {
+   "key": "T1.charts.controls",
+   "kind": "kernel",
+   "argv": [
+    "{X}/T1_charts/charts.py",
+    "{X}",
+    "--controls"
+   ],
+   "deps": [],
+   "mem_mib": 300,
+   "wall_s": 600,
+   "outputs": [],
+   "stdout_full": true
+  },
+  {
+   "key": "Q.census",
+   "kind": "kernel",
+   "argv": [
+    "{X}/Q_quick/tiny_census.py",
+    "{X}/data/REPS.bin"
+   ],
+   "deps": [],
+   "mem_mib": 400,
+   "wall_s": 600,
+   "outputs": [],
+   "stdout_full": true
+  },
+  {
+   "key": "Q.collisions",
+   "kind": "kernel",
+   "argv": [
+    "{X}/Q_quick/tiny_check.py",
+    "{X}/data/REPS.bin",
+    "{X}/Q_quick/witnesses.json",
+    "--worked",
+    "B43653"
+   ],
+   "deps": [],
+   "mem_mib": 400,
+   "wall_s": 600,
+   "outputs": [],
+   "stdout_full": true
+  },
+  {
+   "key": "Q.census.controls",
+   "kind": "kernel",
+   "argv": [
+    "{X}/Q_quick/tiny_census_controls.py",
+    "{X}/data/REPS.bin",
+    "{X}/Q_quick/tiny_census.py",
+    "{X}/q_controls_work",
+    "{X}/q_controls.json"
+   ],
+   "deps": [],
+   "mem_mib": 400,
+   "wall_s": 600,
+   "outputs": [
+    "q_controls.json"
+   ],
+   "stdout_full": true
+  }
+ ]
+}

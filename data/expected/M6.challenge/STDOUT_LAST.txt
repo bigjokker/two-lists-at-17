@@ -1,0 +1,1 @@
+{'contaminated': 224, 'relations': 11220, 'cases': 4896}

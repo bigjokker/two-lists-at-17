@@ -1,0 +1,655 @@
+{
+ "program": "compare_old.py",
+ "freeze_utc": "2026-12-23T16:45:23Z",
+ "inputs": {
+  "R226X CONE2_17_a": {
+   "path": "fable522/r226x/CONE2_17_a.json",
+   "sha256": "1997acd914a0da4a064f2f99be4df3476d2e30f548f4731c660c2b78d87645b4"
+  },
+  "R226X CONE4_17_b3": {
+   "path": "fable522/r226x/CONE4_17_b3.json",
+   "sha256": "58447b72eec4ab7eff7a0f7110ba2686260501fa0a4de6ee1d80c28ecf677ed2"
+  }
+ },
+ "opus_inputs": {
+  "45136": {
+   "path": "opus/r229/slices/small/RP5_B45136.json",
+   "sha256": "134f8e829509b729a2358ff15c3380f573ef45cb3d96949b836a0a57b2201a15"
+  },
+  "58580": {
+   "path": "opus/r229/slices/small/RP5_B58580.json",
+   "sha256": "4681f10788183fc4ae4baf37c71c18ddb0cfeeb9bb0decd4e74d32b5e311501e"
+  },
+  "70006": {
+   "path": "opus/r229/slices/small/RP5_B70006.json",
+   "sha256": "8783823f8d4ad8b5e50b965931a4aca8af55b14f75cfb699932b73d10fa389f6"
+  },
+  "70301": {
+   "path": "opus/r229/slices/small/RP5_B70301.json",
+   "sha256": "6c76072b5d3decc8198e5af5e5256876563eaad0879911650cecf92f2aacae0c"
+  }
+ },
+ "rows": {
+  "B45136": {
+   "literal_row": {
+    "diag": [
+     1,
+     1,
+     8,
+     8,
+     9,
+     9
+    ],
+    "off": [
+     16,
+     5,
+     12,
+     0,
+     0,
+     12,
+     5,
+     0,
+     0,
+     9,
+     0,
+     0,
+     0,
+     0,
+     8
+    ]
+   },
+   "own": {
+    "G": 4,
+    "gr2": 7,
+    "inv2": 7,
+    "gr3": 3,
+    "inv3": 4,
+    "gr4": 26,
+    "inv4": 26,
+    "class_sizes": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     4,
+     7
+    ],
+    "single_orbit_class_sizes": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     4
+    ],
+    "merged_classes": [
+     [
+      "p01",
+      "p23",
+      "p24",
+      "p25",
+      "p34",
+      "p35",
+      "p45"
+     ]
+    ],
+    "orbits": 355113,
+    "value_vectors": 355113,
+    "free_points": 1419264,
+    "free_rank_deficient": 0,
+    "points_with_stabiliser": 592,
+    "decided": true
+   },
+   "older": [
+    {
+     "source": "R226X CONE2_17_a",
+     "forms_used": {
+      "2": 7,
+      "3": 3,
+      "4": 1
+     },
+     "pi_forms_new": {
+      "4": 1
+     },
+     "zero_class_forms_new": null,
+     "pi_forms_on_merged_class": false,
+     "free_points_rank_deficient": 0,
+     "stabiliser_histogram": {
+      "H=2,aH=2,S,pass": 36,
+      "H=2,aH=1,C,pass": 1
+     },
+     "keys": 355113,
+     "checks": {
+      "G": true,
+      "gr2": true,
+      "inv2": true,
+      "gr3": true,
+      "inv3": true,
+      "class_sizes": true,
+      "single_orbit_class_sizes": true,
+      "orbits": true,
+      "free_points": true,
+      "points_with_stabiliser": true,
+      "verdict": true
+     },
+     "all_shared_fields_agree": true
+    },
+    {
+     "source": "Opus R229 RP5 replay",
+     "forms_used": {
+      "2": 7,
+      "3": 3
+     },
+     "pi_forms_new": null,
+     "zero_class_forms_new": null,
+     "pi_forms_on_merged_class": false,
+     "free_points_rank_deficient": 0,
+     "stabiliser_histogram": {
+      "H=2,aH=2,S,pass": 36,
+      "H=2,aH=1,C,pass": 1
+     },
+     "keys": 355113,
+     "checks": {
+      "G": true,
+      "gr2": true,
+      "inv2": true,
+      "gr3": true,
+      "inv3": true,
+      "class_sizes": true,
+      "single_orbit_class_sizes": true,
+      "orbits": true,
+      "free_points": true,
+      "points_with_stabiliser": true,
+      "verdict": true,
+      "gr4": true,
+      "inv4": true
+     },
+     "all_shared_fields_agree": true
+    }
+   ]
+  },
+  "B58580": {
+   "literal_row": {
+    "diag": [
+     3,
+     3,
+     6,
+     6,
+     9,
+     9
+    ],
+    "off": [
+     14,
+     1,
+     16,
+     0,
+     0,
+     16,
+     1,
+     0,
+     0,
+     11,
+     0,
+     0,
+     0,
+     0,
+     8
+    ]
+   },
+   "own": {
+    "G": 4,
+    "gr2": 7,
+    "inv2": 7,
+    "gr3": 3,
+    "inv3": 4,
+    "gr4": 26,
+    "inv4": 26,
+    "class_sizes": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     3,
+     4,
+     4
+    ],
+    "single_orbit_class_sizes": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     4,
+     4
+    ],
+    "merged_classes": [],
+    "orbits": 355113,
+    "value_vectors": 355113,
+    "free_points": 1419264,
+    "free_rank_deficient": 0,
+    "points_with_stabiliser": 592,
+    "decided": true
+   },
+   "older": [
+    {
+     "source": "R226X CONE2_17_a",
+     "forms_used": {
+      "2": 7,
+      "3": 3,
+      "4": 2
+     },
+     "pi_forms_new": {
+      "4": 2
+     },
+     "zero_class_forms_new": null,
+     "pi_forms_on_merged_class": false,
+     "free_points_rank_deficient": 0,
+     "stabiliser_histogram": {
+      "H=2,aH=2,S,pass": 36,
+      "H=2,aH=1,C,pass": 1
+     },
+     "keys": 355113,
+     "checks": {
+      "G": true,
+      "gr2": true,
+      "inv2": true,
+      "gr3": true,
+      "inv3": true,
+      "class_sizes": true,
+      "single_orbit_class_sizes": true,
+      "orbits": true,
+      "free_points": true,
+      "points_with_stabiliser": true,
+      "verdict": true
+     },
+     "all_shared_fields_agree": true
+    },
+    {
+     "source": "Opus R229 RP5 replay",
+     "forms_used": {
+      "2": 7,
+      "3": 3
+     },
+     "pi_forms_new": null,
+     "zero_class_forms_new": null,
+     "pi_forms_on_merged_class": false,
+     "free_points_rank_deficient": 0,
+     "stabiliser_histogram": {
+      "H=2,aH=2,S,pass": 36,
+      "H=2,aH=1,C,pass": 1
+     },
+     "keys": 355113,
+     "checks": {
+      "G": true,
+      "gr2": true,
+      "inv2": true,
+      "gr3": true,
+      "inv3": true,
+      "class_sizes": true,
+      "single_orbit_class_sizes": true,
+      "orbits": true,
+      "free_points": true,
+      "points_with_stabiliser": true,
+      "verdict": true,
+      "gr4": true,
+      "inv4": true
+     },
+     "all_shared_fields_agree": true
+    }
+   ]
+  },
+  "B70006": {
+   "literal_row": {
+    "diag": [
+     9,
+     9,
+     12,
+     12,
+     14,
+     14
+    ],
+    "off": [
+     8,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     5,
+     7,
+     10,
+     10,
+     7,
+     3
+    ]
+   },
+   "own": {
+    "G": 4,
+    "gr2": 7,
+    "inv2": 7,
+    "gr3": 3,
+    "inv3": 4,
+    "gr4": 26,
+    "inv4": 26,
+    "class_sizes": [
+     2,
+     2,
+     2,
+     2,
+     3,
+     4,
+     6
+    ],
+    "single_orbit_class_sizes": [
+     2,
+     2,
+     2,
+     2,
+     4
+    ],
+    "merged_classes": [
+     [
+      "p04",
+      "p05",
+      "p14",
+      "p15",
+      "p24",
+      "p35"
+     ]
+    ],
+    "orbits": 355113,
+    "value_vectors": 355113,
+    "free_points": 1419264,
+    "free_rank_deficient": 0,
+    "points_with_stabiliser": 592,
+    "decided": true
+   },
+   "older": [
+    {
+     "source": "R226X CONE2_17_a",
+     "forms_used": {
+      "2": 7,
+      "3": 3,
+      "4": 1
+     },
+     "pi_forms_new": {
+      "4": 1
+     },
+     "zero_class_forms_new": null,
+     "pi_forms_on_merged_class": false,
+     "free_points_rank_deficient": 0,
+     "stabiliser_histogram": {
+      "H=2,aH=2,S,pass": 36,
+      "H=2,aH=1,C,pass": 1
+     },
+     "keys": 355113,
+     "checks": {
+      "G": true,
+      "gr2": true,
+      "inv2": true,
+      "gr3": true,
+      "inv3": true,
+      "class_sizes": true,
+      "single_orbit_class_sizes": true,
+      "orbits": true,
+      "free_points": true,
+      "points_with_stabiliser": true,
+      "verdict": true
+     },
+     "all_shared_fields_agree": true
+    },
+    {
+     "source": "R226X CONE4_17_b3",
+     "forms_used": {
+      "2": 7,
+      "3": 3,
+      "4": 2,
+      "6": 1
+     },
+     "pi_forms_new": {
+      "4": 1
+     },
+     "zero_class_forms_new": 2,
+     "pi_forms_on_merged_class": false,
+     "free_points_rank_deficient": 0,
+     "stabiliser_histogram": {
+      "H=2,aH=2,S,pass": 36,
+      "H=2,aH=1,C,pass": 1
+     },
+     "keys": 355113,
+     "checks": {
+      "G": true,
+      "gr2": true,
+      "inv2": true,
+      "gr3": true,
+      "inv3": true,
+      "class_sizes": true,
+      "single_orbit_class_sizes": true,
+      "orbits": true,
+      "free_points": true,
+      "points_with_stabiliser": true,
+      "verdict": true,
+      "gr4": true,
+      "inv4": true
+     },
+     "all_shared_fields_agree": true
+    },
+    {
+     "source": "Opus R229 RP5 replay",
+     "forms_used": {
+      "2": 7,
+      "3": 3
+     },
+     "pi_forms_new": null,
+     "zero_class_forms_new": null,
+     "pi_forms_on_merged_class": false,
+     "free_points_rank_deficient": 0,
+     "stabiliser_histogram": {
+      "H=2,aH=2,S,pass": 36,
+      "H=2,aH=1,C,pass": 1
+     },
+     "keys": 355113,
+     "checks": {
+      "G": true,
+      "gr2": true,
+      "inv2": true,
+      "gr3": true,
+      "inv3": true,
+      "class_sizes": true,
+      "single_orbit_class_sizes": true,
+      "orbits": true,
+      "free_points": true,
+      "points_with_stabiliser": true,
+      "verdict": true,
+      "gr4": true,
+      "inv4": true
+     },
+     "all_shared_fields_agree": true
+    }
+   ]
+  },
+  "B70301": {
+   "literal_row": {
+    "diag": [
+     13,
+     13,
+     13,
+     16,
+     16,
+     16
+    ],
+    "off": [
+     2,
+     2,
+     2,
+     16,
+     16,
+     2,
+     16,
+     2,
+     16,
+     16,
+     16,
+     2,
+     9,
+     9,
+     9
+    ]
+   },
+   "own": {
+    "G": 6,
+    "gr2": 4,
+    "inv2": 4,
+    "gr3": 5,
+    "inv3": 5,
+    "gr4": 13,
+    "inv4": 14,
+    "class_sizes": [
+     3,
+     3,
+     3,
+     6,
+     6
+    ],
+    "single_orbit_class_sizes": [
+     3,
+     3,
+     3,
+     6
+    ],
+    "merged_classes": [
+     [
+      "p03",
+      "p14",
+      "p25",
+      "p34",
+      "p35",
+      "p45"
+     ]
+    ],
+    "orbits": 236793,
+    "value_vectors": 236793,
+    "free_points": 1418976,
+    "free_rank_deficient": 0,
+    "points_with_stabiliser": 880,
+    "decided": true
+   },
+   "older": [
+    {
+     "source": "R226X CONE2_17_a",
+     "forms_used": {
+      "2": 4,
+      "3": 5,
+      "4": 1,
+      "5": 1,
+      "6": 1
+     },
+     "pi_forms_new": {
+      "4": 1,
+      "5": 1,
+      "6": 1
+     },
+     "zero_class_forms_new": null,
+     "pi_forms_on_merged_class": false,
+     "free_points_rank_deficient": 1008,
+     "stabiliser_histogram": {
+      "H=2,aH=2,C,fail": 1,
+      "H=2,aH=2,S,pass": 17,
+      "H=3,aH=1,C,fail": 1
+     },
+     "keys": 236473,
+     "checks": {
+      "G": true,
+      "gr2": true,
+      "inv2": true,
+      "gr3": true,
+      "inv3": true,
+      "class_sizes": true,
+      "single_orbit_class_sizes": true,
+      "orbits": true,
+      "free_points": true,
+      "points_with_stabiliser": true,
+      "verdict": false
+     },
+     "all_shared_fields_agree": false
+    },
+    {
+     "source": "R226X CONE4_17_b3",
+     "forms_used": {
+      "2": 4,
+      "3": 5,
+      "4": 13,
+      "5": 1,
+      "6": 1
+     },
+     "pi_forms_new": {
+      "5": 1,
+      "6": 1
+     },
+     "zero_class_forms_new": 0,
+     "pi_forms_on_merged_class": false,
+     "free_points_rank_deficient": 0,
+     "stabiliser_histogram": {
+      "H=2,aH=2,S,pass": 18,
+      "H=3,aH=1,C,pass": 1
+     },
+     "keys": 236793,
+     "checks": {
+      "G": true,
+      "gr2": true,
+      "inv2": true,
+      "gr3": true,
+      "inv3": true,
+      "class_sizes": true,
+      "single_orbit_class_sizes": true,
+      "orbits": true,
+      "free_points": true,
+      "points_with_stabiliser": true,
+      "verdict": true,
+      "gr4": true,
+      "inv4": true
+     },
+     "all_shared_fields_agree": true
+    },
+    {
+     "source": "Opus R229 RP5 replay",
+     "forms_used": {
+      "2": 4,
+      "3": 5,
+      "4": 3
+     },
+     "pi_forms_new": null,
+     "zero_class_forms_new": null,
+     "pi_forms_on_merged_class": false,
+     "free_points_rank_deficient": 0,
+     "stabiliser_histogram": {
+      "H=2,aH=2,S,pass": 18,
+      "H=3,aH=1,C,pass": 1
+     },
+     "keys": 236793,
+     "checks": {
+      "G": true,
+      "gr2": true,
+      "inv2": true,
+      "gr3": true,
+      "inv3": true,
+      "class_sizes": true,
+      "single_orbit_class_sizes": true,
+      "orbits": true,
+      "free_points": true,
+      "points_with_stabiliser": true,
+      "verdict": true,
+      "gr4": true,
+      "inv4": true
+     },
+     "all_shared_fields_agree": true
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,167 @@
+
+\section{The common rows: linear, invariant and small-group routes}\label{red:sec:common}
+
+This section proves the row claim $R(r)$ (Definition~\ref{red:claim:R}) for $70{,}096$ rows: $64{,}525$ rows with trivial
+stabilizer (the \emph{linear} route; $31{,}529$ interior, $32{,}948$ rank-two and $48$ rank-one boundary rows), $5{,}547$
+rows by complete invariants (the \emph{algebra} route; $4{,}395$ interior, $1{,}152$ rank-two boundary), and $24$ rows by short
+small-group tests ($7$ of order two and $17$ of order three). The route of every row is fixed by its stabilizer order and the
+outcome of the tests (Table~\ref{red:tab:partition}).
+
+\subsection{The linear route}\label{red:sec:linear}
+
+For a row $r$ with $s=s(r)$ consider the $k$-linear map on symmetric $6\times6$ matrices $H$ over $k$ ($21$ coordinates)
+\[
+ \mathcal M_r(H)=\Bigl(H\mathbf 1,\ \operatorname{tr}H,\ rH+Hr-sH,\ \bigl(\textstyle\sum_{e\in C}v_e(H)\bigr)_{C}\Bigr),
+\]
+where $C$ runs over the classes $C_{\tau,\rho}$ of Step~5 (labels of one type with one residue).
+
+\begin{lemma}[first digit]\label{red:lem:firstdigit}
+Let $X,X'$ satisfy the hypotheses of $R(r)$ and $X\neq X'$. Write $X'-X=17^{e}H$ with $H$ integral and primitive. Then
+$e\ge1$ and $\mathcal M_r(\bar H)=0$, with $\bar H\neq0$.
+\end{lemma}
+
+\begin{proof}
+$e\ge1$ because $\bar X=\bar X'$. Exactly: $H\mathbf 1=0$ and $\operatorname{tr}H=0$. From $X'^2-tX'=0=X^2-tX$,
+\[
+ 17^{e}(XH+HX-tH)+17^{2e}H^2=0,\qquad\text{so}\qquad XH+HX-tH\equiv0\pmod{17},
+\]
+which reduces to $rH+Hr-sH=0$. For each class $C$ the multisets $\{v_e(X)\}_{e\in C}$ and $\{v_e(X')\}_{e\in C}$ coincide
+(Step~5), so their sums agree and $\sum_{e\in C}v_e(H)=0$ exactly. Reduce modulo $17$.
+\end{proof}
+
+\begin{proposition}[linear route]\label{red:prop:linear}
+For each of the $64{,}525$ rows with trivial stabilizer, $\mathcal M_r$ is injective (rank $21$). Hence $R(r)$ holds with
+$g=1$, at every depth $j$ compatible with $s$.
+\end{proposition}
+
+\begin{proof}
+The rank is a finite computation (\texttt{linear}, \S\ref{red:sec:checks}). By Lemma~\ref{red:lem:firstdigit} two different
+solutions would give a nonzero element of $\ker\mathcal M_r$. Only $s$ enters $\mathcal M_r$, so the same matrix serves every
+depth. Classes with residue $0$ and labels of value $0$ need no separate treatment: every class sum is a valid equation.
+\end{proof}
+
+\begin{remark}[controls]\label{red:rem:linear-controls}
+At every one of the $5{,}805$ rows with a nontrivial stabilizer the rank is below $21$ (between $14$ and $19$), as it must be
+when $X'=g\cdot X\ne X$ can occur; without the class sums the rank is at most $15$ at every row (the tangent space of the
+smooth part has dimension $6$); with the two lists merged (classes by residue only) $54$ of the trivial rows drop below rank
+$21$. On $300$ random interior rows with trivial stabilizer, two actual lifts modulo $17^3$ that first differ at depth $1$
+have different class sums modulo $289$ in every case.
+\end{remark}
+
+\paragraph{Worked row (linear).} An ordinary row of this route, with its bytes, its classes and the rank computation, is
+worked out in Example~\ref{main:example-linear} of the main text (row B34387).
+
+\subsection{The invariant route}\label{red:sec:algebra}
+
+Let $r$ be a row with stabilizer $G\neq1$ and $s=s(r)$, $t=17^{j}$ with $\bar t=s$. All $G$ here have order prime to $17$.
+
+\paragraph{An equivariant chart through every solution.} Let $B$ be the integral symmetric matrix whose entries are the
+residues of $r$ in $\{0,\dots,16\}$; it is $G$-fixed. For $X=B+U$ the defining equations of $R(r)$ read
+\begin{gather*}
+ c+AU+Q(U)=0,\qquad c=(B\mathbf 1,\ \operatorname{tr}B-2t,\ B^2-tB),\\
+ AU=(U\mathbf 1,\ \operatorname{tr}U,\ BU+UB-tU),\qquad Q(U)=(0,0,U^2),
+\end{gather*}
+with $c\equiv0$ and $A\equiv\mathcal M_r^{0}\pmod{17}$, where $\mathcal M_r^{0}$ is $\mathcal M_r$ without the class sums. Let
+$E$ be a $G$-equivariant generalized inverse of $\bar A$ over $k$ with $E\bar AE=E$ and $\bar AE\bar A=\bar A$ (average any
+generalized inverse over $G$ and replace $E_0$ by $E_0\bar AE_0$); $\ker\bar A$ has dimension $6$ at these rows. Lift $E$ to an
+equivariant integral $F$, put $D=FA$, and let $\Pi$ be the limit of $D\mapsto3D^2-2D^3$: an equivariant idempotent that commutes
+with $D$ and reduces to $E\bar A$. On $\operatorname{im}\Pi$ the map $D$ reduces to the identity, so it is invertible there; let
+$L$ be its inverse on $\operatorname{im}\Pi$ and $0$ on $\ker\Pi$. Then $LD=\Pi$ and $LF\equiv E$. Applying $LF$ to the equations
+gives, for every solution,
+\[
+ U=w-LF\bigl(c+Q(U)\bigr),\qquad w=(1-\Pi)U\in17\ker\Pi .
+\]
+For each $w\in17\ker\Pi$ this fixed-point equation has exactly one solution $U$ in $17R^{21}$ (the right side maps $17R^{21}$ to
+itself and is a contraction, since $c\in17R^{21}$ and $Q$ is quadratic), and $U=U(w)$ is a $G$-equivariant power series with
+integral coefficients. Every actual solution $X$ is $B+U(w)$ for its own $w$; and if $w'=g\cdot w$ then
+$U(w')=g\cdot U(w)$, so $X'=g\cdot X$. The chart is not claimed to be an isomorphism onto the solution set; it only has to
+contain every solution. Averaging splits $\ker\Pi$ into fixed coordinates $a$ and moving coordinates $z$ with no fixed vectors.
+
+\paragraph{Observed series.} For a class $C$ fix one integer $c_C$ in its residue (the values $v_e(B)$ in one class may be
+different integers). For $1\le k\le|C|$ put
+\[
+ f_{C,k}(w)=\sum_{e\in C}\bigl(v_e(B+U(w))-c_C\bigr)^{k}-\sum_{e\in C}\bigl(v_e(B+U(0))-c_C\bigr)^{k}.
+\]
+These are $G$-invariant integral power series ($G$ preserves each class), each argument lies in $17R$, and their values at the
+parameter of a solution are functions of the class sub-multisets, hence common to $X$ and $X'$ (Step~5). Modulo $17$ they are
+obtained from $\bar U=w-EQ(\bar U)$.
+
+\paragraph{The test.} In $k[z]$ let $J$ be the ideal generated by the invariants of positive degree. In degree $d$ the
+indecomposable invariants are measured by the quotient of the Reynolds images of the degree-$d$ monomials by $(z)\,J_{d-1}$; an
+invariant in the ideal of lower-degree invariants is a combination of products of invariants (average its coefficients). The
+test takes, for every observed series, its linear part in $a$ and the components of its restriction to $a=0$ in each of these
+quotients, and requires the \emph{joint} rank of all these rows to be the total number of indecomposables (the linear forms in
+$a$ and the indecomposables in $z$); it stops only when $(z)J_{d-1}$ is all of $k[z]_d$, which proves that there are no
+indecomposables of higher degree. Mixed monomials $a^{\alpha}h(z)$ with $h$ invariant of positive degree, and monomials in $a$
+of degree at least two, lie in $J^2$ of $k[a,z]^G=k[a]\otimes k[z]^G$, so the test computes exactly the span of the observed
+series in $\mathfrak n/\mathfrak n^2$, where $\mathfrak n$ is the augmentation ideal.
+
+\begin{proposition}[invariant route]\label{red:prop:algebra}
+For each of the $5{,}547$ rows of this route the test succeeds. Hence $R(r)$ holds at every depth.
+\end{proposition}
+
+\begin{proof}
+Success is a finite computation (\texttt{common/algebra}, \S\ref{red:sec:checks}). Let $\Lambda=R[[w]]^G$, a complete local
+ring with maximal ideal $\mathfrak m$, and $\Lambda/17\Lambda=k[[w]]^G$ because $|G|$ is a unit (average). The test says that the
+reductions of the $f_{C,k}$ span $\mathfrak n/\mathfrak n^2$ of $k[[w]]^G$; hence $\mathfrak m=(17,f_{C,k})+\mathfrak m^2$, and by complete
+Nakayama every element of $\Lambda$ is a power series in the $f_{C,k}$ with coefficients in $R$. For two solutions with parameters
+$w,w'\in17\ker\Pi$ the observed values agree, so every element of $\Lambda$ takes the same value at $w$ and $w'$ (evaluation at a
+point of $17\ker\Pi$ is continuous). Invariant polynomials with coefficients in $\mathbb Q_{17}$ separate the orbits of the finite
+group $G$, and clearing denominators gives integral ones; so $w'=g\cdot w$ for some $g\in G$, and $X'=g\cdot X$.
+\end{proof}
+
+\subsection{Seven involutions and seventeen elements of order three}\label{red:sec:tiny}
+
+At $24$ rows the test of \S\ref{red:sec:algebra} falls short; in all of them the fixed space has dimension $2$ and the moving space
+dimension $4$. Two observed linear combinations with a unit fixed minor select a common slice for points with equal lists;
+on it the fixed parameter is an invariant function of $z$ without linear term, and the quadratic and cubic parts of the
+remaining observations, modulo $17$, are those of the pure moving coordinates.
+
+\emph{Order two} ($7$ rows; the involution acts by $-1$ on $z$). The observed quadrics span a hyperplane of the $10$-dimensional
+space of quadrics; its annihilator is spanned by a symmetric $4\times4$ matrix $N$ of rank $4$. Equal quadratic data at $u,v$
+give $uu^{T}-vv^{T}\in kN$, and the rank of the left side is at most $2$, so $uu^{T}=vv^{T}$ and $v=\pm u$; the same argument with
+$uh^{T}+hu^{T}$ shows that the derivative at every $u\neq0$ is injective.
+
+\emph{Order three} ($17$ rows). A generator $g$ satisfies $g^2+g+1=0$ on the moving space, which becomes a $2$-dimensional space
+over $K=\mathbb F_{289}$ with $g$ acting by a primitive cube root of unity ($k$ has none). The four observed quadrics are the
+entries of the Hermitian tensor $uu^{*}$; equality forces the other point onto the same $K$-line, and on each of the $290$
+$K$-lines the observed cubics span both invariant binary cubics, so the scalars differ by a power of $g$; the derivatives are
+injective away from $0$.
+
+In both cases divide the two moving parameters by the same $17^{e}$ at their smaller valuation; the normalized observations are
+integral series with these leading terms, a group element makes the two reductions equal, and the injective derivative gives
+equality on the whole residue disc.
+
+\begin{proposition}\label{red:prop:tiny}
+$R(r)$ holds at the $24$ rows of this subsection, at every depth.
+\end{proposition}
+
+\begin{proof}
+The finite facts (annihilator rank $4$; Hermitian quadrics; the $290$ lines and the cubic ranks) are checked by
+\texttt{common/tiny} (\S\ref{red:sec:checks}); the argument is the one just given.
+\end{proof}
+
+\begin{table}[ht]
+\centering
+\caption{Rows of the common routes by stratum (stabilizer orders in brackets).}\label{red:tab:partition}
+\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Route & interior & rank-two boundary & rank-one boundary & total\\
+\midrule
+linear & 31,529 [1] & 32,948 [1] & 48 [1] & 64,525\\
+algebra & 4,395 [2--12] & 1,152 [2, 6] & 0 & 5,547\\
+order two & 7 [2] & 0 & 0 & 7\\
+order three & 1 [3] & 16 [3] & 0 & 17\\
+\midrule
+total & 35,932 & 34,116 & 48 & 70,096\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Review level.} The linear route was implemented twice before this edition and once more here (\texttt{linear}).
+The second invariant test (\texttt{common/invariant}) passes on $5{,}547$ rows. Its profile (fixed dimension; for each degree the number of monomials outside the lower ideal,
+the number of indecomposables and the cumulative joint rank) coincides with the original table; at the $7+17$ rows of
+\S\ref{red:sec:tiny} it falls short exactly as recorded there (by one quadric at the involutions, rank $13$ of $14$ at the
+elements of order three). The short tests of \S\ref{red:sec:tiny} are replayed from the original program and were implemented
+independently once before. A human reading of the invariant-theoretic step would still be desirable.

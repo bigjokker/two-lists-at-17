@@ -1,0 +1,426 @@
+{
+ "program": "lf_order4.py",
+ "jets_file": "fable/r230/four_cases/out/JETS_D4.json",
+ "console_window_zero": true,
+ "rows": {
+  "45136": {
+   "B": 45136,
+   "L0": {
+    "scalar_block_action": true,
+    "three_distinct_nontrivial_characters": true,
+    "antipodal_element": [
+     "(1, 0, 3, 2, 5, 4)"
+    ],
+    "characters": {
+     "(0, 1, 2, 3, 4, 5)": [
+      1,
+      1,
+      1
+     ],
+     "(0, 1, 2, 3, 5, 4)": [
+      1,
+      -1,
+      -1
+     ],
+     "(1, 0, 3, 2, 4, 5)": [
+      -1,
+      1,
+      -1
+     ],
+     "(1, 0, 3, 2, 5, 4)": [
+      -1,
+      -1,
+      1
+     ]
+    }
+   },
+   "L1": {
+    "gr2": 7,
+    "inv2": 7,
+    "complete": true
+   },
+   "L2": {
+    "gr3": 3,
+    "support_in_ZXY": true,
+    "U": [
+     [
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      1
+     ]
+    ],
+    "annihilator": [
+     [
+      0,
+      16,
+      1,
+      0
+     ]
+    ],
+    "annihilator_rank": 2,
+    "holds": true
+   },
+   "hypotheses_hold": true,
+   "C1": {
+    "signatures": 355113,
+    "orbits": 355113,
+    "holds": true
+   },
+   "C2_free": {
+    "free_points": 1419264,
+    "min_jacobian_rank": 5,
+    "holds": true
+   },
+   "nonfree_strata": {
+    "(0, 1, 2, 3, 5, 4)": {
+     "points": 288,
+     "lemmaS_pass": 288,
+     "cotangent_ranks": [
+      8
+     ],
+     "needed": 8,
+     "invariance_sanity": true,
+     "dims_plus_minus": [
+      2,
+      3
+     ],
+     "antipodal": false
+    },
+    "(1, 0, 3, 2, 4, 5)": {
+     "points": 288,
+     "lemmaS_pass": 288,
+     "cotangent_ranks": [
+      8
+     ],
+     "needed": 8,
+     "invariance_sanity": true,
+     "dims_plus_minus": [
+      2,
+      3
+     ],
+     "antipodal": false
+    },
+    "(1, 0, 3, 2, 5, 4)": {
+     "points": 16,
+     "lemmaS_pass": 0,
+     "cotangent_ranks": [
+      10
+     ],
+     "needed": 11,
+     "invariance_sanity": true,
+     "dims_plus_minus": [
+      1,
+      4
+     ],
+     "antipodal": true
+    }
+   },
+   "second_level_antipodal": {
+    "slice_form_index": 6,
+    "second_level_quadric_dim": 9,
+    "annihilator_dim": 1,
+    "annihilator_rank": 4,
+    "signatures": 41761,
+    "pm_orbits": 41761,
+    "c1_second_level": true,
+    "jacobian_rank4_all_nonzero": true,
+    "min_rank_nonzero": 4
+   },
+   "controls_hold": true,
+   "seconds": 7.6
+  },
+  "58580": {
+   "B": 58580,
+   "L0": {
+    "scalar_block_action": true,
+    "three_distinct_nontrivial_characters": true,
+    "antipodal_element": [
+     "(1, 0, 3, 2, 5, 4)"
+    ],
+    "characters": {
+     "(0, 1, 2, 3, 4, 5)": [
+      1,
+      1,
+      1
+     ],
+     "(0, 1, 2, 3, 5, 4)": [
+      1,
+      -1,
+      -1
+     ],
+     "(1, 0, 3, 2, 4, 5)": [
+      -1,
+      1,
+      -1
+     ],
+     "(1, 0, 3, 2, 5, 4)": [
+      -1,
+      -1,
+      1
+     ]
+    }
+   },
+   "L1": {
+    "gr2": 7,
+    "inv2": 7,
+    "complete": true
+   },
+   "L2": {
+    "gr3": 3,
+    "support_in_ZXY": true,
+    "U": [
+     [
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      1
+     ]
+    ],
+    "annihilator": [
+     [
+      0,
+      16,
+      1,
+      0
+     ]
+    ],
+    "annihilator_rank": 2,
+    "holds": true
+   },
+   "hypotheses_hold": true,
+   "C1": {
+    "signatures": 355113,
+    "orbits": 355113,
+    "holds": true
+   },
+   "C2_free": {
+    "free_points": 1419264,
+    "min_jacobian_rank": 5,
+    "holds": true
+   },
+   "nonfree_strata": {
+    "(0, 1, 2, 3, 5, 4)": {
+     "points": 288,
+     "lemmaS_pass": 288,
+     "cotangent_ranks": [
+      8
+     ],
+     "needed": 8,
+     "invariance_sanity": true,
+     "dims_plus_minus": [
+      2,
+      3
+     ],
+     "antipodal": false
+    },
+    "(1, 0, 3, 2, 4, 5)": {
+     "points": 288,
+     "lemmaS_pass": 288,
+     "cotangent_ranks": [
+      8
+     ],
+     "needed": 8,
+     "invariance_sanity": true,
+     "dims_plus_minus": [
+      2,
+      3
+     ],
+     "antipodal": false
+    },
+    "(1, 0, 3, 2, 5, 4)": {
+     "points": 16,
+     "lemmaS_pass": 0,
+     "cotangent_ranks": [
+      10
+     ],
+     "needed": 11,
+     "invariance_sanity": true,
+     "dims_plus_minus": [
+      1,
+      4
+     ],
+     "antipodal": true
+    }
+   },
+   "second_level_antipodal": {
+    "slice_form_index": 6,
+    "second_level_quadric_dim": 9,
+    "annihilator_dim": 1,
+    "annihilator_rank": 4,
+    "signatures": 41761,
+    "pm_orbits": 41761,
+    "c1_second_level": true,
+    "jacobian_rank4_all_nonzero": true,
+    "min_rank_nonzero": 4
+   },
+   "controls_hold": true,
+   "seconds": 7.7
+  },
+  "70006": {
+   "B": 70006,
+   "L0": {
+    "scalar_block_action": true,
+    "three_distinct_nontrivial_characters": true,
+    "antipodal_element": [
+     "(1, 0, 3, 2, 5, 4)"
+    ],
+    "characters": {
+     "(0, 1, 2, 3, 4, 5)": [
+      1,
+      1,
+      1
+     ],
+     "(0, 1, 3, 2, 5, 4)": [
+      1,
+      -1,
+      -1
+     ],
+     "(1, 0, 2, 3, 4, 5)": [
+      -1,
+      1,
+      -1
+     ],
+     "(1, 0, 3, 2, 5, 4)": [
+      -1,
+      -1,
+      1
+     ]
+    }
+   },
+   "L1": {
+    "gr2": 7,
+    "inv2": 7,
+    "complete": true
+   },
+   "L2": {
+    "gr3": 3,
+    "support_in_ZXY": true,
+    "U": [
+     [
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      1
+     ]
+    ],
+    "annihilator": [
+     [
+      0,
+      16,
+      1,
+      0
+     ]
+    ],
+    "annihilator_rank": 2,
+    "holds": true
+   },
+   "hypotheses_hold": true,
+   "C1": {
+    "signatures": 355113,
+    "orbits": 355113,
+    "holds": true
+   },
+   "C2_free": {
+    "free_points": 1419264,
+    "min_jacobian_rank": 5,
+    "holds": true
+   },
+   "nonfree_strata": {
+    "(0, 1, 3, 2, 5, 4)": {
+     "points": 288,
+     "lemmaS_pass": 288,
+     "cotangent_ranks": [
+      8
+     ],
+     "needed": 8,
+     "invariance_sanity": true,
+     "dims_plus_minus": [
+      2,
+      3
+     ],
+     "antipodal": false
+    },
+    "(1, 0, 2, 3, 4, 5)": {
+     "points": 288,
+     "lemmaS_pass": 288,
+     "cotangent_ranks": [
+      8
+     ],
+     "needed": 8,
+     "invariance_sanity": true,
+     "dims_plus_minus": [
+      2,
+      3
+     ],
+     "antipodal": false
+    },
+    "(1, 0, 3, 2, 5, 4)": {
+     "points": 16,
+     "lemmaS_pass": 0,
+     "cotangent_ranks": [
+      10
+     ],
+     "needed": 11,
+     "invariance_sanity": true,
+     "dims_plus_minus": [
+      1,
+      4
+     ],
+     "antipodal": true
+    }
+   },
+   "second_level_antipodal": {
+    "slice_form_index": 6,
+    "second_level_quadric_dim": 9,
+    "annihilator_dim": 1,
+    "annihilator_rank": 4,
+    "signatures": 41761,
+    "pm_orbits": 41761,
+    "c1_second_level": true,
+    "jacobian_rank4_all_nonzero": true,
+    "min_rank_nonzero": 4
+   },
+   "controls_hold": true,
+   "seconds": 7.6
+  }
+ },
+ "all_hypotheses_hold": true,
+ "all_controls_hold": true
+}
