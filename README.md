@@ -1,5 +1,7 @@
 # Two lists of values determine a plane at the prime 17
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25643683.svg)](https://doi.org/10.5281/zenodo.25643683)
+
 **bigjokker · Computer-assisted research preprint · Version 1.0.0 · 25 December 2026**
 
 [Read the paper](paper/plane17.pdf) · [Check the results](VERIFY.md) · [TeX source](paper/plane17.tex) ·
